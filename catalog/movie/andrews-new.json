@@ -1,0 +1,248 @@
+{
+ "metas": [
+  {
+   "id": "tt5978570",
+   "type": "series",
+   "name": "Nirvanna the Band the Show",
+   "releaseInfo": "2016–",
+   "poster": "https://images.justwatch.com/poster/302451351/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt5978570/img",
+   "description": "Hulu · IMDb 8.8 · 2016–"
+  },
+  {
+   "id": "tt33248156",
+   "type": "series",
+   "name": "The Celebrity Traitors UK",
+   "releaseInfo": "2025–",
+   "poster": "https://images.justwatch.com/poster/355173633/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt33248156/img",
+   "description": "Peacock · IMDb 8.6 · 2025–"
+  },
+  {
+   "id": "tt39219780",
+   "type": "series",
+   "name": "Crime in Progress",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/340405510/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt39219780/img",
+   "description": "Hulu · IMDb 8.6 · 2026–"
+  },
+  {
+   "id": "tt40197357",
+   "type": "series",
+   "name": "Scrubs",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/338300263/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt40197357/img",
+   "description": "Hulu / Disney+ · IMDb 8.2 · 2026–"
+  },
+  {
+   "id": "tt34991493",
+   "type": "series",
+   "name": "Dutton Ranch",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/345582809/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt34991493/img",
+   "description": "Paramount+ · IMDb 8.2 · 2026–"
+  },
+  {
+   "id": "tt10970762",
+   "type": "series",
+   "name": "The Testaments",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/342788348/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt10970762/img",
+   "description": "Disney+ · IMDb 8.2 · 2026–"
+  },
+  {
+   "id": "tt33546863",
+   "type": "series",
+   "name": "Off Campus",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/342690321/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt33546863/img",
+   "description": "Prime Video · IMDb 7.8 · 2026–"
+  },
+  {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt11540908/img",
+   "description": "Prime Video · IMDb 7.8 · 2026–"
+  },
+  {
+   "id": "tt23148340",
+   "type": "series",
+   "name": "Crystal Lake",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/354826679/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt23148340/img",
+   "description": "Peacock · IMDb 7.8 · 2026–"
+  },
+  {
+   "id": "tt33204276",
+   "type": "series",
+   "name": "The Madison",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/343091680/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt33204276/img",
+   "description": "Paramount+ · IMDb 7.8 · 2026–"
+  },
+  {
+   "id": "tt23112594",
+   "type": "series",
+   "name": "VisionQuest",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/348281318/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt23112594/img",
+   "description": "Disney+ · IMDb 7.8 · 2026"
+  },
+  {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt37803364/img",
+   "description": "Netflix · IMDb 7.7 · 2026"
+  },
+  {
+   "id": "tt33539520",
+   "type": "series",
+   "name": "Neagley",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/354898861/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt33539520/img",
+   "description": "Prime Video · IMDb 7.7 · 2026–"
+  },
+  {
+   "id": "tt6262770",
+   "type": "movie",
+   "name": "Tenzing",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/354677231/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt6262770/img",
+   "description": "Apple TV+ · IMDb 7.7 · 2026"
+  },
+  {
+   "id": "tt35522483",
+   "type": "movie",
+   "name": "Nirvanna the Band the Show the Movie",
+   "releaseInfo": "2025",
+   "poster": "https://images.justwatch.com/poster/341168068/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt35522483/img",
+   "description": "Hulu · IMDb 7.7 · 2025"
+  },
+  {
+   "id": "tt1527793",
+   "type": "movie",
+   "name": "No Other Choice",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/338983692/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1527793/img",
+   "description": "Hulu · IMDb 7.5 · 2026"
+  },
+  {
+   "id": "tt10375624",
+   "type": "movie",
+   "name": "Voicemails for Isabelle",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/345669071/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt10375624/img",
+   "description": "Netflix · IMDb 7.3 · 2026"
+  },
+  {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/348247945/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1756855/img",
+   "description": "Paramount+ · IMDb 7.3 · 2026"
+  },
+  {
+   "id": "tt35695538",
+   "type": "movie",
+   "name": "My Father's Shadow",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/344229360/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt35695538/img",
+   "description": "Mubi · IMDb 7.3 · 2026"
+  },
+  {
+   "id": "tt13609648",
+   "type": "movie",
+   "name": "Sense and Sensibility",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/345831179/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt13609648/img",
+   "description": "Peacock · IMDb 7.2 · 2026"
+  },
+  {
+   "id": "tt33296751",
+   "type": "movie",
+   "name": "Tuner",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/344868167/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt33296751/img",
+   "description": "Paramount+ · IMDb 7.2 · 2026"
+  },
+  {
+   "id": "tt29028515",
+   "type": "movie",
+   "name": "Wasteman",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/344231304/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt29028515/img",
+   "description": "Mubi · IMDb 7.2 · 2026"
+  },
+  {
+   "id": "tt26443616",
+   "type": "movie",
+   "name": "Hoppers",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/347282291/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt26443616/img",
+   "description": "Disney+ · IMDb 7.2 · 2026"
+  },
+  {
+   "id": "tt35298123",
+   "type": "movie",
+   "name": "Teenage Sex and Death at Camp Miasma",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/354821138/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt35298123/img",
+   "description": "Mubi · IMDb 7.1 · 2026"
+  },
+  {
+   "id": "tt34895535",
+   "type": "movie",
+   "name": "Nimrods",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/345828095/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt34895535/img",
+   "description": "Peacock · IMDb 7.0 · 2026"
+  },
+  {
+   "id": "tt1341338",
+   "type": "movie",
+   "name": "Good Luck, Have Fun, Don't Die",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/340762916/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1341338/img",
+   "description": "Hulu · IMDb 7.0 · 2026"
+  },
+  {
+   "id": "tt28690468",
+   "type": "movie",
+   "name": "Sound of Falling",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/350869054/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt28690468/img",
+   "description": "Mubi · IMDb 7.0 · 2026"
+  }
+ ],
+ "cacheMaxAge": 300
+}
