@@ -1,6 +1,6 @@
 {
  "id": "com.andthedropout.picks",
- "version": "1.0.1",
+ "version": "1.1.0",
  "name": "Picks for Andrew",
  "description": "Hand-picked movies and shows, updated from conversation.",
  "resources": [
@@ -18,6 +18,16 @@
    "type": "movie",
    "id": "andrews-picks",
    "name": "Picks for Andrew"
+  },
+  {
+   "type": "movie",
+   "id": "andrews-funny",
+   "name": "Picks for Andrew: Funny"
+  },
+  {
+   "type": "movie",
+   "id": "andrews-background",
+   "name": "Picks for Andrew: Background"
   }
  ],
  "behaviorHints": {
