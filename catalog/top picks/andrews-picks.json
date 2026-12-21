@@ -1,15 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt31450459",
-   "type": "movie",
-   "name": "Digger",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt31450459/img",
-   "background": "https://images.metahub.space/background/medium/tt31450459/img",
-   "description": "On your to-watch list."
-  },
-  {
    "id": "tt2401256",
    "type": "series",
    "name": "The Night Of",
@@ -215,15 +206,6 @@
    "poster": "https://images.metahub.space/poster/small/tt2316411/img",
    "background": "https://images.metahub.space/background/medium/tt2316411/img",
    "description": "Villeneuve and Gyllenhaal again: a man finds his double. Shutter Island-grade puzzle."
-  },
-  {
-   "id": "tt11680642",
-   "type": "series",
-   "name": "Pantheon",
-   "releaseInfo": "2022",
-   "poster": "https://images.metahub.space/poster/small/tt11680642/img",
-   "background": "https://images.metahub.space/background/medium/tt11680642/img",
-   "description": "Animated Black Mirror over a full arc: uploaded minds, then the world."
   },
   {
    "id": "tt6053438",
