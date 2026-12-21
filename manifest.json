@@ -1,38 +1,48 @@
 {
  "id": "com.andthedropout.picks",
- "version": "1.2.0",
+ "version": "2.0.0",
  "name": "Picks for Andrew",
- "description": "Hand-picked movies and shows, updated from conversation.",
+ "description": "Hand-picked movies and shows by mood, plus what's new and actually good.",
  "resources": [
   "catalog"
  ],
  "types": [
   "movie",
-  "series"
+  "series",
+  "top picks",
+  "all platforms",
+  "funny",
+  "background",
+  "scary"
  ],
  "idPrefixes": [
   "tt"
  ],
  "catalogs": [
   {
-   "type": "movie",
+   "type": "top picks",
    "id": "andrews-picks",
    "name": "Picks for Andrew"
   },
   {
-   "type": "movie",
+   "type": "all platforms",
    "id": "andrews-new",
-   "name": "Picks for Andrew: New & Good"
+   "name": "New & Good"
   },
   {
-   "type": "movie",
+   "type": "funny",
    "id": "andrews-funny",
-   "name": "Picks for Andrew: Funny"
+   "name": "Picks for Andrew"
   },
   {
-   "type": "movie",
+   "type": "background",
    "id": "andrews-background",
-   "name": "Picks for Andrew: Background"
+   "name": "Picks for Andrew"
+  },
+  {
+   "type": "scary",
+   "id": "andrews-scary",
+   "name": "Picks for Andrew"
   }
  ],
  "behaviorHints": {

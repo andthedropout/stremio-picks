@@ -64,6 +64,15 @@
    "description": "Apple TV+: Taron Egerton and a chilling Paul Walter Hauser; prison-cell True Detective."
   },
   {
+   "id": "tt3647998",
+   "type": "series",
+   "name": "Taboo",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt3647998/img",
+   "background": "https://images.metahub.space/background/medium/tt3647998/img",
+   "description": "Tom Hardy's own dark period piece: a man back from the dead taking on the East India Company."
+  },
+  {
    "id": "tt0353969",
    "type": "movie",
    "name": "Memories of Murder",
@@ -118,6 +127,15 @@
    "description": "Paul Schrader; a pastor's crisis of faith. Serious and not cheesy, Silence-adjacent."
   },
   {
+   "id": "tt27196021",
+   "type": "movie",
+   "name": "Small Things Like These",
+   "releaseInfo": "2024",
+   "poster": "https://images.metahub.space/poster/small/tt27196021/img",
+   "background": "https://images.metahub.space/background/medium/tt27196021/img",
+   "description": "Cillian Murphy; a quiet, devastating film about conscience and the Church."
+  },
+  {
    "id": "tt2802850",
    "type": "series",
    "name": "Fargo",
@@ -163,15 +181,6 @@
    "description": "Villeneuve; first contact solved through language, like Hail Mary."
   },
   {
-   "id": "tt4158110",
-   "type": "series",
-   "name": "Mr. Robot",
-   "releaseInfo": "2015",
-   "poster": "https://images.metahub.space/poster/small/tt4158110/img",
-   "background": "https://images.metahub.space/background/medium/tt4158110/img",
-   "description": "Fight Club energy as a four-season hacker drama; every season reframes the last."
-  },
-  {
    "id": "tt2649356",
    "type": "series",
    "name": "Sharp Objects",
@@ -190,24 +199,6 @@
    "description": "Malick; a farmer who refuses to swear to Hitler on faith. Beautiful and wrenching."
   },
   {
-   "id": "tt2798920",
-   "type": "movie",
-   "name": "Annihilation",
-   "releaseInfo": "2018",
-   "poster": "https://images.metahub.space/poster/small/tt2798920/img",
-   "background": "https://images.metahub.space/background/medium/tt2798920/img",
-   "description": "Alex Garland (Devs, Men); a zone that rewrites everything inside it."
-  },
-  {
-   "id": "tt2397535",
-   "type": "movie",
-   "name": "Predestination",
-   "releaseInfo": "2014",
-   "poster": "https://images.metahub.space/poster/small/tt2397535/img",
-   "background": "https://images.metahub.space/background/medium/tt2397535/img",
-   "description": "Small time-travel film with a paradox that closes; go in blind."
-  },
-  {
    "id": "tt7049682",
    "type": "series",
    "name": "Watchmen",
@@ -215,6 +206,150 @@
    "poster": "https://images.metahub.space/poster/small/tt7049682/img",
    "background": "https://images.metahub.space/background/medium/tt7049682/img",
    "description": "HBO; Damon Lindelof's sequel to the comic, one of the smartest premises on TV."
+  },
+  {
+   "id": "tt5753856",
+   "type": "series",
+   "name": "Dark",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt5753856/img",
+   "background": "https://images.metahub.space/background/medium/tt5753856/img",
+   "description": "German time-travel mystery; the best puzzle show ever made, Dark Matter fans' top pick."
+  },
+  {
+   "id": "tt0364569",
+   "type": "movie",
+   "name": "Oldboy",
+   "releaseInfo": "2003",
+   "poster": "https://images.metahub.space/poster/small/tt0364569/img",
+   "background": "https://images.metahub.space/background/medium/tt0364569/img",
+   "description": "Park Chan-wook's revenge mystery; a twist on Shutter Island's level."
+  },
+  {
+   "id": "tt1255953",
+   "type": "movie",
+   "name": "Incendies",
+   "releaseInfo": "2010",
+   "poster": "https://images.metahub.space/poster/small/tt1255953/img",
+   "background": "https://images.metahub.space/background/medium/tt1255953/img",
+   "description": "Villeneuve before Sicario; a family mystery with a gut-punch ending."
+  },
+  {
+   "id": "tt1663202",
+   "type": "movie",
+   "name": "The Revenant",
+   "releaseInfo": "2015",
+   "poster": "https://images.metahub.space/poster/small/tt1663202/img",
+   "background": "https://images.metahub.space/background/medium/tt1663202/img",
+   "description": "Tom Hardy vs DiCaprio; brutal survival, stunning photography."
+  },
+  {
+   "id": "tt2692904",
+   "type": "movie",
+   "name": "Locke",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt2692904/img",
+   "background": "https://images.metahub.space/background/medium/tt2692904/img",
+   "description": "Tom Hardy alone in a car for 85 minutes, and it's gripping."
+  },
+  {
+   "id": "tt0470752",
+   "type": "movie",
+   "name": "Ex Machina",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt0470752/img",
+   "background": "https://images.metahub.space/background/medium/tt0470752/img",
+   "description": "Alex Garland (Annihilation, Devs); a small, perfect AI thriller."
+  },
+  {
+   "id": "tt1706620",
+   "type": "movie",
+   "name": "Snowpiercer",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt1706620/img",
+   "background": "https://images.metahub.space/background/medium/tt1706620/img",
+   "description": "Bong Joon-ho sci-fi; the train class war before Mickey 17."
+  },
+  {
+   "id": "tt2872718",
+   "type": "movie",
+   "name": "Nightcrawler",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2872718/img",
+   "background": "https://images.metahub.space/background/medium/tt2872718/img",
+   "description": "Gyllenhaal's best: a sociopath selling crime footage to the news."
+  },
+  {
+   "id": "tt2582782",
+   "type": "movie",
+   "name": "Hell or High Water",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt2582782/img",
+   "background": "https://images.metahub.space/background/medium/tt2582782/img",
+   "description": "Written by Sicario's writer; No Country territory, Texas bank robbers."
+  },
+  {
+   "id": "tt0469494",
+   "type": "movie",
+   "name": "There Will Be Blood",
+   "releaseInfo": "2007",
+   "poster": "https://images.metahub.space/poster/small/tt0469494/img",
+   "background": "https://images.metahub.space/background/medium/tt0469494/img",
+   "description": "PTA (One Battle After Another) at his peak."
+  },
+  {
+   "id": "tt10155688",
+   "type": "series",
+   "name": "Mare of Easttown",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt10155688/img",
+   "background": "https://images.metahub.space/background/medium/tt10155688/img",
+   "description": "HBO; small-town murder case, Kate Winslet's best."
+  },
+  {
+   "id": "tt10574236",
+   "type": "series",
+   "name": "Station Eleven",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt10574236/img",
+   "background": "https://images.metahub.space/background/medium/tt10574236/img",
+   "description": "HBO; after a pandemic, actors keep Shakespeare alive. Emotional like Everything Everywhere."
+  },
+  {
+   "id": "tt0185906",
+   "type": "series",
+   "name": "Band of Brothers",
+   "releaseInfo": "2001",
+   "poster": "https://images.metahub.space/poster/small/tt0185906/img",
+   "background": "https://images.metahub.space/background/medium/tt0185906/img",
+   "description": "The Saving Private Ryan team's HBO war series; the gold standard."
+  },
+  {
+   "id": "tt1588337",
+   "type": "movie",
+   "name": "Of Gods and Men",
+   "releaseInfo": "2010",
+   "poster": "https://images.metahub.space/poster/small/tt1588337/img",
+   "background": "https://images.metahub.space/background/medium/tt1588337/img",
+   "description": "Monks in Algeria facing violence; faith with real weight, like Silence."
+  },
+  {
+   "id": "tt2866360",
+   "type": "movie",
+   "name": "Coherence",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt2866360/img",
+   "background": "https://images.metahub.space/background/medium/tt2866360/img",
+   "description": "A dinner party splits into realities; a Dark Matter premise for almost no money."
+  },
+  {
+   "id": "tt0452623",
+   "type": "movie",
+   "name": "Gone Baby Gone",
+   "releaseInfo": "2007",
+   "poster": "https://images.metahub.space/poster/small/tt0452623/img",
+   "background": "https://images.metahub.space/background/medium/tt0452623/img",
+   "description": "Ben Affleck's Boston abduction mystery; Gone Girl-grade moral twist."
   }
  ],
  "cacheMaxAge": 300
