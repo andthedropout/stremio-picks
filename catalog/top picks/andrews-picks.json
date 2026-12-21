@@ -19,6 +19,42 @@
    "description": "HBO miniseries; the closest thing to True Detective S1's weight and writing."
   },
   {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Widow's Bay",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt33332385/img",
+   "background": "https://images.metahub.space/background/medium/tt33332385/img",
+   "description": "Apple TV+, 2026's most-loved show in discussions: small-island horror mystery with True Detective and From energy."
+  },
+  {
+   "id": "tt31289994",
+   "type": "series",
+   "name": "The Lowdown",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt31289994/img",
+   "background": "https://images.metahub.space/background/medium/tt31289994/img",
+   "description": "Ethan Hawke as a Tulsa truth-seeker in a noir conspiracy; Sterlin Harjo (Reservation Dogs). Constantly on 2026 top lists."
+  },
+  {
+   "id": "tt28013708",
+   "type": "series",
+   "name": "Task",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt28013708/img",
+   "background": "https://images.metahub.space/background/medium/tt28013708/img",
+   "description": "HBO; Mark Ruffalo hunting a crew of robbers, from the Mare of Easttown creator."
+  },
+  {
+   "id": "tt7671070",
+   "type": "series",
+   "name": "Industry",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt7671070/img",
+   "background": "https://images.metahub.space/background/medium/tt7671070/img",
+   "description": "HBO; young bankers eating each other alive. Wolf of Wall Street energy with real writing; people's #1 of 2026."
+  },
+  {
    "id": "tt5290382",
    "type": "series",
    "name": "Mindhunter",
@@ -89,6 +125,51 @@
    "poster": "https://images.metahub.space/poster/small/tt3647998/img",
    "background": "https://images.metahub.space/background/medium/tt3647998/img",
    "description": "Tom Hardy's own dark period piece: a man back from the dead taking on the East India Company."
+  },
+  {
+   "id": "tt30988739",
+   "type": "movie",
+   "name": "Black Bag",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt30988739/img",
+   "background": "https://images.metahub.space/background/medium/tt30988739/img",
+   "description": "Soderbergh spy thriller; Fassbender and Blanchett, sharp as glass."
+  },
+  {
+   "id": "tt27369017",
+   "type": "movie",
+   "name": "Hope",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt27369017/img",
+   "background": "https://images.metahub.space/background/medium/tt27369017/img",
+   "description": "From The Wailing's director: a big, wild Korean sci-fi ride, best seen huge."
+  },
+  {
+   "id": "tt33071426",
+   "type": "movie",
+   "name": "The Drama",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt33071426/img",
+   "background": "https://images.metahub.space/background/medium/tt33071426/img",
+   "description": "Robert Pattinson and Zendaya; a wedding week that unravels after one confession (A24)."
+  },
+  {
+   "id": "tt31938062",
+   "type": "series",
+   "name": "The Pitt",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt31938062/img",
+   "background": "https://images.metahub.space/background/medium/tt31938062/img",
+   "description": "HBO; one ER shift per season in real time. Unbearably tense, everyone's favourite drama of 2025."
+  },
+  {
+   "id": "tt28535715",
+   "type": "movie",
+   "name": "Whalefall",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+   "background": "https://images.metahub.space/background/medium/tt28535715/img",
+   "description": "A diver swallowed by a whale; wild premise people say is surprisingly gripping."
   },
   {
    "id": "tt0353969",
