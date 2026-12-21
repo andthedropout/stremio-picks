@@ -1,15 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt40197357",
-   "type": "series",
-   "name": "Scrubs",
-   "releaseInfo": "2026–",
-   "poster": "https://images.justwatch.com/poster/338300263/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt40197357/img",
-   "description": "Hulu / Disney+ · IMDb 8.2 · 2026–"
-  },
-  {
    "id": "tt34991493",
    "type": "series",
    "name": "Dutton Ranch",
@@ -62,15 +53,6 @@
    "poster": "https://images.justwatch.com/poster/343091680/s332/img",
    "background": "https://images.metahub.space/background/medium/tt33204276/img",
    "description": "Paramount+ · IMDb 7.8 · 2026–"
-  },
-  {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "releaseInfo": "2026",
-   "poster": "https://images.justwatch.com/poster/348281318/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt23112594/img",
-   "description": "Disney+ · IMDb 7.8 · 2026"
   },
   {
    "id": "tt37803364",
