@@ -14,6 +14,7 @@
   "funny",
   "background",
   "scary",
+  "uncomfortable",
   "A24"
  ],
  "idPrefixes": [
@@ -43,6 +44,11 @@
   {
    "type": "scary",
    "id": "andrews-scary",
+   "name": "Picks for Andrew"
+  },
+  {
+   "type": "uncomfortable",
+   "id": "andrews-uncomfortable",
    "name": "Picks for Andrew"
   },
   {

@@ -1,0 +1,266 @@
+{
+ "metas": [
+  {
+   "id": "tt13649112",
+   "type": "series",
+   "name": "Baby Reindeer",
+   "releaseInfo": "2024",
+   "poster": "https://images.metahub.space/poster/small/tt13649112/img",
+   "background": "https://images.metahub.space/background/medium/tt13649112/img",
+   "description": "A comedian's stalker story that gets darker every episode; true and very hard to watch."
+  },
+  {
+   "id": "tt11204260",
+   "type": "series",
+   "name": "I May Destroy You",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt11204260/img",
+   "background": "https://images.metahub.space/background/medium/tt11204260/img",
+   "description": "Michaela Coel's HBO show about the night she can't remember; brave, painful, brilliant."
+  },
+  {
+   "id": "tt5727208",
+   "type": "movie",
+   "name": "Uncut Gems",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt5727208/img",
+   "background": "https://images.metahub.space/background/medium/tt5727208/img",
+   "description": "Adam Sandler betting everything for two straight hours; your heart rate never drops (A24, Safdies)."
+  },
+  {
+   "id": "tt5715874",
+   "type": "movie",
+   "name": "The Killing of a Sacred Deer",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt5715874/img",
+   "background": "https://images.metahub.space/background/medium/tt5715874/img",
+   "description": "Lanthimos (Bugonia); a surgeon must make an impossible choice. Cold dread (A24)."
+  },
+  {
+   "id": "tt1379182",
+   "type": "movie",
+   "name": "Dogtooth",
+   "releaseInfo": "2009",
+   "poster": "https://images.metahub.space/poster/small/tt1379182/img",
+   "background": "https://images.metahub.space/background/medium/tt1379182/img",
+   "description": "Lanthimos' breakout: parents raise kids sealed off from the world. Deeply wrong, unforgettable."
+  },
+  {
+   "id": "tt0119167",
+   "type": "movie",
+   "name": "Funny Games",
+   "releaseInfo": "1997",
+   "poster": "https://images.metahub.space/poster/small/tt0119167/img",
+   "background": "https://images.metahub.space/background/medium/tt0119167/img",
+   "description": "Two polite young men take a family hostage, and the film knows you're watching."
+  },
+  {
+   "id": "tt2106476",
+   "type": "movie",
+   "name": "The Hunt",
+   "releaseInfo": "2012",
+   "poster": "https://images.metahub.space/poster/small/tt2106476/img",
+   "background": "https://images.metahub.space/background/medium/tt2106476/img",
+   "description": "Mads Mikkelsen, falsely accused by a small town; agonizing."
+  },
+  {
+   "id": "tt7282468",
+   "type": "movie",
+   "name": "Burning",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt7282468/img",
+   "background": "https://images.metahub.space/background/medium/tt7282468/img",
+   "description": "Korean slow-burn mystery from a Murakami story; unease that never resolves."
+  },
+  {
+   "id": "tt13521006",
+   "type": "movie",
+   "name": "Beau Is Afraid",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt13521006/img",
+   "background": "https://images.metahub.space/background/medium/tt13521006/img",
+   "description": "Ari Aster's three-hour anxiety attack with Joaquin Phoenix (A24)."
+  },
+  {
+   "id": "tt4550098",
+   "type": "movie",
+   "name": "Nocturnal Animals",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt4550098/img",
+   "background": "https://images.metahub.space/background/medium/tt4550098/img",
+   "description": "Tom Ford; a revenge novel inside a marriage. Gyllenhaal again, brutal middle act."
+  },
+  {
+   "id": "tt1242460",
+   "type": "movie",
+   "name": "We Need to Talk About Kevin",
+   "releaseInfo": "2011",
+   "poster": "https://images.metahub.space/poster/small/tt1242460/img",
+   "background": "https://images.metahub.space/background/medium/tt1242460/img",
+   "description": "A mother's memory of raising a son who did something terrible."
+  },
+  {
+   "id": "tt7014006",
+   "type": "movie",
+   "name": "Eighth Grade",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt7014006/img",
+   "background": "https://images.metahub.space/background/medium/tt7014006/img",
+   "description": "Cringe as an art form; middle school, painfully real (A24)."
+  },
+  {
+   "id": "tt1441326",
+   "type": "movie",
+   "name": "Martha Marcy May Marlene",
+   "releaseInfo": "2011",
+   "poster": "https://images.metahub.space/poster/small/tt1441326/img",
+   "background": "https://images.metahub.space/background/medium/tt1441326/img",
+   "description": "A young woman escapes a cult and can't tell what's real."
+  },
+  {
+   "id": "tt0091251",
+   "type": "movie",
+   "name": "Come and See",
+   "releaseInfo": "1985",
+   "poster": "https://images.metahub.space/poster/small/tt0091251/img",
+   "background": "https://images.metahub.space/background/medium/tt0091251/img",
+   "description": "The most harrowing war film ever made; Saving Private Ryan without the relief."
+  },
+  {
+   "id": "tt7939766",
+   "type": "movie",
+   "name": "I'm Thinking of Ending Things",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt7939766/img",
+   "background": "https://images.metahub.space/background/medium/tt7939766/img",
+   "description": "Charlie Kaufman (Eternal Sunshine); a road trip to meet the parents that keeps going wrong."
+  },
+  {
+   "id": "tt2121382",
+   "type": "movie",
+   "name": "Force Majeure",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2121382/img",
+   "background": "https://images.metahub.space/background/medium/tt2121382/img",
+   "description": "One cowardly second on a ski trip unravels a family; comic and excruciating."
+  },
+  {
+   "id": "tt9764362",
+   "type": "movie",
+   "name": "The Menu",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt9764362/img",
+   "background": "https://images.metahub.space/background/medium/tt9764362/img",
+   "description": "Ralph Fiennes' tasting menu for the rich; tense satire."
+  },
+  {
+   "id": "tt7322224",
+   "type": "movie",
+   "name": "Triangle of Sadness",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt7322224/img",
+   "background": "https://images.metahub.space/background/medium/tt7322224/img",
+   "description": "Ruben Östlund; a luxury cruise goes very wrong. Painfully funny."
+  },
+  {
+   "id": "tt14444726",
+   "type": "movie",
+   "name": "Tár",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt14444726/img",
+   "background": "https://images.metahub.space/background/medium/tt14444726/img",
+   "description": "Cate Blanchett as a conductor whose power curdles; slow, chilling, great."
+  },
+  {
+   "id": "tt3398228",
+   "type": "series",
+   "name": "BoJack Horseman",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt3398228/img",
+   "background": "https://images.metahub.space/background/medium/tt3398228/img",
+   "description": "The saddest cartoon ever made; funny, then gutting. Rick and Morty fans' grown-up pick."
+  },
+  {
+   "id": "tt6517320",
+   "type": "series",
+   "name": "Too Old to Die Young",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt6517320/img",
+   "background": "https://images.metahub.space/background/medium/tt6517320/img",
+   "description": "Nicolas Winding Refn's slow, violent LA noir; beautiful and upsetting."
+  },
+  {
+   "id": "tt8682948",
+   "type": "series",
+   "name": "The Act",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt8682948/img",
+   "background": "https://images.metahub.space/background/medium/tt8682948/img",
+   "description": "Gypsy Rose Blanchard's story; Patricia Arquette, very uncomfortable."
+  },
+  {
+   "id": "tt5691670",
+   "type": "movie",
+   "name": "Under the Silver Lake",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt5691670/img",
+   "background": "https://images.metahub.space/background/medium/tt5691670/img",
+   "description": "Andrew Garfield in a paranoid LA conspiracy; strange and unsettling (A24)."
+  },
+  {
+   "id": "tt5109784",
+   "type": "movie",
+   "name": "Mother!",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt5109784/img",
+   "background": "https://images.metahub.space/background/medium/tt5109784/img",
+   "description": "Aronofsky (Requiem); a home invasion that becomes something else entirely."
+  },
+  {
+   "id": "tt0947798",
+   "type": "movie",
+   "name": "Black Swan",
+   "releaseInfo": "2010",
+   "poster": "https://images.metahub.space/poster/small/tt0947798/img",
+   "background": "https://images.metahub.space/background/medium/tt0947798/img",
+   "description": "Aronofsky; Natalie Portman cracking under pressure."
+  },
+  {
+   "id": "tt1527186",
+   "type": "movie",
+   "name": "Melancholia",
+   "releaseInfo": "2011",
+   "poster": "https://images.metahub.space/poster/small/tt1527186/img",
+   "background": "https://images.metahub.space/background/medium/tt1527186/img",
+   "description": "Lars von Trier; a wedding as a planet heads for Earth. Beautiful dread."
+  },
+  {
+   "id": "tt5052448",
+   "type": "movie",
+   "name": "Get Out",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt5052448/img",
+   "background": "https://images.metahub.space/background/medium/tt5052448/img",
+   "description": "If somehow missed: Jordan Peele's dinner with the parents."
+  },
+  {
+   "id": "tt3464902",
+   "type": "movie",
+   "name": "The Lobster",
+   "releaseInfo": "2015",
+   "poster": "https://images.metahub.space/poster/small/tt3464902/img",
+   "background": "https://images.metahub.space/background/medium/tt3464902/img",
+   "description": "Lanthimos; find a partner in 45 days or become an animal. Deadpan and cruel (A24)."
+  },
+  {
+   "id": "tt17351924",
+   "type": "movie",
+   "name": "Saltburn",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt17351924/img",
+   "background": "https://images.metahub.space/background/medium/tt17351924/img",
+   "description": "Barry Keoghan at an aristocrat's estate; gorgeous and nasty."
+  }
+ ],
+ "cacheMaxAge": 300
+}

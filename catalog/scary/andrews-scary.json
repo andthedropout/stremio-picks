@@ -289,15 +289,6 @@
    "description": "A radio station and a virus spread by words; brilliant premise."
   },
   {
-   "id": "tt2632424",
-   "type": "series",
-   "name": "The Originals",
-   "releaseInfo": "2013–2018",
-   "poster": "https://images.justwatch.com/poster/177981176/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt2632424/img",
-   "description": "HBO Max / Peacock · IMDb 8.2 · 2013–2018"
-  },
-  {
    "id": "tt7908628",
    "type": "series",
    "name": "What We Do in the Shadows",
@@ -359,6 +350,15 @@
    "poster": "https://images.justwatch.com/poster/309794892/s332/img",
    "background": "https://images.metahub.space/background/medium/tt1139797/img",
    "description": "Peacock · IMDb 7.8 · 2008"
+  },
+  {
+   "id": "tt2628232",
+   "type": "series",
+   "name": "Penny Dreadful",
+   "releaseInfo": "2014–2016",
+   "poster": "https://images.metahub.space/poster/small/tt2628232/img",
+   "background": "https://images.metahub.space/background/medium/tt2628232/img",
+   "description": "IMDb 8.2 · 2014–2016"
   }
  ],
  "cacheMaxAge": 300

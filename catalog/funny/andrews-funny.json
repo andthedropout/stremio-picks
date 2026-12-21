@@ -235,15 +235,6 @@
    "description": "Apple TV+ · IMDb 8.7 · 2020–"
   },
   {
-   "id": "tt7638556",
-   "type": "movie",
-   "name": "Come from Away",
-   "releaseInfo": "2021",
-   "poster": "https://images.justwatch.com/poster/250090523/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt7638556/img",
-   "description": "Apple TV+ · IMDb 8.5 · 2021"
-  },
-  {
    "id": "tt42221705",
    "type": "movie",
    "name": "Cardboard Wars",
@@ -260,15 +251,6 @@
    "poster": "https://images.justwatch.com/poster/322770006/s332/img",
    "background": "https://images.metahub.space/background/medium/tt0248654/img",
    "description": "HBO Max · IMDb 8.7 · 2001–2005"
-  },
-  {
-   "id": "tt7678620",
-   "type": "series",
-   "name": "Bluey",
-   "releaseInfo": "2018–",
-   "poster": "https://images.justwatch.com/poster/185497966/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt7678620/img",
-   "description": "Disney+ · IMDb 9.2 · 2018–"
   },
   {
    "id": "tt12759100",
@@ -325,15 +307,6 @@
    "description": "HBO Max · IMDb 8.5 · 2007–2009"
   },
   {
-   "id": "tt10366460",
-   "type": "movie",
-   "name": "CODA",
-   "releaseInfo": "2021",
-   "poster": "https://images.justwatch.com/poster/246982332/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt10366460/img",
-   "description": "Apple TV+ · IMDb 8.0 · 2021"
-  },
-  {
    "id": "tt5978570",
    "type": "series",
    "name": "Nirvanna the Band the Show",
@@ -359,6 +332,33 @@
    "poster": "https://images.justwatch.com/poster/338357094/s332/img",
    "background": "https://images.metahub.space/background/medium/tt20859904/img",
    "description": "Paramount+ · IMDb 8.4 · 2022–"
+  },
+  {
+   "id": "tt5687612",
+   "type": "series",
+   "name": "Fleabag",
+   "releaseInfo": "2016–2019",
+   "poster": "https://images.justwatch.com/poster/354796170/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt5687612/img",
+   "description": "Prime Video · IMDb 8.7 · 2016–2019"
+  },
+  {
+   "id": "tt1628033",
+   "type": "series",
+   "name": "Top Gear",
+   "releaseInfo": "2002–2022",
+   "poster": "https://images.justwatch.com/poster/8607935/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1628033/img",
+   "description": "Prime Video / Peacock · IMDb 8.7 · 2002–2022"
+  },
+  {
+   "id": "tt0193676",
+   "type": "series",
+   "name": "Freaks and Geeks",
+   "releaseInfo": "1999–2000",
+   "poster": "https://images.justwatch.com/poster/57675904/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0193676/img",
+   "description": "Prime Video / Paramount+ · IMDb 8.7 · 1999–2000"
   }
  ],
  "cacheMaxAge": 300
