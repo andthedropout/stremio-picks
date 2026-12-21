@@ -1,6 +1,114 @@
 {
  "metas": [
   {
+   "id": "tt2183404",
+   "type": "series",
+   "name": "Rectify",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt2183404/img",
+   "background": "https://images.metahub.space/background/medium/tt2183404/img",
+   "description": "A man comes home after 19 years on death row. The closest thing to True Detective S1's Southern weight, with quiet faith running through it."
+  },
+  {
+   "id": "tt0443680",
+   "type": "movie",
+   "name": "The Assassination of Jesse James by the Coward Robert Ford",
+   "releaseInfo": "2007",
+   "poster": "https://images.metahub.space/poster/small/tt0443680/img",
+   "background": "https://images.metahub.space/background/medium/tt0443680/img",
+   "description": "For There Will Be Blood and The Revenant: a slow, haunted Western shot by Roger Deakins, who shot Blade Runner 2049."
+  },
+  {
+   "id": "tt2384811",
+   "type": "series",
+   "name": "Utopia",
+   "releaseInfo": "2013–2014",
+   "poster": "https://images.metahub.space/poster/small/tt2384811/img",
+   "background": "https://images.metahub.space/background/medium/tt2384811/img",
+   "description": "The British original. A comic book hides a real conspiracy; gorgeous, brutal and funny, like Watchmen crossed with Black Mirror."
+  },
+  {
+   "id": "tt0091530",
+   "type": "movie",
+   "name": "The Mission",
+   "releaseInfo": "1986",
+   "poster": "https://images.metahub.space/poster/small/tt0091530/img",
+   "background": "https://images.metahub.space/background/medium/tt0091530/img",
+   "description": "Jesuits in the South American jungle, faith against empire. The nearest sibling to Silence."
+  },
+  {
+   "id": "tt4687882",
+   "type": "series",
+   "name": "Patriot",
+   "releaseInfo": "2015",
+   "poster": "https://images.metahub.space/poster/small/tt4687882/img",
+   "background": "https://images.metahub.space/background/medium/tt4687882/img",
+   "description": "A depressed spy who sings his classified missions as folk songs. Deadpan, sad and beautifully shot."
+  },
+  {
+   "id": "tt3655448",
+   "type": "series",
+   "name": "The Young Pope",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt3655448/img",
+   "background": "https://images.metahub.space/background/medium/tt3655448/img",
+   "description": "Jude Law as a pope who may not believe. HBO, stunning to look at, and serious about God without being cheesy."
+  },
+  {
+   "id": "tt8332438",
+   "type": "series",
+   "name": "ZeroZeroZero",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt8332438/img",
+   "background": "https://images.metahub.space/background/medium/tt8332438/img",
+   "description": "One cocaine shipment, three continents. Sicario stretched over eight episodes."
+  },
+  {
+   "id": "tt1998372",
+   "type": "series",
+   "name": "Under the Banner of Heaven",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt1998372/img",
+   "background": "https://images.metahub.space/background/medium/tt1998372/img",
+   "description": "A Mormon detective's faith cracks as he works a murder. True Detective meets Silence."
+  },
+  {
+   "id": "tt12477480",
+   "type": "movie",
+   "name": "Decision to Leave",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt12477480/img",
+   "background": "https://images.metahub.space/background/medium/tt12477480/img",
+   "description": "A detective falls for his suspect. From the director of Oldboy, and some of the best camerawork in years."
+  },
+  {
+   "id": "tt13309742",
+   "type": "series",
+   "name": "Blue Eye Samurai",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt13309742/img",
+   "background": "https://images.metahub.space/background/medium/tt13309742/img",
+   "description": "Western adult animation, not anime: a revenge story with Invincible's punch and film-level visuals."
+  },
+  {
+   "id": "tt5363618",
+   "type": "movie",
+   "name": "Sound of Metal",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt5363618/img",
+   "background": "https://images.metahub.space/background/medium/tt5363618/img",
+   "description": "A drummer loses his hearing. Whiplash's intensity, then something much quieter."
+  },
+  {
+   "id": "tt0156887",
+   "type": "movie",
+   "name": "Perfect Blue",
+   "releaseInfo": "1998",
+   "poster": "https://images.metahub.space/poster/small/tt0156887/img",
+   "background": "https://images.metahub.space/background/medium/tt0156887/img",
+   "description": "The one anime here: a psychological thriller about losing your grip on what's real. Good because it's a great film."
+  },
+  {
    "id": "tt2401256",
    "type": "series",
    "name": "The Night Of",
