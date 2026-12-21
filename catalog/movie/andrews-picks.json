@@ -1,0 +1,185 @@
+{
+ "metas": [
+  {
+   "id": "tt31450459",
+   "type": "movie",
+   "name": "Digger",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt31450459/img",
+   "background": "https://images.metahub.space/background/medium/tt31450459/img",
+   "description": "On your to-watch list."
+  },
+  {
+   "id": "tt1392214",
+   "type": "movie",
+   "name": "Prisoners",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt1392214/img",
+   "background": "https://images.metahub.space/background/medium/tt1392214/img",
+   "description": "Villeneuve and Gyllenhaal; Sicario's director doing a Gone Girl-grade abduction thriller."
+  },
+  {
+   "id": "tt5290382",
+   "type": "series",
+   "name": "Mindhunter",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt5290382/img",
+   "background": "https://images.metahub.space/background/medium/tt5290382/img",
+   "description": "Fincher's FBI serial-killer interviews; Gone Girl and Se7en craft, much better writing."
+  },
+  {
+   "id": "tt4643084",
+   "type": "series",
+   "name": "Counterpart",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt4643084/img",
+   "background": "https://images.metahub.space/background/medium/tt4643084/img",
+   "description": "Closest thing to Dark Matter: a man meets his harder self from a parallel world."
+  },
+  {
+   "id": "tt0353969",
+   "type": "movie",
+   "name": "Memories of Murder",
+   "releaseInfo": "2003",
+   "poster": "https://images.metahub.space/poster/small/tt0353969/img",
+   "background": "https://images.metahub.space/background/medium/tt0353969/img",
+   "description": "Bong Joon-ho before Parasite: a manhunt that is funny, then devastating."
+  },
+  {
+   "id": "tt4016934",
+   "type": "movie",
+   "name": "The Handmaiden",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt4016934/img",
+   "background": "https://images.metahub.space/background/medium/tt4016934/img",
+   "description": "Park Chan-wook con-artist thriller with Gone Girl-level twists; gorgeous."
+  },
+  {
+   "id": "tt2316411",
+   "type": "movie",
+   "name": "Enemy",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt2316411/img",
+   "background": "https://images.metahub.space/background/medium/tt2316411/img",
+   "description": "Villeneuve and Gyllenhaal again: a man finds his double. Shutter Island-grade puzzle."
+  },
+  {
+   "id": "tt0443706",
+   "type": "movie",
+   "name": "Zodiac",
+   "releaseInfo": "2007",
+   "poster": "https://images.metahub.space/poster/small/tt0443706/img",
+   "background": "https://images.metahub.space/background/medium/tt0443706/img",
+   "description": "Fincher and Gyllenhaal; obsession with an unsolved case."
+  },
+  {
+   "id": "tt11680642",
+   "type": "series",
+   "name": "Pantheon",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt11680642/img",
+   "background": "https://images.metahub.space/background/medium/tt11680642/img",
+   "description": "Animated Black Mirror over a full arc: uploaded minds, then the world."
+  },
+  {
+   "id": "tt2582782",
+   "type": "movie",
+   "name": "Hell or High Water",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt2582782/img",
+   "background": "https://images.metahub.space/background/medium/tt2582782/img",
+   "description": "Written by Sicario's writer; No Country territory, Texas bank robbers."
+  },
+  {
+   "id": "tt2543164",
+   "type": "movie",
+   "name": "Arrival",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt2543164/img",
+   "background": "https://images.metahub.space/background/medium/tt2543164/img",
+   "description": "Villeneuve; first contact solved through language, like Hail Mary."
+  },
+  {
+   "id": "tt2802850",
+   "type": "series",
+   "name": "Fargo",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2802850/img",
+   "background": "https://images.metahub.space/background/medium/tt2802850/img",
+   "description": "Season 1 is No Country for Old Men as TV."
+  },
+  {
+   "id": "tt2798920",
+   "type": "movie",
+   "name": "Annihilation",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt2798920/img",
+   "background": "https://images.metahub.space/background/medium/tt2798920/img",
+   "description": "Alex Garland (Devs, Men); a zone that rewrites everything inside it."
+  },
+  {
+   "id": "tt4158110",
+   "type": "series",
+   "name": "Mr. Robot",
+   "releaseInfo": "2015",
+   "poster": "https://images.metahub.space/poster/small/tt4158110/img",
+   "background": "https://images.metahub.space/background/medium/tt4158110/img",
+   "description": "Fight Club energy as a four-season hacker drama; every season reframes the last."
+  },
+  {
+   "id": "tt0780536",
+   "type": "movie",
+   "name": "In Bruges",
+   "releaseInfo": "2008",
+   "poster": "https://images.metahub.space/poster/small/tt0780536/img",
+   "background": "https://images.metahub.space/background/medium/tt0780536/img",
+   "description": "Best-written dark comedy of its decade; Tarantino fans' favourite non-Tarantino."
+  },
+  {
+   "id": "tt1706620",
+   "type": "movie",
+   "name": "Snowpiercer",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt1706620/img",
+   "background": "https://images.metahub.space/background/medium/tt1706620/img",
+   "description": "Bong Joon-ho sci-fi; the train class war before Mickey 17."
+  },
+  {
+   "id": "tt2397535",
+   "type": "movie",
+   "name": "Predestination",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2397535/img",
+   "background": "https://images.metahub.space/background/medium/tt2397535/img",
+   "description": "Small time-travel film with a paradox that closes; go in blind."
+  },
+  {
+   "id": "tt2872718",
+   "type": "movie",
+   "name": "Nightcrawler",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2872718/img",
+   "background": "https://images.metahub.space/background/medium/tt2872718/img",
+   "description": "Gyllenhaal's best: a sociopath selling crime footage to the news."
+  },
+  {
+   "id": "tt1016150",
+   "type": "movie",
+   "name": "All Quiet on the Western Front",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt1016150/img",
+   "background": "https://images.metahub.space/background/medium/tt1016150/img",
+   "description": "Saving Private Ryan-grade war film, WWI, stunning photography."
+  },
+  {
+   "id": "tt7366338",
+   "type": "series",
+   "name": "Chernobyl",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt7366338/img",
+   "background": "https://images.metahub.space/background/medium/tt7366338/img",
+   "description": "Five episodes, near-perfect writing; disaster as a thriller."
+  }
+ ],
+ "cacheMaxAge": 300
+}
