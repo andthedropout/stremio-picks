@@ -1,33 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt5978570",
-   "type": "series",
-   "name": "Nirvanna the Band the Show",
-   "releaseInfo": "2016–",
-   "poster": "https://images.justwatch.com/poster/302451351/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt5978570/img",
-   "description": "Hulu · IMDb 8.8 · 2016–"
-  },
-  {
-   "id": "tt33248156",
-   "type": "series",
-   "name": "The Celebrity Traitors UK",
-   "releaseInfo": "2025–",
-   "poster": "https://images.justwatch.com/poster/355173633/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt33248156/img",
-   "description": "Peacock · IMDb 8.6 · 2025–"
-  },
-  {
-   "id": "tt39219780",
-   "type": "series",
-   "name": "Crime in Progress",
-   "releaseInfo": "2026–",
-   "poster": "https://images.justwatch.com/poster/340405510/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt39219780/img",
-   "description": "Hulu · IMDb 8.6 · 2026–"
-  },
-  {
    "id": "tt40197357",
    "type": "series",
    "name": "Scrubs",
@@ -224,15 +197,6 @@
    "poster": "https://images.justwatch.com/poster/345828095/s332/img",
    "background": "https://images.metahub.space/background/medium/tt34895535/img",
    "description": "Peacock · IMDb 7.0 · 2026"
-  },
-  {
-   "id": "tt1341338",
-   "type": "movie",
-   "name": "Good Luck, Have Fun, Don't Die",
-   "releaseInfo": "2026",
-   "poster": "https://images.justwatch.com/poster/340762916/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt1341338/img",
-   "description": "Hulu · IMDb 7.0 · 2026"
   },
   {
    "id": "tt28690468",
