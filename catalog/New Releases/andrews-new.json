@@ -25,7 +25,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt18270542/img",
    "background": "https://images.metahub.space/background/medium/tt18270542/img",
-   "description": "Streaming Dec 18 · Critics 91% · Audience 96%"
+   "description": "Streaming Dec 18 · Netflix · Critics 91% · Audience 96%"
   },
   {
    "id": "tt36634761",
@@ -34,7 +34,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36634761/img",
    "background": "https://images.metahub.space/background/medium/tt36634761/img",
-   "description": "New series Dec 17 · Critics 73%"
+   "description": "New series Dec 17 · Netflix · Critics 73%"
   },
   {
    "id": "tt34374553",
@@ -55,13 +55,22 @@
    "description": "In theaters Dec 11 · Critics 44% · Audience 70%"
   },
   {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Bad Day",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/349104755/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt37593192/img",
+   "description": "Streaming Dec 11 · Netflix"
+  },
+  {
    "id": "tt44082819",
    "type": "series",
    "name": "Who the Hell Is Hamish?",
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt44082819/img",
    "background": "https://images.metahub.space/background/medium/tt44082819/img",
-   "description": "New series Dec 10 · Critics 100%"
+   "description": "New series Dec 10 · Paramount+ · Critics 100%"
   },
   {
    "id": "tt10098420",
@@ -91,6 +100,15 @@
    "description": "Streaming Dec 2 · Critics 87% · Audience 97%"
   },
   {
+   "id": "tt28535715",
+   "type": "movie",
+   "name": "Whalefall",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+   "background": "https://images.metahub.space/background/medium/tt28535715/img",
+   "description": "Streaming Dec 1 · Critics 75% · Audience 81%"
+  },
+  {
    "id": "tt43613803",
    "type": "series",
    "name": "Fool Night",
@@ -118,22 +136,13 @@
    "description": "In theaters Nov 25 · Critics 93% · Audience 91%"
   },
   {
-   "id": "tt29611136",
-   "type": "movie",
-   "name": "Wicker",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt29611136/img",
-   "background": "https://images.metahub.space/background/medium/tt29611136/img",
-   "description": "Streaming Nov 24 · Critics 95% · Audience 91%"
-  },
-  {
    "id": "tt36843594",
    "type": "series",
    "name": "Dig",
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36843594/img",
    "background": "https://images.metahub.space/background/medium/tt36843594/img",
-   "description": "New series Nov 23 · Critics 79% · Audience 71%"
+   "description": "New series Nov 23 · Peacock · Critics 79% · Audience 71%"
   },
   {
    "id": "tt32558705",
@@ -181,15 +190,6 @@
    "description": "In theaters Nov 20 · Critics 95% · Audience 80%"
   },
   {
-   "id": "tt6611324",
-   "type": "movie",
-   "name": "Guarding Stars",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt6611324/img",
-   "background": "https://images.metahub.space/background/medium/tt6611324/img",
-   "description": "Streaming Nov 18 · Critics 86% · Audience 69%"
-  },
-  {
    "id": "tt38773219",
    "type": "movie",
    "name": "Ebenezer",
@@ -199,13 +199,31 @@
    "description": "In theaters Nov 13 · Critics 55% · Audience 89%"
   },
   {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/349873010/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt32375763/img",
+   "description": "New series Nov 13 · Apple TV+"
+  },
+  {
    "id": "tt31842126",
    "type": "series",
    "name": "The Good Daughter",
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt31842126/img",
    "background": "https://images.metahub.space/background/medium/tt31842126/img",
-   "description": "New series Nov 12 · Critics 77% · Audience 86%"
+   "description": "New series Nov 12 · Peacock · Critics 77% · Audience 86%"
+  },
+  {
+   "id": "tt47021035",
+   "type": "series",
+   "name": "Cunk on Cinema",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt47021035/img",
+   "background": "https://images.metahub.space/background/medium/tt47021035/img",
+   "description": "New series Nov 12 · Critics 91% · Audience 71%"
   },
   {
    "id": "tt8014982",
@@ -214,16 +232,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt8014982/img",
    "background": "https://images.metahub.space/background/medium/tt8014982/img",
-   "description": "New series Nov 11 · Critics 88% · Audience 93%"
-  },
-  {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "Heart of the Beast",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt7526136/img",
-   "background": "https://images.metahub.space/background/medium/tt7526136/img",
-   "description": "Streaming Nov 10 · Critics 84% · Audience 94%"
+   "description": "New series Nov 11 · Netflix · Critics 88% · Audience 93%"
   },
   {
    "id": "tt34384661",
@@ -253,6 +262,15 @@
    "description": "In theaters Nov 6 · Critics 99% · Audience 89%"
   },
   {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt37803364/img",
+   "description": "Streaming Nov 6 · Netflix · IMDb 7.7"
+  },
+  {
    "id": "tt36482679",
    "type": "movie",
    "name": "The Only Living Pickpocket in New York",
@@ -260,6 +278,15 @@
    "poster": "https://images.metahub.space/poster/small/tt36482679/img",
    "background": "https://images.metahub.space/background/medium/tt36482679/img",
    "description": "In theaters Oct 30 · Critics 97% · Audience 90%"
+  },
+  {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nocturne",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/354518072/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt26598805/img",
+   "description": "New series Oct 30 · Apple TV+"
   },
   {
    "id": "tt9213874",
@@ -298,13 +325,31 @@
    "description": "In theaters Oct 23 · Critics 93% · Audience 79%"
   },
   {
+   "id": "tt39980704",
+   "type": "series",
+   "name": "Yaga",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt39980704/img",
+   "background": "https://images.metahub.space/background/medium/tt39980704/img",
+   "description": "New series Oct 23 · Critics 76% · Audience 82%"
+  },
+  {
    "id": "tt21952924",
    "type": "series",
    "name": "Phony",
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt21952924/img",
    "background": "https://images.metahub.space/background/medium/tt21952924/img",
-   "description": "New series Oct 20 · Critics 95% · Audience 79%"
+   "description": "New series Oct 20 · Hulu / Disney+ · Critics 95% · Audience 79%"
+  },
+  {
+   "id": "tt23148340",
+   "type": "series",
+   "name": "Crystal Lake",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/354826679/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt23148340/img",
+   "description": "New series Oct 15 · Peacock · IMDb 7.8"
   },
   {
    "id": "tt23112594",
@@ -313,7 +358,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt23112594/img",
    "background": "https://images.metahub.space/background/medium/tt23112594/img",
-   "description": "New series Oct 13 · Critics 86% · Audience 84%"
+   "description": "New series Oct 13 · Disney+ · Critics 86% · Audience 84%"
   },
   {
    "id": "tt33270224",
@@ -322,7 +367,16 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt33270224/img",
    "background": "https://images.metahub.space/background/medium/tt33270224/img",
-   "description": "New series Oct 9 · Critics 100% · Audience 78%"
+   "description": "New series Oct 9 · Paramount+ · Critics 100% · Audience 78%"
+  },
+  {
+   "id": "tt35854736",
+   "type": "series",
+   "name": "Avatar: Seven Havens",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt35854736/img",
+   "background": "https://images.metahub.space/background/medium/tt35854736/img",
+   "description": "New series Oct 9 · Paramount+ · Critics 100% · Audience 81%"
   },
   {
    "id": "tt11540908",
@@ -331,7 +385,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt11540908/img",
    "background": "https://images.metahub.space/background/medium/tt11540908/img",
-   "description": "New series Oct 7 · Critics 85% · Audience 82%"
+   "description": "New series Oct 7 · Prime Video · Critics 85% · Audience 82%"
   },
   {
    "id": "tt38504111",
@@ -349,7 +403,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt21097264/img",
    "background": "https://images.metahub.space/background/medium/tt21097264/img",
-   "description": "New series Oct 1 · Critics 86% · Audience 85%"
+   "description": "New series Oct 1 · Netflix · Critics 86% · Audience 85%"
   },
   {
    "id": "tt37972251",
