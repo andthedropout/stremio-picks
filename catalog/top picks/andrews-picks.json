@@ -37,6 +37,24 @@
    "description": "Villeneuve and Gyllenhaal; Sicario's director doing a Gone Girl-grade abduction thriller."
   },
   {
+   "id": "tt4846232",
+   "type": "movie",
+   "name": "Good Time",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt4846232/img",
+   "background": "https://images.metahub.space/background/medium/tt4846232/img",
+   "description": "Robert Pattinson's best performance; a frantic one-night heist gone wrong (Safdie brothers, A24)."
+  },
+  {
+   "id": "tt2345737",
+   "type": "movie",
+   "name": "The Rover",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2345737/img",
+   "background": "https://images.metahub.space/background/medium/tt2345737/img",
+   "description": "Pattinson and Guy Pearce in a bleak Australian collapse; gorgeous and tense (A24)."
+  },
+  {
    "id": "tt4643084",
    "type": "series",
    "name": "Counterpart",
@@ -199,15 +217,6 @@
    "description": "Malick; a farmer who refuses to swear to Hitler on faith. Beautiful and wrenching."
   },
   {
-   "id": "tt7049682",
-   "type": "series",
-   "name": "Watchmen",
-   "releaseInfo": "2019",
-   "poster": "https://images.metahub.space/poster/small/tt7049682/img",
-   "background": "https://images.metahub.space/background/medium/tt7049682/img",
-   "description": "HBO; Damon Lindelof's sequel to the comic, one of the smartest premises on TV."
-  },
-  {
    "id": "tt5753856",
    "type": "series",
    "name": "Dark",
@@ -235,15 +244,6 @@
    "description": "Villeneuve before Sicario; a family mystery with a gut-punch ending."
   },
   {
-   "id": "tt1663202",
-   "type": "movie",
-   "name": "The Revenant",
-   "releaseInfo": "2015",
-   "poster": "https://images.metahub.space/poster/small/tt1663202/img",
-   "background": "https://images.metahub.space/background/medium/tt1663202/img",
-   "description": "Tom Hardy vs DiCaprio; brutal survival, stunning photography."
-  },
-  {
    "id": "tt2692904",
    "type": "movie",
    "name": "Locke",
@@ -251,15 +251,6 @@
    "poster": "https://images.metahub.space/poster/small/tt2692904/img",
    "background": "https://images.metahub.space/background/medium/tt2692904/img",
    "description": "Tom Hardy alone in a car for 85 minutes, and it's gripping."
-  },
-  {
-   "id": "tt0470752",
-   "type": "movie",
-   "name": "Ex Machina",
-   "releaseInfo": "2014",
-   "poster": "https://images.metahub.space/poster/small/tt0470752/img",
-   "background": "https://images.metahub.space/background/medium/tt0470752/img",
-   "description": "Alex Garland (Annihilation, Devs); a small, perfect AI thriller."
   },
   {
    "id": "tt1706620",
@@ -271,15 +262,6 @@
    "description": "Bong Joon-ho sci-fi; the train class war before Mickey 17."
   },
   {
-   "id": "tt2872718",
-   "type": "movie",
-   "name": "Nightcrawler",
-   "releaseInfo": "2014",
-   "poster": "https://images.metahub.space/poster/small/tt2872718/img",
-   "background": "https://images.metahub.space/background/medium/tt2872718/img",
-   "description": "Gyllenhaal's best: a sociopath selling crime footage to the news."
-  },
-  {
    "id": "tt2582782",
    "type": "movie",
    "name": "Hell or High Water",
@@ -287,15 +269,6 @@
    "poster": "https://images.metahub.space/poster/small/tt2582782/img",
    "background": "https://images.metahub.space/background/medium/tt2582782/img",
    "description": "Written by Sicario's writer; No Country territory, Texas bank robbers."
-  },
-  {
-   "id": "tt0469494",
-   "type": "movie",
-   "name": "There Will Be Blood",
-   "releaseInfo": "2007",
-   "poster": "https://images.metahub.space/poster/small/tt0469494/img",
-   "background": "https://images.metahub.space/background/medium/tt0469494/img",
-   "description": "PTA (One Battle After Another) at his peak."
   },
   {
    "id": "tt10155688",
