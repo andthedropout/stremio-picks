@@ -1,6 +1,24 @@
 {
  "metas": [
   {
+   "id": "tt5348176",
+   "type": "series",
+   "name": "Barry",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt5348176/img",
+   "background": "https://images.metahub.space/background/medium/tt5348176/img",
+   "description": "HBO: a hitman joins an acting class. Veep/Curb-level comedy that turns really dark."
+  },
+  {
+   "id": "tt11815682",
+   "type": "series",
+   "name": "Hacks",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt11815682/img",
+   "background": "https://images.metahub.space/background/medium/tt11815682/img",
+   "description": "HBO; a Vegas comic and a Gen-Z writer. Sharpest comedy writing on TV now."
+  },
+  {
    "id": "tt4647692",
    "type": "series",
    "name": "Letterkenny",
@@ -17,6 +35,33 @@
    "poster": "https://images.metahub.space/poster/small/tt8634332/img",
    "background": "https://images.metahub.space/background/medium/tt8634332/img",
    "description": "Danny McBride's megachurch family; South Park/Always Sunny edge with real production."
+  },
+  {
+   "id": "tt15677150",
+   "type": "series",
+   "name": "Shrinking",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt15677150/img",
+   "background": "https://images.metahub.space/background/medium/tt15677150/img",
+   "description": "Apple TV+; Jason Segel and Harrison Ford as therapists. Funny with heart."
+  },
+  {
+   "id": "tt0459159",
+   "type": "series",
+   "name": "The Thick of It",
+   "releaseInfo": "2005",
+   "poster": "https://images.metahub.space/poster/small/tt0459159/img",
+   "background": "https://images.metahub.space/background/medium/tt0459159/img",
+   "description": "The British show Veep was built from; insults as an art form."
+  },
+  {
+   "id": "tt12074628",
+   "type": "series",
+   "name": "Smiling Friends",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt12074628/img",
+   "background": "https://images.metahub.space/background/medium/tt12074628/img",
+   "description": "Adult Swim; for the Rick and Morty side: deranged and very funny."
   },
   {
    "id": "tt2467372",
@@ -46,15 +91,6 @@
    "description": "The Office's cringe plus tech-startup idiocy; sharp writing."
   },
   {
-   "id": "tt1759761",
-   "type": "series",
-   "name": "Veep",
-   "releaseInfo": "2012",
-   "poster": "https://images.metahub.space/poster/small/tt1759761/img",
-   "background": "https://images.metahub.space/background/medium/tt1759761/img",
-   "description": "The best-written insults on TV; politics as workplace comedy."
-  },
-  {
    "id": "tt1439629",
    "type": "series",
    "name": "Community",
@@ -73,15 +109,6 @@
    "description": "For the Adventure Time side: sci-fi jokes with real heart."
   },
   {
-   "id": "tt14218830",
-   "type": "series",
-   "name": "Abbott Elementary",
-   "releaseInfo": "2021",
-   "poster": "https://images.metahub.space/poster/small/tt14218830/img",
-   "background": "https://images.metahub.space/background/medium/tt14218830/img",
-   "description": "The Office's mockumentary format, done right for now."
-  },
-  {
    "id": "tt3799694",
    "type": "movie",
    "name": "The Nice Guys",
@@ -89,6 +116,15 @@
    "poster": "https://images.metahub.space/poster/small/tt3799694/img",
    "background": "https://images.metahub.space/background/medium/tt3799694/img",
    "description": "Gosling and Crowe as idiot detectives in '70s LA; Shane Black's best."
+  },
+  {
+   "id": "tt0780536",
+   "type": "movie",
+   "name": "In Bruges",
+   "releaseInfo": "2008",
+   "poster": "https://images.metahub.space/poster/small/tt0780536/img",
+   "background": "https://images.metahub.space/background/medium/tt0780536/img",
+   "description": "Best-written dark comedy of its decade; Tarantino fans' favourite non-Tarantino."
   },
   {
    "id": "tt0425112",
@@ -125,15 +161,6 @@
    "poster": "https://images.metahub.space/poster/small/tt4698684/img",
    "background": "https://images.metahub.space/background/medium/tt4698684/img",
    "description": "Taika Waititi; a kid and a grump on the run in New Zealand. Warm and funny."
-  },
-  {
-   "id": "tt3960412",
-   "type": "movie",
-   "name": "Popstar: Never Stop Never Stopping",
-   "releaseInfo": "2016",
-   "poster": "https://images.metahub.space/poster/small/tt3960412/img",
-   "background": "https://images.metahub.space/background/medium/tt3960412/img",
-   "description": "Lonely Island pop-star mockumentary; dumb-smart."
   },
   {
    "id": "tt20215968",

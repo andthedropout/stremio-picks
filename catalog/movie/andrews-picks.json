@@ -10,13 +10,13 @@
    "description": "On your to-watch list."
   },
   {
-   "id": "tt1392214",
-   "type": "movie",
-   "name": "Prisoners",
-   "releaseInfo": "2013",
-   "poster": "https://images.metahub.space/poster/small/tt1392214/img",
-   "background": "https://images.metahub.space/background/medium/tt1392214/img",
-   "description": "Villeneuve and Gyllenhaal; Sicario's director doing a Gone Girl-grade abduction thriller."
+   "id": "tt2401256",
+   "type": "series",
+   "name": "The Night Of",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt2401256/img",
+   "background": "https://images.metahub.space/background/medium/tt2401256/img",
+   "description": "HBO miniseries; the closest thing to True Detective S1's weight and writing."
   },
   {
    "id": "tt5290382",
@@ -28,6 +28,15 @@
    "description": "Fincher's FBI serial-killer interviews; Gone Girl and Se7en craft, much better writing."
   },
   {
+   "id": "tt1392214",
+   "type": "movie",
+   "name": "Prisoners",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt1392214/img",
+   "background": "https://images.metahub.space/background/medium/tt1392214/img",
+   "description": "Villeneuve and Gyllenhaal; Sicario's director doing a Gone Girl-grade abduction thriller."
+  },
+  {
    "id": "tt4643084",
    "type": "series",
    "name": "Counterpart",
@@ -35,6 +44,24 @@
    "poster": "https://images.metahub.space/poster/small/tt4643084/img",
    "background": "https://images.metahub.space/background/medium/tt4643084/img",
    "description": "Closest thing to Dark Matter: a man meets his harder self from a parallel world."
+  },
+  {
+   "id": "tt2234003",
+   "type": "movie",
+   "name": "Calvary",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2234003/img",
+   "background": "https://images.metahub.space/background/medium/tt2234003/img",
+   "description": "Faith with real depth, like Silence: a priest given a week to live by a parishioner."
+  },
+  {
+   "id": "tt4301160",
+   "type": "series",
+   "name": "Black Bird",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt4301160/img",
+   "background": "https://images.metahub.space/background/medium/tt4301160/img",
+   "description": "Apple TV+: Taron Egerton and a chilling Paul Walter Hauser; prison-cell True Detective."
   },
   {
    "id": "tt0353969",
@@ -55,6 +82,15 @@
    "description": "Park Chan-wook con-artist thriller with Gone Girl-level twists; gorgeous."
   },
   {
+   "id": "tt7772588",
+   "type": "series",
+   "name": "For All Mankind",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt7772588/img",
+   "background": "https://images.metahub.space/background/medium/tt7772588/img",
+   "description": "Apple TV+ alternate history: the USSR reaches the moon first. Premise-driven and it gets better every season."
+  },
+  {
    "id": "tt2316411",
    "type": "movie",
    "name": "Enemy",
@@ -62,15 +98,6 @@
    "poster": "https://images.metahub.space/poster/small/tt2316411/img",
    "background": "https://images.metahub.space/background/medium/tt2316411/img",
    "description": "Villeneuve and Gyllenhaal again: a man finds his double. Shutter Island-grade puzzle."
-  },
-  {
-   "id": "tt0443706",
-   "type": "movie",
-   "name": "Zodiac",
-   "releaseInfo": "2007",
-   "poster": "https://images.metahub.space/poster/small/tt0443706/img",
-   "background": "https://images.metahub.space/background/medium/tt0443706/img",
-   "description": "Fincher and Gyllenhaal; obsession with an unsolved case."
   },
   {
    "id": "tt11680642",
@@ -82,22 +109,13 @@
    "description": "Animated Black Mirror over a full arc: uploaded minds, then the world."
   },
   {
-   "id": "tt2582782",
+   "id": "tt6053438",
    "type": "movie",
-   "name": "Hell or High Water",
-   "releaseInfo": "2016",
-   "poster": "https://images.metahub.space/poster/small/tt2582782/img",
-   "background": "https://images.metahub.space/background/medium/tt2582782/img",
-   "description": "Written by Sicario's writer; No Country territory, Texas bank robbers."
-  },
-  {
-   "id": "tt2543164",
-   "type": "movie",
-   "name": "Arrival",
-   "releaseInfo": "2016",
-   "poster": "https://images.metahub.space/poster/small/tt2543164/img",
-   "background": "https://images.metahub.space/background/medium/tt2543164/img",
-   "description": "Villeneuve; first contact solved through language, like Hail Mary."
+   "name": "First Reformed",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt6053438/img",
+   "background": "https://images.metahub.space/background/medium/tt6053438/img",
+   "description": "Paul Schrader; a pastor's crisis of faith. Serious and not cheesy, Silence-adjacent."
   },
   {
    "id": "tt2802850",
@@ -109,13 +127,40 @@
    "description": "Season 1 is No Country for Old Men as TV."
   },
   {
-   "id": "tt2798920",
+   "id": "tt0443706",
    "type": "movie",
-   "name": "Annihilation",
-   "releaseInfo": "2018",
-   "poster": "https://images.metahub.space/poster/small/tt2798920/img",
-   "background": "https://images.metahub.space/background/medium/tt2798920/img",
-   "description": "Alex Garland (Devs, Men); a zone that rewrites everything inside it."
+   "name": "Zodiac",
+   "releaseInfo": "2007",
+   "poster": "https://images.metahub.space/poster/small/tt0443706/img",
+   "background": "https://images.metahub.space/background/medium/tt0443706/img",
+   "description": "Fincher and Gyllenhaal; obsession with an unsolved case."
+  },
+  {
+   "id": "tt1631867",
+   "type": "movie",
+   "name": "Edge of Tomorrow",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt1631867/img",
+   "background": "https://images.metahub.space/background/medium/tt1631867/img",
+   "description": "Source Code's premise turned into a war movie; Tom Cruise relives one battle until he gets it right."
+  },
+  {
+   "id": "tt2699128",
+   "type": "series",
+   "name": "The Leftovers",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2699128/img",
+   "background": "https://images.metahub.space/background/medium/tt2699128/img",
+   "description": "HBO; 2% of the world vanishes. Season 2 is all-time TV, and the faith questions run deep."
+  },
+  {
+   "id": "tt2543164",
+   "type": "movie",
+   "name": "Arrival",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt2543164/img",
+   "background": "https://images.metahub.space/background/medium/tt2543164/img",
+   "description": "Villeneuve; first contact solved through language, like Hail Mary."
   },
   {
    "id": "tt4158110",
@@ -127,22 +172,31 @@
    "description": "Fight Club energy as a four-season hacker drama; every season reframes the last."
   },
   {
-   "id": "tt0780536",
-   "type": "movie",
-   "name": "In Bruges",
-   "releaseInfo": "2008",
-   "poster": "https://images.metahub.space/poster/small/tt0780536/img",
-   "background": "https://images.metahub.space/background/medium/tt0780536/img",
-   "description": "Best-written dark comedy of its decade; Tarantino fans' favourite non-Tarantino."
+   "id": "tt2649356",
+   "type": "series",
+   "name": "Sharp Objects",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt2649356/img",
+   "background": "https://images.metahub.space/background/medium/tt2649356/img",
+   "description": "HBO Southern-gothic murder mystery; True Detective-grade atmosphere."
   },
   {
-   "id": "tt1706620",
+   "id": "tt5827916",
    "type": "movie",
-   "name": "Snowpiercer",
-   "releaseInfo": "2013",
-   "poster": "https://images.metahub.space/poster/small/tt1706620/img",
-   "background": "https://images.metahub.space/background/medium/tt1706620/img",
-   "description": "Bong Joon-ho sci-fi; the train class war before Mickey 17."
+   "name": "A Hidden Life",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt5827916/img",
+   "background": "https://images.metahub.space/background/medium/tt5827916/img",
+   "description": "Malick; a farmer who refuses to swear to Hitler on faith. Beautiful and wrenching."
+  },
+  {
+   "id": "tt2798920",
+   "type": "movie",
+   "name": "Annihilation",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt2798920/img",
+   "background": "https://images.metahub.space/background/medium/tt2798920/img",
+   "description": "Alex Garland (Devs, Men); a zone that rewrites everything inside it."
   },
   {
    "id": "tt2397535",
@@ -154,24 +208,6 @@
    "description": "Small time-travel film with a paradox that closes; go in blind."
   },
   {
-   "id": "tt2872718",
-   "type": "movie",
-   "name": "Nightcrawler",
-   "releaseInfo": "2014",
-   "poster": "https://images.metahub.space/poster/small/tt2872718/img",
-   "background": "https://images.metahub.space/background/medium/tt2872718/img",
-   "description": "Gyllenhaal's best: a sociopath selling crime footage to the news."
-  },
-  {
-   "id": "tt1016150",
-   "type": "movie",
-   "name": "All Quiet on the Western Front",
-   "releaseInfo": "2022",
-   "poster": "https://images.metahub.space/poster/small/tt1016150/img",
-   "background": "https://images.metahub.space/background/medium/tt1016150/img",
-   "description": "Saving Private Ryan-grade war film, WWI, stunning photography."
-  },
-  {
    "id": "tt7366338",
    "type": "series",
    "name": "Chernobyl",
@@ -179,6 +215,15 @@
    "poster": "https://images.metahub.space/poster/small/tt7366338/img",
    "background": "https://images.metahub.space/background/medium/tt7366338/img",
    "description": "Five episodes, near-perfect writing; disaster as a thriller."
+  },
+  {
+   "id": "tt7049682",
+   "type": "series",
+   "name": "Watchmen",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt7049682/img",
+   "background": "https://images.metahub.space/background/medium/tt7049682/img",
+   "description": "HBO; Damon Lindelof's sequel to the comic, one of the smartest premises on TV."
   }
  ],
  "cacheMaxAge": 300

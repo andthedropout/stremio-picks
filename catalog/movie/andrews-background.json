@@ -10,6 +10,15 @@
    "description": "Reacher fans' best next show: a US marshal in Kentucky, great dialogue, 6 seasons."
   },
   {
+   "id": "tt5875444",
+   "type": "series",
+   "name": "Slow Horses",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt5875444/img",
+   "background": "https://images.metahub.space/background/medium/tt5875444/img",
+   "description": "Apple TV+ spy show with Gary Oldman; funny, tense, short seasons."
+  },
+  {
    "id": "tt3502248",
    "type": "series",
    "name": "Bosch",
@@ -125,6 +134,24 @@
    "poster": "https://images.metahub.space/poster/small/tt1745960/img",
    "background": "https://images.metahub.space/background/medium/tt1745960/img",
    "description": "Big crowd-pleaser, flawlessly made."
+  },
+  {
+   "id": "tt0172495",
+   "type": "movie",
+   "name": "Gladiator",
+   "releaseInfo": "2000",
+   "poster": "https://images.metahub.space/poster/small/tt0172495/img",
+   "background": "https://images.metahub.space/background/medium/tt0172495/img",
+   "description": "Classic big swing, the Kingdom of Heaven director at his best."
+  },
+  {
+   "id": "tt0311113",
+   "type": "movie",
+   "name": "Master and Commander: The Far Side of the World",
+   "releaseInfo": "2003",
+   "poster": "https://images.metahub.space/poster/small/tt0311113/img",
+   "background": "https://images.metahub.space/background/medium/tt0311113/img",
+   "description": "Easy to sink into: a beautifully made naval adventure."
   }
  ],
  "cacheMaxAge": 300
