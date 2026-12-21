@@ -244,15 +244,6 @@
    "description": "Apple TV+ · IMDb 8.5 · 2021"
   },
   {
-   "id": "tt22248376",
-   "type": "series",
-   "name": "Frieren: Beyond Journey's End",
-   "releaseInfo": "2023–",
-   "poster": "https://images.justwatch.com/poster/308526633/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt22248376/img",
-   "description": "Hulu · IMDb 8.9 · 2023–"
-  },
-  {
    "id": "tt42221705",
    "type": "movie",
    "name": "Cardboard Wars",
@@ -359,6 +350,15 @@
    "poster": "https://images.justwatch.com/poster/308874453/s332/img",
    "background": "https://images.metahub.space/background/medium/tt0353049/img",
    "description": "Paramount+ · IMDb 8.8 · 2003–2006"
+  },
+  {
+   "id": "tt20859904",
+   "type": "series",
+   "name": "Beavis and Butt-Head",
+   "releaseInfo": "2022–",
+   "poster": "https://images.justwatch.com/poster/338357094/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt20859904/img",
+   "description": "Paramount+ · IMDb 8.4 · 2022–"
   }
  ],
  "cacheMaxAge": 300

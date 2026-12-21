@@ -316,33 +316,6 @@
    "description": "Prime Video / Peacock · IMDb 8.4 · 2005–2020"
   },
   {
-   "id": "tt1405406",
-   "type": "series",
-   "name": "The Vampire Diaries",
-   "releaseInfo": "2009–2017",
-   "poster": "https://images.justwatch.com/poster/181451675/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt1405406/img",
-   "description": "HBO Max / Peacock · IMDb 7.7 · 2009–2017"
-  },
-  {
-   "id": "tt11540908",
-   "type": "series",
-   "name": "Carrie",
-   "releaseInfo": "2026–",
-   "poster": "https://images.justwatch.com/poster/350899399/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt11540908/img",
-   "description": "Prime Video · IMDb 7.8 · 2026–"
-  },
-  {
-   "id": "tt23148340",
-   "type": "series",
-   "name": "Crystal Lake",
-   "releaseInfo": "2026–",
-   "poster": "https://images.justwatch.com/poster/354826679/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt23148340/img",
-   "description": "Peacock · IMDb 7.8 · 2026–"
-  },
-  {
    "id": "tt2243973",
    "type": "series",
    "name": "Hannibal",
@@ -359,6 +332,33 @@
    "poster": "https://images.metahub.space/poster/small/tt0397150/img",
    "background": "https://images.metahub.space/background/medium/tt0397150/img",
    "description": "IMDb 8.5 · 2004"
+  },
+  {
+   "id": "tt4189022",
+   "type": "series",
+   "name": "Ash vs Evil Dead",
+   "releaseInfo": "2015–2018",
+   "poster": "https://images.metahub.space/poster/small/tt4189022/img",
+   "background": "https://images.metahub.space/background/medium/tt4189022/img",
+   "description": "IMDb 8.4 · 2015–2018"
+  },
+  {
+   "id": "tt0184135",
+   "type": "series",
+   "name": "The League of Gentlemen",
+   "releaseInfo": "1999–2017",
+   "poster": "https://images.metahub.space/poster/small/tt0184135/img",
+   "background": "https://images.metahub.space/background/medium/tt0184135/img",
+   "description": "IMDb 8.4 · 1999–2017"
+  },
+  {
+   "id": "tt1139797",
+   "type": "movie",
+   "name": "Let the Right One In",
+   "releaseInfo": "2008",
+   "poster": "https://images.justwatch.com/poster/309794892/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1139797/img",
+   "description": "Peacock · IMDb 7.8 · 2008"
   }
  ],
  "cacheMaxAge": 300
