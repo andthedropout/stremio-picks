@@ -46,6 +46,15 @@
    "description": "Korean zombie plague in a medieval court; the zombie show that's actually great."
   },
   {
+   "id": "tt35892608",
+   "type": "movie",
+   "name": "Undertone",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt35892608/img",
+   "background": "https://images.metahub.space/background/medium/tt35892608/img",
+   "description": "A24, 2026: a paranormal podcaster gets audio files she shouldn't play. Backrooms-style dread."
+  },
+  {
    "id": "tt0816556",
    "type": "movie",
    "name": "Lake Mungo",
@@ -206,6 +215,15 @@
    "poster": "https://images.metahub.space/poster/small/tt1788391/img",
    "background": "https://images.metahub.space/background/medium/tt1788391/img",
    "description": "British hitmen take a job that turns into something pagan and awful."
+  },
+  {
+   "id": "tt0884328",
+   "type": "movie",
+   "name": "The Mist",
+   "releaseInfo": "2007",
+   "poster": "https://images.metahub.space/poster/small/tt0884328/img",
+   "background": "https://images.metahub.space/background/medium/tt0884328/img",
+   "description": "Stephen King's monsters in the fog, with one of the darkest endings ever."
   },
   {
    "id": "tt3235888",

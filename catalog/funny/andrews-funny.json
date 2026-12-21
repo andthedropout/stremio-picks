@@ -64,6 +64,15 @@
    "description": "Adult Swim; for the Rick and Morty side: deranged and very funny."
   },
   {
+   "id": "tt22074164",
+   "type": "series",
+   "name": "Jury Duty Presents",
+   "releaseInfo": "2023–2026",
+   "poster": "https://images.metahub.space/poster/small/tt22074164/img",
+   "background": "https://images.metahub.space/background/medium/tt22074164/img",
+   "description": "A fake trial where everyone but one man is an actor; Nathan Fielder-style cringe with a big heart."
+  },
+  {
    "id": "tt11813216",
    "type": "movie",
    "name": "The Banshees of Inisherin",
@@ -89,6 +98,15 @@
    "poster": "https://images.metahub.space/poster/small/tt3799694/img",
    "background": "https://images.metahub.space/background/medium/tt3799694/img",
    "description": "Gosling and Crowe as idiot detectives in '70s LA; Shane Black's best."
+  },
+  {
+   "id": "tt30505698",
+   "type": "movie",
+   "name": "Friendship",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt30505698/img",
+   "background": "https://images.metahub.space/background/medium/tt30505698/img",
+   "description": "Tim Robinson befriends Paul Rudd and ruins it; I Think You Should Leave as a movie (A24)."
   },
   {
    "id": "tt8036976",
