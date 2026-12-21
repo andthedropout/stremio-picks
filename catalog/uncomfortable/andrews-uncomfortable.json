@@ -1,6 +1,15 @@
 {
  "metas": [
   {
+   "id": "tt32767294",
+   "type": "series",
+   "name": "Half Man",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt32767294/img",
+   "background": "https://images.metahub.space/background/medium/tt32767294/img",
+   "description": "Richard Gadd's follow-up to Baby Reindeer; two brothers, decades of damage. On every 2026 list."
+  },
+  {
    "id": "tt13649112",
    "type": "series",
    "name": "Baby Reindeer",
@@ -100,6 +109,15 @@
    "description": "A mother's memory of raising a son who did something terrible."
   },
   {
+   "id": "tt7375404",
+   "type": "series",
+   "name": "Kidding",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt7375404/img",
+   "background": "https://images.metahub.space/background/medium/tt7375404/img",
+   "description": "Jim Carrey as a kids' TV host falling apart; Michel Gondry directs. Sweet and devastating."
+  },
+  {
    "id": "tt7014006",
    "type": "movie",
    "name": "Eighth Grade",
@@ -145,6 +163,15 @@
    "description": "One cowardly second on a ski trip unravels a family; comic and excruciating."
   },
   {
+   "id": "tt0154420",
+   "type": "movie",
+   "name": "The Celebration",
+   "releaseInfo": "1998",
+   "poster": "https://images.metahub.space/poster/small/tt0154420/img",
+   "background": "https://images.metahub.space/background/medium/tt0154420/img",
+   "description": "A family birthday dinner where the eldest son stands up to give a speech. Brutal."
+  },
+  {
    "id": "tt9764362",
    "type": "movie",
    "name": "The Menu",
@@ -179,6 +206,15 @@
    "poster": "https://images.metahub.space/poster/small/tt3398228/img",
    "background": "https://images.metahub.space/background/medium/tt3398228/img",
    "description": "The saddest cartoon ever made; funny, then gutting. Rick and Morty fans' grown-up pick."
+  },
+  {
+   "id": "tt8772296",
+   "type": "series",
+   "name": "Euphoria",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt8772296/img",
+   "background": "https://images.metahub.space/background/medium/tt8772296/img",
+   "description": "HBO teens in freefall; gorgeous and upsetting."
   },
   {
    "id": "tt6517320",
@@ -260,6 +296,15 @@
    "poster": "https://images.metahub.space/poster/small/tt17351924/img",
    "background": "https://images.metahub.space/background/medium/tt17351924/img",
    "description": "Barry Keoghan at an aristocrat's estate; gorgeous and nasty."
+  },
+  {
+   "id": "tt11161474",
+   "type": "movie",
+   "name": "Pieces of a Woman",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt11161474/img",
+   "background": "https://images.metahub.space/background/medium/tt11161474/img",
+   "description": "A 25-minute single-take home birth and what it does to a couple."
   }
  ],
  "cacheMaxAge": 300

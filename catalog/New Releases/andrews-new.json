@@ -271,6 +271,15 @@
    "description": "Streaming Nov 6 · Netflix · IMDb 7.7"
   },
   {
+   "id": "tt39325975",
+   "type": "series",
+   "name": "The Remarried Empress",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt39325975/img",
+   "background": "https://images.metahub.space/background/medium/tt39325975/img",
+   "description": "New series Nov 3 · Critics 100% · Audience 83%"
+  },
+  {
    "id": "tt36482679",
    "type": "movie",
    "name": "The Only Living Pickpocket in New York",
@@ -343,6 +352,24 @@
    "description": "New series Oct 20 · Hulu / Disney+ · Critics 95% · Audience 79%"
   },
   {
+   "id": "tt6262770",
+   "type": "movie",
+   "name": "Tenzing",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/354677231/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt6262770/img",
+   "description": "Streaming Oct 16 · Apple TV+ · IMDb 7.7"
+  },
+  {
+   "id": "tt13609648",
+   "type": "movie",
+   "name": "Sense and Sensibility",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/345831179/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt13609648/img",
+   "description": "Streaming Oct 16 · Peacock · IMDb 7.2"
+  },
+  {
    "id": "tt23148340",
    "type": "series",
    "name": "Crystal Lake",
@@ -379,15 +406,6 @@
    "description": "New series Oct 9 · Paramount+ · Critics 100% · Audience 81%"
   },
   {
-   "id": "tt11540908",
-   "type": "series",
-   "name": "Carrie",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt11540908/img",
-   "background": "https://images.metahub.space/background/medium/tt11540908/img",
-   "description": "New series Oct 7 · Prime Video · Critics 85% · Audience 82%"
-  },
-  {
    "id": "tt38504111",
    "type": "series",
    "name": "Small Prophets",
@@ -395,6 +413,15 @@
    "poster": "https://images.metahub.space/poster/small/tt38504111/img",
    "background": "https://images.metahub.space/background/medium/tt38504111/img",
    "description": "New series Oct 7 · Critics 100% · Audience 94%"
+  },
+  {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt11540908/img",
+   "background": "https://images.metahub.space/background/medium/tt11540908/img",
+   "description": "New series Oct 7 · Prime Video · Critics 85% · Audience 82%"
   },
   {
    "id": "tt21097264",
@@ -413,6 +440,24 @@
    "poster": "https://images.metahub.space/poster/small/tt37972251/img",
    "background": "https://images.metahub.space/background/medium/tt37972251/img",
    "description": "New series Oct 1 · Critics 85% · Audience 63%"
+  },
+  {
+   "id": "tt33539520",
+   "type": "series",
+   "name": "Neagley",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/354898861/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt33539520/img",
+   "description": "New series Sep 16 · Prime Video · IMDb 7.7"
+  },
+  {
+   "id": "tt6037988",
+   "type": "series",
+   "name": "Last Seen",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt6037988/img",
+   "background": "https://images.metahub.space/background/medium/tt6037988/img",
+   "description": "New series Sep 9 · Apple TV+ · Critics 89% · Audience 61%"
   }
  ],
  "cacheMaxAge": 300

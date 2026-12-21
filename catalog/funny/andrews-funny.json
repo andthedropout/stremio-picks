@@ -28,6 +28,15 @@
    "description": "Danny McBride's megachurch family; South Park/Always Sunny edge with real production."
   },
   {
+   "id": "tt4686844",
+   "type": "movie",
+   "name": "The Death of Stalin",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt4686844/img",
+   "background": "https://images.metahub.space/background/medium/tt4686844/img",
+   "description": "Veep's creator on Stalin's funeral; the funniest awful people in history."
+  },
+  {
    "id": "tt15677150",
    "type": "series",
    "name": "Shrinking",
@@ -55,13 +64,13 @@
    "description": "Adult Swim; for the Rick and Morty side: deranged and very funny."
   },
   {
-   "id": "tt3799694",
+   "id": "tt11813216",
    "type": "movie",
-   "name": "The Nice Guys",
-   "releaseInfo": "2016",
-   "poster": "https://images.metahub.space/poster/small/tt3799694/img",
-   "background": "https://images.metahub.space/background/medium/tt3799694/img",
-   "description": "Gosling and Crowe as idiot detectives in '70s LA; Shane Black's best."
+   "name": "The Banshees of Inisherin",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt11813216/img",
+   "background": "https://images.metahub.space/background/medium/tt11813216/img",
+   "description": "In Bruges' writer, director and stars again; a friendship breakup that's hilarious and bleak."
   },
   {
    "id": "tt0780536",
@@ -71,6 +80,24 @@
    "poster": "https://images.metahub.space/poster/small/tt0780536/img",
    "background": "https://images.metahub.space/background/medium/tt0780536/img",
    "description": "Best-written dark comedy of its decade; Tarantino fans' favourite non-Tarantino."
+  },
+  {
+   "id": "tt3799694",
+   "type": "movie",
+   "name": "The Nice Guys",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt3799694/img",
+   "background": "https://images.metahub.space/background/medium/tt3799694/img",
+   "description": "Gosling and Crowe as idiot detectives in '70s LA; Shane Black's best."
+  },
+  {
+   "id": "tt8036976",
+   "type": "movie",
+   "name": "Send Help",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt8036976/img",
+   "background": "https://images.metahub.space/background/medium/tt8036976/img",
+   "description": "Sam Raimi; a boss and his assistant stranded on an island. 2026's most fun theater night."
   },
   {
    "id": "tt2704998",
@@ -172,6 +199,51 @@
    "description": "Two idiot ad men in Detroit; warm and stupid."
   },
   {
+   "id": "tt4288182",
+   "type": "series",
+   "name": "Atlanta",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt4288182/img",
+   "background": "https://images.metahub.space/background/medium/tt4288182/img",
+   "description": "Donald Glover's surreal Atlanta; some episodes are funnier than anything, some are horror."
+  },
+  {
+   "id": "tt13623580",
+   "type": "series",
+   "name": "Reservation Dogs",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt13623580/img",
+   "background": "https://images.metahub.space/background/medium/tt13623580/img",
+   "description": "Four Native teens in Oklahoma; funny, sad, completely original."
+  },
+  {
+   "id": "tt7658402",
+   "type": "series",
+   "name": "Harley Quinn",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt7658402/img",
+   "background": "https://images.metahub.space/background/medium/tt7658402/img",
+   "description": "Adult DC animation that's genuinely hilarious; Invincible's funny cousin."
+  },
+  {
+   "id": "tt1341167",
+   "type": "movie",
+   "name": "Four Lions",
+   "releaseInfo": "2010",
+   "poster": "https://images.metahub.space/poster/small/tt1341167/img",
+   "background": "https://images.metahub.space/background/medium/tt1341167/img",
+   "description": "British comedy about very stupid would-be terrorists; daring and very funny."
+  },
+  {
+   "id": "tt1931533",
+   "type": "movie",
+   "name": "Seven Psychopaths",
+   "releaseInfo": "2012",
+   "poster": "https://images.metahub.space/poster/small/tt1931533/img",
+   "background": "https://images.metahub.space/background/medium/tt1931533/img",
+   "description": "Martin McDonagh again; Sam Rockwell and Christopher Walken steal dogs."
+  },
+  {
    "id": "tt1386588",
    "type": "movie",
    "name": "The Other Guys",
@@ -217,6 +289,24 @@
    "description": "Edgar Wright's pub crawl that turns sci-fi."
   },
   {
+   "id": "tt2278388",
+   "type": "movie",
+   "name": "The Grand Budapest Hotel",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2278388/img",
+   "background": "https://images.metahub.space/background/medium/tt2278388/img",
+   "description": "Wes Anderson's best; Ralph Fiennes at full speed."
+  },
+  {
+   "id": "tt12614214",
+   "type": "series",
+   "name": "The Afterparty",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt12614214/img",
+   "background": "https://images.metahub.space/background/medium/tt12614214/img",
+   "description": "Apple TV+; a murder mystery where each episode is a different genre."
+  },
+  {
    "id": "tt3416742",
    "type": "movie",
    "name": "What We Do in the Shadows",
@@ -224,141 +314,6 @@
    "poster": "https://images.metahub.space/poster/small/tt3416742/img",
    "background": "https://images.metahub.space/background/medium/tt3416742/img",
    "description": "Taika's vampire mockumentary, the film that started the show."
-  },
-  {
-   "id": "tt10986410",
-   "type": "series",
-   "name": "Ted Lasso",
-   "releaseInfo": "2020–",
-   "poster": "https://images.justwatch.com/poster/304099436/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt10986410/img",
-   "description": "Apple TV+ · IMDb 8.7 · 2020–"
-  },
-  {
-   "id": "tt42221705",
-   "type": "movie",
-   "name": "Cardboard Wars",
-   "releaseInfo": "2026",
-   "poster": "https://images.justwatch.com/poster/354383668/s332/img",
-   "background": "",
-   "description": "Disney+ · IMDb 8.9 · 2026"
-  },
-  {
-   "id": "tt0248654",
-   "type": "series",
-   "name": "Six Feet Under",
-   "releaseInfo": "2001–2005",
-   "poster": "https://images.justwatch.com/poster/322770006/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt0248654/img",
-   "description": "HBO Max · IMDb 8.7 · 2001–2005"
-  },
-  {
-   "id": "tt12759100",
-   "type": "series",
-   "name": "Somebody Somewhere",
-   "releaseInfo": "2022–2024",
-   "poster": "https://images.justwatch.com/poster/259046902/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt12759100/img",
-   "description": "HBO Max · IMDb 8.3 · 2022–2024"
-  },
-  {
-   "id": "tt1586680",
-   "type": "series",
-   "name": "Shameless",
-   "releaseInfo": "2011–2021",
-   "poster": "https://images.justwatch.com/poster/178032707/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt1586680/img",
-   "description": "Netflix / HBO Max · IMDb 8.5 · 2011–2021"
-  },
-  {
-   "id": "tt15469618",
-   "type": "series",
-   "name": "Bad Sisters",
-   "releaseInfo": "2022–",
-   "poster": "https://images.justwatch.com/poster/299709195/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt15469618/img",
-   "description": "Apple TV+ · IMDb 8.2 · 2022–"
-  },
-  {
-   "id": "tt3526078",
-   "type": "series",
-   "name": "Schitt's Creek",
-   "releaseInfo": "2015–2020",
-   "poster": "https://images.justwatch.com/poster/162759783/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt3526078/img",
-   "description": "HBO Max / Hulu / Disney+ · IMDb 8.5 · 2015–2020"
-  },
-  {
-   "id": "tt13146488",
-   "type": "series",
-   "name": "Peacemaker",
-   "releaseInfo": "2022–2025",
-   "poster": "https://images.justwatch.com/poster/334955710/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt13146488/img",
-   "description": "HBO Max · IMDb 8.2 · 2022–2025"
-  },
-  {
-   "id": "tt0863046",
-   "type": "series",
-   "name": "Flight of the Conchords",
-   "releaseInfo": "2007–2009",
-   "poster": "https://images.justwatch.com/poster/80817319/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt0863046/img",
-   "description": "HBO Max · IMDb 8.5 · 2007–2009"
-  },
-  {
-   "id": "tt5978570",
-   "type": "series",
-   "name": "Nirvanna the Band the Show",
-   "releaseInfo": "2016–",
-   "poster": "https://images.justwatch.com/poster/302451351/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt5978570/img",
-   "description": "Hulu · IMDb 8.8 · 2016–"
-  },
-  {
-   "id": "tt0353049",
-   "type": "series",
-   "name": "Chappelle's Show",
-   "releaseInfo": "2003–2006",
-   "poster": "https://images.justwatch.com/poster/308874453/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt0353049/img",
-   "description": "Paramount+ · IMDb 8.8 · 2003–2006"
-  },
-  {
-   "id": "tt20859904",
-   "type": "series",
-   "name": "Beavis and Butt-Head",
-   "releaseInfo": "2022–",
-   "poster": "https://images.justwatch.com/poster/338357094/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt20859904/img",
-   "description": "Paramount+ · IMDb 8.4 · 2022–"
-  },
-  {
-   "id": "tt5687612",
-   "type": "series",
-   "name": "Fleabag",
-   "releaseInfo": "2016–2019",
-   "poster": "https://images.justwatch.com/poster/354796170/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt5687612/img",
-   "description": "Prime Video · IMDb 8.7 · 2016–2019"
-  },
-  {
-   "id": "tt1628033",
-   "type": "series",
-   "name": "Top Gear",
-   "releaseInfo": "2002–2022",
-   "poster": "https://images.justwatch.com/poster/8607935/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt1628033/img",
-   "description": "Prime Video / Peacock · IMDb 8.7 · 2002–2022"
-  },
-  {
-   "id": "tt0193676",
-   "type": "series",
-   "name": "Freaks and Geeks",
-   "releaseInfo": "1999–2000",
-   "poster": "https://images.justwatch.com/poster/57675904/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt0193676/img",
-   "description": "Prime Video / Paramount+ · IMDb 8.7 · 1999–2000"
   }
  ],
  "cacheMaxAge": 300
