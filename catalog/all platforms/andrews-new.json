@@ -19,15 +19,6 @@
    "description": "IMDb 8.7 · 2025–"
   },
   {
-   "id": "tt39368345",
-   "type": "series",
-   "name": "Four Hands, Two Sonatas",
-   "releaseInfo": "2026–",
-   "poster": "https://images.metahub.space/poster/small/tt39368345/img",
-   "background": "https://images.metahub.space/background/medium/tt39368345/img",
-   "description": "IMDb 8.7 · 2026–"
-  },
-  {
    "id": "tt32604054",
    "type": "series",
    "name": "Regular Show: The Lost Tapes",
@@ -35,51 +26,6 @@
    "poster": "https://images.metahub.space/poster/small/tt32604054/img",
    "background": "https://images.metahub.space/background/medium/tt32604054/img",
    "description": "IMDb 8.7 · 2026–"
-  },
-  {
-   "id": "tt36150957",
-   "type": "movie",
-   "name": "Don't Look Back in Anger",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt36150957/img",
-   "background": "https://images.metahub.space/background/medium/tt36150957/img",
-   "description": "IMDb 8.6 · 2026"
-  },
-  {
-   "id": "tt38673133",
-   "type": "series",
-   "name": "Taylor Swift: The End of an Era",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/small/tt38673133/img",
-   "background": "https://images.metahub.space/background/medium/tt38673133/img",
-   "description": "IMDb 8.6 · 2025"
-  },
-  {
-   "id": "tt32315888",
-   "type": "series",
-   "name": "Riot Women",
-   "releaseInfo": "2025–",
-   "poster": "https://images.metahub.space/poster/small/tt32315888/img",
-   "background": "https://images.metahub.space/background/medium/tt32315888/img",
-   "description": "IMDb 8.5 · 2025–"
-  },
-  {
-   "id": "tt26453092",
-   "type": "series",
-   "name": "The Mighty Nein",
-   "releaseInfo": "2025–",
-   "poster": "https://images.metahub.space/poster/small/tt26453092/img",
-   "background": "https://images.metahub.space/background/medium/tt26453092/img",
-   "description": "IMDb 8.4 · 2025–"
-  },
-  {
-   "id": "tt37884717",
-   "type": "series",
-   "name": "The Early Spring",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt37884717/img",
-   "background": "https://images.metahub.space/background/medium/tt37884717/img",
-   "description": "IMDb 8.4 · 2026"
   },
   {
    "id": "tt34809853",
@@ -100,6 +46,24 @@
    "description": "Prime Video · IMDb 8.2 · 2026"
   },
   {
+   "id": "tt37884717",
+   "type": "series",
+   "name": "The Early Spring",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt37884717/img",
+   "background": "https://images.metahub.space/background/medium/tt37884717/img",
+   "description": "IMDb 8.4 · 2026"
+  },
+  {
+   "id": "tt26453092",
+   "type": "series",
+   "name": "The Mighty Nein",
+   "releaseInfo": "2025–",
+   "poster": "https://images.metahub.space/poster/small/tt26453092/img",
+   "background": "https://images.metahub.space/background/medium/tt26453092/img",
+   "description": "IMDb 8.4 · 2025–"
+  },
+  {
    "id": "tt40197357",
    "type": "series",
    "name": "Scrubs",
@@ -118,33 +82,6 @@
    "description": "Paramount+ · IMDb 8.2 · 2026–"
   },
   {
-   "id": "tt10970762",
-   "type": "series",
-   "name": "The Testaments",
-   "releaseInfo": "2026–",
-   "poster": "https://images.justwatch.com/poster/342788348/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt10970762/img",
-   "description": "Disney+ · IMDb 8.2 · 2026–"
-  },
-  {
-   "id": "tt43749709",
-   "type": "movie",
-   "name": "Grand Theft Auto VI: An Extended Look",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt43749709/img",
-   "background": "https://images.metahub.space/background/medium/tt43749709/img",
-   "description": "IMDb 8.2 · 2026"
-  },
-  {
-   "id": "tt21097264",
-   "type": "series",
-   "name": "East of Eden",
-   "releaseInfo": "2026",
-   "poster": "https://images.justwatch.com/poster/345990721/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt21097264/img",
-   "description": "Netflix · IMDb 8.1 · 2026"
-  },
-  {
    "id": "tt33332385",
    "type": "series",
    "name": "Widow's Bay",
@@ -154,22 +91,13 @@
    "description": "Apple TV+ · IMDb 8.1 · 2026–"
   },
   {
-   "id": "tt21272942",
-   "type": "movie",
-   "name": "I Was a Stranger",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt21272942/img",
-   "background": "https://images.metahub.space/background/medium/tt21272942/img",
-   "description": "IMDb 8.0 · 2026"
-  },
-  {
-   "id": "tt43717420",
+   "id": "tt10970762",
    "type": "series",
-   "name": "The Vampire Lestat",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt43717420/img",
-   "background": "https://images.metahub.space/background/medium/tt43717420/img",
-   "description": "IMDb 8.0 · 2026"
+   "name": "The Testaments",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/342788348/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt10970762/img",
+   "description": "Disney+ · IMDb 8.2 · 2026–"
   },
   {
    "id": "tt45368240",
@@ -181,58 +109,13 @@
    "description": "IMDb 7.9 · 2026"
   },
   {
-   "id": "tt44766123",
-   "type": "movie",
-   "name": "Naza",
+   "id": "tt21097264",
+   "type": "series",
+   "name": "East of Eden",
    "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
-   "background": "https://images.metahub.space/background/medium/tt44766123/img",
-   "description": "IMDb 7.9 · 2026"
-  },
-  {
-   "id": "tt33265765",
-   "type": "series",
-   "name": "Legends",
-   "releaseInfo": "2026–",
-   "poster": "https://images.justwatch.com/poster/344298975/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt33265765/img",
-   "description": "Netflix · IMDb 7.8 · 2026–"
-  },
-  {
-   "id": "tt33546863",
-   "type": "series",
-   "name": "Off Campus",
-   "releaseInfo": "2026–",
-   "poster": "https://images.justwatch.com/poster/342690321/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt33546863/img",
-   "description": "Prime Video · IMDb 7.8 · 2026–"
-  },
-  {
-   "id": "tt11540908",
-   "type": "series",
-   "name": "Carrie",
-   "releaseInfo": "2026–",
-   "poster": "https://images.justwatch.com/poster/350899399/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt11540908/img",
-   "description": "Prime Video · IMDb 7.8 · 2026–"
-  },
-  {
-   "id": "tt23148340",
-   "type": "series",
-   "name": "Crystal Lake",
-   "releaseInfo": "2026–",
-   "poster": "https://images.justwatch.com/poster/354826679/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt23148340/img",
-   "description": "Peacock · IMDb 7.8 · 2026–"
-  },
-  {
-   "id": "tt33204276",
-   "type": "series",
-   "name": "The Madison",
-   "releaseInfo": "2026–",
-   "poster": "https://images.justwatch.com/poster/343091680/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt33204276/img",
-   "description": "Paramount+ · IMDb 7.8 · 2026–"
+   "poster": "https://images.justwatch.com/poster/345990721/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt21097264/img",
+   "description": "Netflix · IMDb 8.1 · 2026"
   },
   {
    "id": "tt23112594",
@@ -244,13 +127,40 @@
    "description": "Disney+ · IMDb 7.8 · 2026"
   },
   {
-   "id": "tt14905854",
+   "id": "tt32558705",
    "type": "movie",
-   "name": "Hamnet",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/small/tt14905854/img",
-   "background": "https://images.metahub.space/background/medium/tt14905854/img",
-   "description": "IMDb 7.8 · 2025"
+   "name": "The Hunger Games: Sunrise on the Reaping",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt32558705/img",
+   "background": "https://images.metahub.space/background/medium/tt32558705/img",
+   "description": "IMDb 7.6 · 2026"
+  },
+  {
+   "id": "tt43717420",
+   "type": "series",
+   "name": "The Vampire Lestat",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt43717420/img",
+   "background": "https://images.metahub.space/background/medium/tt43717420/img",
+   "description": "IMDb 8.0 · 2026"
+  },
+  {
+   "id": "tt33546863",
+   "type": "series",
+   "name": "Off Campus",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/342690321/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt33546863/img",
+   "description": "Prime Video · IMDb 7.8 · 2026–"
+  },
+  {
+   "id": "tt44766123",
+   "type": "movie",
+   "name": "Naza",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
+   "background": "https://images.metahub.space/background/medium/tt44766123/img",
+   "description": "IMDb 7.9 · 2026"
   },
   {
    "id": "tt26545992",
@@ -260,6 +170,60 @@
    "poster": "https://images.metahub.space/poster/small/tt26545992/img",
    "background": "https://images.metahub.space/background/medium/tt26545992/img",
    "description": "IMDb 7.8 · 2026–"
+  },
+  {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt11540908/img",
+   "description": "Prime Video · IMDb 7.8 · 2026–"
+  },
+  {
+   "id": "tt43691353",
+   "type": "series",
+   "name": "Overgeared",
+   "releaseInfo": "2026–",
+   "poster": "https://images.metahub.space/poster/small/tt43691353/img",
+   "background": "https://images.metahub.space/background/medium/tt43691353/img",
+   "description": "IMDb 7.7 · 2026–"
+  },
+  {
+   "id": "tt23148340",
+   "type": "series",
+   "name": "Crystal Lake",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/354826679/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt23148340/img",
+   "description": "Peacock · IMDb 7.8 · 2026–"
+  },
+  {
+   "id": "tt34890576",
+   "type": "movie",
+   "name": "Clayface",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+   "background": "https://images.metahub.space/background/medium/tt34890576/img",
+   "description": "IMDb 7.4 · 2026"
+  },
+  {
+   "id": "tt33204276",
+   "type": "series",
+   "name": "The Madison",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/343091680/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt33204276/img",
+   "description": "Paramount+ · IMDb 7.8 · 2026–"
+  },
+  {
+   "id": "tt14905854",
+   "type": "movie",
+   "name": "Hamnet",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt14905854/img",
+   "background": "https://images.metahub.space/background/medium/tt14905854/img",
+   "description": "IMDb 7.8 · 2025"
   },
   {
    "id": "tt37803364",
@@ -280,67 +244,13 @@
    "description": "Prime Video · IMDb 7.7 · 2026–"
   },
   {
-   "id": "tt6262770",
-   "type": "movie",
-   "name": "Tenzing",
-   "releaseInfo": "2026",
-   "poster": "https://images.justwatch.com/poster/354677231/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt6262770/img",
-   "description": "Apple TV+ · IMDb 7.7 · 2026"
-  },
-  {
-   "id": "tt35522483",
-   "type": "movie",
-   "name": "Nirvanna the Band the Show the Movie",
-   "releaseInfo": "2025",
-   "poster": "https://images.justwatch.com/poster/341168068/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt35522483/img",
-   "description": "Hulu · IMDb 7.7 · 2025"
-  },
-  {
-   "id": "tt43691353",
+   "id": "tt33265765",
    "type": "series",
-   "name": "Overgeared",
+   "name": "Legends",
    "releaseInfo": "2026–",
-   "poster": "https://images.metahub.space/poster/small/tt43691353/img",
-   "background": "https://images.metahub.space/background/medium/tt43691353/img",
-   "description": "IMDb 7.7 · 2026–"
-  },
-  {
-   "id": "tt43673968",
-   "type": "series",
-   "name": "Mourinho",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt43673968/img",
-   "background": "https://images.metahub.space/background/medium/tt43673968/img",
-   "description": "IMDb 7.7 · 2026"
-  },
-  {
-   "id": "tt37788031",
-   "type": "series",
-   "name": "Ann Droid",
-   "releaseInfo": "2026–",
-   "poster": "https://images.metahub.space/poster/small/tt37788031/img",
-   "background": "https://images.metahub.space/background/medium/tt37788031/img",
-   "description": "IMDb 7.7 · 2026–"
-  },
-  {
-   "id": "tt33022938",
-   "type": "series",
-   "name": "The House of the Spirits",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt33022938/img",
-   "background": "https://images.metahub.space/background/medium/tt33022938/img",
-   "description": "IMDb 7.7 · 2026"
-  },
-  {
-   "id": "tt32558705",
-   "type": "movie",
-   "name": "The Hunger Games: Sunrise on the Reaping",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt32558705/img",
-   "background": "https://images.metahub.space/background/medium/tt32558705/img",
-   "description": "IMDb 7.6 · 2026"
+   "poster": "https://images.justwatch.com/poster/344298975/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt33265765/img",
+   "description": "Netflix · IMDb 7.8 · 2026–"
   },
   {
    "id": "tt42127457",
@@ -352,6 +262,15 @@
    "description": "IMDb 7.6 · 2026"
   },
   {
+   "id": "tt6262770",
+   "type": "movie",
+   "name": "Tenzing",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/354677231/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt6262770/img",
+   "description": "Apple TV+ · IMDb 7.7 · 2026"
+  },
+  {
    "id": "tt30460310",
    "type": "series",
    "name": "Spider-Noir",
@@ -359,6 +278,87 @@
    "poster": "https://images.metahub.space/poster/small/tt30460310/img",
    "background": "https://images.metahub.space/background/medium/tt30460310/img",
    "description": "IMDb 7.6 · 2026"
+  },
+  {
+   "id": "tt33022938",
+   "type": "series",
+   "name": "The House of the Spirits",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt33022938/img",
+   "background": "https://images.metahub.space/background/medium/tt33022938/img",
+   "description": "IMDb 7.7 · 2026"
+  },
+  {
+   "id": "tt34440854",
+   "type": "series",
+   "name": "The Wonderfools",
+   "releaseInfo": "2026–",
+   "poster": "https://images.metahub.space/poster/small/tt34440854/img",
+   "background": "https://images.metahub.space/background/medium/tt34440854/img",
+   "description": "IMDb 7.6 · 2026–"
+  },
+  {
+   "id": "tt36955608",
+   "type": "series",
+   "name": "Our Sticky Love",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt36955608/img",
+   "background": "https://images.metahub.space/background/medium/tt36955608/img",
+   "description": "IMDb 7.5 · 2026"
+  },
+  {
+   "id": "tt32916440",
+   "type": "movie",
+   "name": "Marty Supreme",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt32916440/img",
+   "background": "https://images.metahub.space/background/medium/tt32916440/img",
+   "description": "IMDb 7.5 · 2025"
+  },
+  {
+   "id": "tt26443597",
+   "type": "movie",
+   "name": "Zootopia 2",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt26443597/img",
+   "background": "https://images.metahub.space/background/medium/tt26443597/img",
+   "description": "IMDb 7.3 · 2025"
+  },
+  {
+   "id": "tt1527793",
+   "type": "movie",
+   "name": "No Other Choice",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/338983692/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1527793/img",
+   "description": "Hulu · IMDb 7.5 · 2026"
+  },
+  {
+   "id": "tt36583977",
+   "type": "movie",
+   "name": "Forgotten Island",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt36583977/img",
+   "background": "https://images.metahub.space/background/medium/tt36583977/img",
+   "description": "IMDb 7.4 · 2026"
+  },
+  {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/348247945/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1756855/img",
+   "description": "Paramount+ · IMDb 7.3 · 2026"
+  },
+  {
+   "id": "tt32565993",
+   "type": "movie",
+   "name": "The Sheep Detectives",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/349989642/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt32565993/img",
+   "description": "Prime Video · IMDb 7.4 · 2026"
   }
  ],
  "cacheMaxAge": 300
