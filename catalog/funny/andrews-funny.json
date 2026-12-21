@@ -1,0 +1,365 @@
+{
+ "metas": [
+  {
+   "id": "tt5348176",
+   "type": "series",
+   "name": "Barry",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt5348176/img",
+   "background": "https://images.metahub.space/background/medium/tt5348176/img",
+   "description": "HBO: a hitman joins an acting class. Veep/Curb-level comedy that turns really dark."
+  },
+  {
+   "id": "tt11815682",
+   "type": "series",
+   "name": "Hacks",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt11815682/img",
+   "background": "https://images.metahub.space/background/medium/tt11815682/img",
+   "description": "HBO; a Vegas comic and a Gen-Z writer. Sharpest comedy writing on TV now."
+  },
+  {
+   "id": "tt8634332",
+   "type": "series",
+   "name": "The Righteous Gemstones",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt8634332/img",
+   "background": "https://images.metahub.space/background/medium/tt8634332/img",
+   "description": "Danny McBride's megachurch family; South Park/Always Sunny edge with real production."
+  },
+  {
+   "id": "tt15677150",
+   "type": "series",
+   "name": "Shrinking",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt15677150/img",
+   "background": "https://images.metahub.space/background/medium/tt15677150/img",
+   "description": "Apple TV+; Jason Segel and Harrison Ford as therapists. Funny with heart."
+  },
+  {
+   "id": "tt0459159",
+   "type": "series",
+   "name": "The Thick of It",
+   "releaseInfo": "2005",
+   "poster": "https://images.metahub.space/poster/small/tt0459159/img",
+   "background": "https://images.metahub.space/background/medium/tt0459159/img",
+   "description": "The British show Veep was built from; insults as an art form."
+  },
+  {
+   "id": "tt12074628",
+   "type": "series",
+   "name": "Smiling Friends",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt12074628/img",
+   "background": "https://images.metahub.space/background/medium/tt12074628/img",
+   "description": "Adult Swim; for the Rick and Morty side: deranged and very funny."
+  },
+  {
+   "id": "tt3799694",
+   "type": "movie",
+   "name": "The Nice Guys",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt3799694/img",
+   "background": "https://images.metahub.space/background/medium/tt3799694/img",
+   "description": "Gosling and Crowe as idiot detectives in '70s LA; Shane Black's best."
+  },
+  {
+   "id": "tt0780536",
+   "type": "movie",
+   "name": "In Bruges",
+   "releaseInfo": "2008",
+   "poster": "https://images.metahub.space/poster/small/tt0780536/img",
+   "background": "https://images.metahub.space/background/medium/tt0780536/img",
+   "description": "Best-written dark comedy of its decade; Tarantino fans' favourite non-Tarantino."
+  },
+  {
+   "id": "tt2704998",
+   "type": "movie",
+   "name": "Game Night",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt2704998/img",
+   "background": "https://images.metahub.space/background/medium/tt2704998/img",
+   "description": "Neighbors-level laughs, surprisingly well shot."
+  },
+  {
+   "id": "tt9484998",
+   "type": "movie",
+   "name": "Palm Springs",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt9484998/img",
+   "background": "https://images.metahub.space/background/medium/tt9484998/img",
+   "description": "Time-loop comedy with heart."
+  },
+  {
+   "id": "tt4698684",
+   "type": "movie",
+   "name": "Hunt for the Wilderpeople",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt4698684/img",
+   "background": "https://images.metahub.space/background/medium/tt4698684/img",
+   "description": "Taika Waititi; a kid and a grump on the run in New Zealand. Warm and funny."
+  },
+  {
+   "id": "tt20215968",
+   "type": "movie",
+   "name": "Hit Man",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt20215968/img",
+   "background": "https://images.metahub.space/background/medium/tt20215968/img",
+   "description": "Glen Powell as a fake hitman; Linklater, light and clever."
+  },
+  {
+   "id": "tt18249282",
+   "type": "series",
+   "name": "Shoresy",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt18249282/img",
+   "background": "https://images.metahub.space/background/medium/tt18249282/img",
+   "description": "Letterkenny's spin-off: Shoresy's hockey team. Same chirping, more heart."
+  },
+  {
+   "id": "tt0367279",
+   "type": "series",
+   "name": "Arrested Development",
+   "releaseInfo": "2003",
+   "poster": "https://images.metahub.space/poster/small/tt0367279/img",
+   "background": "https://images.metahub.space/background/medium/tt0367279/img",
+   "description": "The densest joke-per-minute sitcom; Veep and Curb fans' favourite."
+  },
+  {
+   "id": "tt0866442",
+   "type": "series",
+   "name": "Eastbound & Down",
+   "releaseInfo": "2009",
+   "poster": "https://images.metahub.space/poster/small/tt0866442/img",
+   "background": "https://images.metahub.space/background/medium/tt0866442/img",
+   "description": "Danny McBride as a washed-up pitcher; dumb in the best way."
+  },
+  {
+   "id": "tt2297757",
+   "type": "series",
+   "name": "Nathan for You",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt2297757/img",
+   "background": "https://images.metahub.space/background/medium/tt2297757/img",
+   "description": "Deadpan business makeovers; painfully funny."
+  },
+  {
+   "id": "tt10050772",
+   "type": "series",
+   "name": "I Think You Should Leave with Tim Robinson",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt10050772/img",
+   "background": "https://images.metahub.space/background/medium/tt10050772/img",
+   "description": "Short, absurd sketches; Rick and Morty-level weird."
+  },
+  {
+   "id": "tt0387764",
+   "type": "series",
+   "name": "Peep Show",
+   "releaseInfo": "2003",
+   "poster": "https://images.metahub.space/poster/small/tt0387764/img",
+   "background": "https://images.metahub.space/background/medium/tt0387764/img",
+   "description": "British cringe comedy, Curb fans' other love."
+  },
+  {
+   "id": "tt4779762",
+   "type": "series",
+   "name": "Detroiters",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt4779762/img",
+   "background": "https://images.metahub.space/background/medium/tt4779762/img",
+   "description": "Two idiot ad men in Detroit; warm and stupid."
+  },
+  {
+   "id": "tt1386588",
+   "type": "movie",
+   "name": "The Other Guys",
+   "releaseInfo": "2010",
+   "poster": "https://images.metahub.space/poster/small/tt1386588/img",
+   "background": "https://images.metahub.space/background/medium/tt1386588/img",
+   "description": "Will Ferrell and Mark Wahlberg; the best dumb cop comedy."
+  },
+  {
+   "id": "tt0942385",
+   "type": "movie",
+   "name": "Tropic Thunder",
+   "releaseInfo": "2008",
+   "poster": "https://images.metahub.space/poster/small/tt0942385/img",
+   "background": "https://images.metahub.space/background/medium/tt0942385/img",
+   "description": "Hollywood war-movie satire; still hilarious."
+  },
+  {
+   "id": "tt0373469",
+   "type": "movie",
+   "name": "Kiss Kiss Bang Bang",
+   "releaseInfo": "2005",
+   "poster": "https://images.metahub.space/poster/small/tt0373469/img",
+   "background": "https://images.metahub.space/background/medium/tt0373469/img",
+   "description": "Shane Black noir comedy, RDJ and Val Kilmer."
+  },
+  {
+   "id": "tt0365748",
+   "type": "movie",
+   "name": "Shaun of the Dead",
+   "releaseInfo": "2004",
+   "poster": "https://images.metahub.space/poster/small/tt0365748/img",
+   "background": "https://images.metahub.space/background/medium/tt0365748/img",
+   "description": "Edgar Wright before Hot Fuzz."
+  },
+  {
+   "id": "tt1213663",
+   "type": "movie",
+   "name": "The World's End",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt1213663/img",
+   "background": "https://images.metahub.space/background/medium/tt1213663/img",
+   "description": "Edgar Wright's pub crawl that turns sci-fi."
+  },
+  {
+   "id": "tt3416742",
+   "type": "movie",
+   "name": "What We Do in the Shadows",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt3416742/img",
+   "background": "https://images.metahub.space/background/medium/tt3416742/img",
+   "description": "Taika's vampire mockumentary, the film that started the show."
+  },
+  {
+   "id": "tt10986410",
+   "type": "series",
+   "name": "Ted Lasso",
+   "releaseInfo": "2020–",
+   "poster": "https://images.justwatch.com/poster/304099436/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt10986410/img",
+   "description": "Apple TV+ · IMDb 8.7 · 2020–"
+  },
+  {
+   "id": "tt7638556",
+   "type": "movie",
+   "name": "Come from Away",
+   "releaseInfo": "2021",
+   "poster": "https://images.justwatch.com/poster/250090523/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt7638556/img",
+   "description": "Apple TV+ · IMDb 8.5 · 2021"
+  },
+  {
+   "id": "tt22248376",
+   "type": "series",
+   "name": "Frieren: Beyond Journey's End",
+   "releaseInfo": "2023–",
+   "poster": "https://images.justwatch.com/poster/308526633/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt22248376/img",
+   "description": "Hulu · IMDb 8.9 · 2023–"
+  },
+  {
+   "id": "tt42221705",
+   "type": "movie",
+   "name": "Cardboard Wars",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/354383668/s332/img",
+   "background": "",
+   "description": "Disney+ · IMDb 8.9 · 2026"
+  },
+  {
+   "id": "tt0248654",
+   "type": "series",
+   "name": "Six Feet Under",
+   "releaseInfo": "2001–2005",
+   "poster": "https://images.justwatch.com/poster/322770006/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0248654/img",
+   "description": "HBO Max · IMDb 8.7 · 2001–2005"
+  },
+  {
+   "id": "tt7678620",
+   "type": "series",
+   "name": "Bluey",
+   "releaseInfo": "2018–",
+   "poster": "https://images.justwatch.com/poster/185497966/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt7678620/img",
+   "description": "Disney+ · IMDb 9.2 · 2018–"
+  },
+  {
+   "id": "tt12759100",
+   "type": "series",
+   "name": "Somebody Somewhere",
+   "releaseInfo": "2022–2024",
+   "poster": "https://images.justwatch.com/poster/259046902/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt12759100/img",
+   "description": "HBO Max · IMDb 8.3 · 2022–2024"
+  },
+  {
+   "id": "tt15469618",
+   "type": "series",
+   "name": "Bad Sisters",
+   "releaseInfo": "2022–",
+   "poster": "https://images.justwatch.com/poster/299709195/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt15469618/img",
+   "description": "Apple TV+ · IMDb 8.2 · 2022–"
+  },
+  {
+   "id": "tt3526078",
+   "type": "series",
+   "name": "Schitt's Creek",
+   "releaseInfo": "2015–2020",
+   "poster": "https://images.justwatch.com/poster/162759783/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt3526078/img",
+   "description": "HBO Max / Hulu / Disney+ · IMDb 8.5 · 2015–2020"
+  },
+  {
+   "id": "tt13146488",
+   "type": "series",
+   "name": "Peacemaker",
+   "releaseInfo": "2022–2025",
+   "poster": "https://images.justwatch.com/poster/334955710/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt13146488/img",
+   "description": "HBO Max · IMDb 8.2 · 2022–2025"
+  },
+  {
+   "id": "tt0863046",
+   "type": "series",
+   "name": "Flight of the Conchords",
+   "releaseInfo": "2007–2009",
+   "poster": "https://images.justwatch.com/poster/80817319/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0863046/img",
+   "description": "HBO Max · IMDb 8.5 · 2007–2009"
+  },
+  {
+   "id": "tt10590066",
+   "type": "series",
+   "name": "All Creatures Great & Small",
+   "releaseInfo": "2020–",
+   "poster": "https://images.metahub.space/poster/small/tt10590066/img",
+   "background": "https://images.metahub.space/background/medium/tt10590066/img",
+   "description": "IMDb 8.6 · 2020–"
+  },
+  {
+   "id": "tt10366460",
+   "type": "movie",
+   "name": "CODA",
+   "releaseInfo": "2021",
+   "poster": "https://images.justwatch.com/poster/246982332/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt10366460/img",
+   "description": "Apple TV+ · IMDb 8.0 · 2021"
+  },
+  {
+   "id": "tt5978570",
+   "type": "series",
+   "name": "Nirvanna the Band the Show",
+   "releaseInfo": "2016–",
+   "poster": "https://images.justwatch.com/poster/302451351/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt5978570/img",
+   "description": "Hulu · IMDb 8.8 · 2016–"
+  },
+  {
+   "id": "tt0353049",
+   "type": "series",
+   "name": "Chappelle's Show",
+   "releaseInfo": "2003–2006",
+   "poster": "https://images.justwatch.com/poster/308874453/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0353049/img",
+   "description": "Paramount+ · IMDb 8.8 · 2003–2006"
+  }
+ ],
+ "cacheMaxAge": 300
+}

@@ -1,0 +1,365 @@
+{
+ "metas": [
+  {
+   "id": "tt1489428",
+   "type": "series",
+   "name": "Justified",
+   "releaseInfo": "2010",
+   "poster": "https://images.metahub.space/poster/small/tt1489428/img",
+   "background": "https://images.metahub.space/background/medium/tt1489428/img",
+   "description": "Reacher fans' best next show: a US marshal in Kentucky, great dialogue, 6 seasons."
+  },
+  {
+   "id": "tt5875444",
+   "type": "series",
+   "name": "Slow Horses",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt5875444/img",
+   "background": "https://images.metahub.space/background/medium/tt5875444/img",
+   "description": "Apple TV+ spy show with Gary Oldman; funny, tense, short seasons."
+  },
+  {
+   "id": "tt3502248",
+   "type": "series",
+   "name": "Bosch",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt3502248/img",
+   "background": "https://images.metahub.space/background/medium/tt3502248/img",
+   "description": "LA detective procedural, 7 seasons plus Legacy; ideal to have on."
+  },
+  {
+   "id": "tt13111078",
+   "type": "series",
+   "name": "Lioness",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt13111078/img",
+   "background": "https://images.metahub.space/background/medium/tt13111078/img",
+   "description": "Taylor Sheridan special-ops; Reacher with more polish."
+  },
+  {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt11691774/img",
+   "background": "https://images.metahub.space/background/medium/tt11691774/img",
+   "description": "Cozy murder mystery comedy; if you like Elsbeth."
+  },
+  {
+   "id": "tt0312172",
+   "type": "series",
+   "name": "Monk",
+   "releaseInfo": "2002",
+   "poster": "https://images.metahub.space/poster/small/tt0312172/img",
+   "background": "https://images.metahub.space/background/medium/tt0312172/img",
+   "description": "Classic case-of-the-week; endlessly rewatchable."
+  },
+  {
+   "id": "tt4477976",
+   "type": "series",
+   "name": "Superstore",
+   "releaseInfo": "2015",
+   "poster": "https://images.metahub.space/poster/small/tt4477976/img",
+   "background": "https://images.metahub.space/background/medium/tt4477976/img",
+   "description": "Office-style workplace sitcom, 6 seasons to have on."
+  },
+  {
+   "id": "tt11379026",
+   "type": "series",
+   "name": "Ghosts",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt11379026/img",
+   "background": "https://images.metahub.space/background/medium/tt11379026/img",
+   "description": "Light, silly, easy; short episodes."
+  },
+  {
+   "id": "tt7888964",
+   "type": "movie",
+   "name": "Nobody",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt7888964/img",
+   "background": "https://images.metahub.space/background/medium/tt7888964/img",
+   "description": "Bob Odenkirk's John Wick: dumb action done really well."
+  },
+  {
+   "id": "tt2911666",
+   "type": "movie",
+   "name": "John Wick",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2911666/img",
+   "background": "https://images.metahub.space/background/medium/tt2911666/img",
+   "description": "The modern standard for dumb-great action."
+  },
+  {
+   "id": "tt12593682",
+   "type": "movie",
+   "name": "Bullet Train",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt12593682/img",
+   "background": "https://images.metahub.space/background/medium/tt12593682/img",
+   "description": "Brad Pitt and assassins on a train; loud, fun, cheesy like Road House."
+  },
+  {
+   "id": "tt1745960",
+   "type": "movie",
+   "name": "Top Gun: Maverick",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt1745960/img",
+   "background": "https://images.metahub.space/background/medium/tt1745960/img",
+   "description": "Big crowd-pleaser, flawlessly made."
+  },
+  {
+   "id": "tt0172495",
+   "type": "movie",
+   "name": "Gladiator",
+   "releaseInfo": "2000",
+   "poster": "https://images.metahub.space/poster/small/tt0172495/img",
+   "background": "https://images.metahub.space/background/medium/tt0172495/img",
+   "description": "Classic big swing, the Kingdom of Heaven director at his best."
+  },
+  {
+   "id": "tt0311113",
+   "type": "movie",
+   "name": "Master and Commander: The Far Side of the World",
+   "releaseInfo": "2003",
+   "poster": "https://images.metahub.space/poster/small/tt0311113/img",
+   "background": "https://images.metahub.space/background/medium/tt0311113/img",
+   "description": "Easy to sink into: a beautifully made naval adventure."
+  },
+  {
+   "id": "tt2017109",
+   "type": "series",
+   "name": "Banshee",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt2017109/img",
+   "background": "https://images.metahub.space/background/medium/tt2017109/img",
+   "description": "Pulpy, violent small-town crime; Reacher-style fun."
+  },
+  {
+   "id": "tt13918776",
+   "type": "series",
+   "name": "The Night Agent",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt13918776/img",
+   "background": "https://images.metahub.space/background/medium/tt13918776/img",
+   "description": "Easy conspiracy thriller to binge."
+  },
+  {
+   "id": "tt11743610",
+   "type": "series",
+   "name": "The Terminal List",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt11743610/img",
+   "background": "https://images.metahub.space/background/medium/tt11743610/img",
+   "description": "Chris Pratt revenge action; Reacher-level dumb fun."
+  },
+  {
+   "id": "tt1839578",
+   "type": "series",
+   "name": "Person of Interest",
+   "releaseInfo": "2011",
+   "poster": "https://images.metahub.space/poster/small/tt1839578/img",
+   "background": "https://images.metahub.space/background/medium/tt1839578/img",
+   "description": "Case-of-the-week with a sci-fi AI arc; 5 seasons."
+  },
+  {
+   "id": "tt1358522",
+   "type": "series",
+   "name": "White Collar",
+   "releaseInfo": "2009",
+   "poster": "https://images.metahub.space/poster/small/tt1358522/img",
+   "background": "https://images.metahub.space/background/medium/tt1358522/img",
+   "description": "Suits' sister show: a con man helps the FBI. Light and long."
+  },
+  {
+   "id": "tt1103987",
+   "type": "series",
+   "name": "Leverage",
+   "releaseInfo": "2008",
+   "poster": "https://images.metahub.space/poster/small/tt1103987/img",
+   "background": "https://images.metahub.space/background/medium/tt1103987/img",
+   "description": "Heist crew Robin Hoods; breezy and long."
+  },
+  {
+   "id": "tt2531336",
+   "type": "series",
+   "name": "Lupin",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt2531336/img",
+   "background": "https://images.metahub.space/background/medium/tt2531336/img",
+   "description": "French gentleman thief; fun and stylish."
+  },
+  {
+   "id": "tt8936646",
+   "type": "movie",
+   "name": "Extraction",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt8936646/img",
+   "background": "https://images.metahub.space/background/medium/tt8936646/img",
+   "description": "Chris Hemsworth, one great long-take action sequence."
+  },
+  {
+   "id": "tt2406566",
+   "type": "movie",
+   "name": "Atomic Blonde",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt2406566/img",
+   "background": "https://images.metahub.space/background/medium/tt2406566/img",
+   "description": "Charlize Theron spy action, great fights."
+  },
+  {
+   "id": "tt1343727",
+   "type": "movie",
+   "name": "Dredd",
+   "releaseInfo": "2012",
+   "poster": "https://images.metahub.space/poster/small/tt1343727/img",
+   "background": "https://images.metahub.space/background/medium/tt1343727/img",
+   "description": "Lean, mean sci-fi action; a cult favourite."
+  },
+  {
+   "id": "tt0306414",
+   "type": "series",
+   "name": "The Wire",
+   "releaseInfo": "2002–2008",
+   "poster": "https://images.justwatch.com/poster/176159366/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0306414/img",
+   "description": "HBO Max · IMDb 9.3 · 2002–2008"
+  },
+  {
+   "id": "tt1475582",
+   "type": "series",
+   "name": "Sherlock",
+   "releaseInfo": "2010–2017",
+   "poster": "https://images.justwatch.com/poster/177867069/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1475582/img",
+   "description": "HBO Max / Hulu / Disney+ · IMDb 9.0 · 2010–2017"
+  },
+  {
+   "id": "tt31510819",
+   "type": "series",
+   "name": "MobLand",
+   "releaseInfo": "2025–",
+   "poster": "https://images.justwatch.com/poster/354739547/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt31510819/img",
+   "description": "Paramount+ · IMDb 8.3 · 2025–"
+  },
+  {
+   "id": "tt2049116",
+   "type": "series",
+   "name": "Gomorrah",
+   "releaseInfo": "2014–2021",
+   "poster": "https://images.justwatch.com/poster/145163649/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt2049116/img",
+   "description": "HBO Max · IMDb 8.6 · 2014–2021"
+  },
+  {
+   "id": "tt0979432",
+   "type": "series",
+   "name": "Boardwalk Empire",
+   "releaseInfo": "2010–2014",
+   "poster": "https://images.justwatch.com/poster/264630305/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0979432/img",
+   "description": "HBO Max · IMDb 8.5 · 2010–2014"
+  },
+  {
+   "id": "tt10405370",
+   "type": "series",
+   "name": "Rogue Heroes",
+   "releaseInfo": "2022–",
+   "poster": "https://images.justwatch.com/poster/324781765/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt10405370/img",
+   "description": "HBO Max · IMDb 8.2 · 2022–"
+  },
+  {
+   "id": "tt0303461",
+   "type": "series",
+   "name": "Firefly",
+   "releaseInfo": "2002–2003",
+   "poster": "https://images.justwatch.com/poster/178191909/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0303461/img",
+   "description": "Prime Video / Hulu · IMDb 8.9 · 2002–2003"
+  },
+  {
+   "id": "tt13634792",
+   "type": "series",
+   "name": "Mouse",
+   "releaseInfo": "2021",
+   "poster": "https://images.justwatch.com/poster/358139513/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt13634792/img",
+   "description": "Prime Video · IMDb 8.6 · 2021"
+  },
+  {
+   "id": "tt0407887",
+   "type": "movie",
+   "name": "The Departed",
+   "releaseInfo": "2006",
+   "poster": "https://images.justwatch.com/poster/303991201/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0407887/img",
+   "description": "HBO Max · IMDb 8.5 · 2006"
+  },
+  {
+   "id": "tt0167260",
+   "type": "movie",
+   "name": "The Lord of the Rings: The Return of the King",
+   "releaseInfo": "2003",
+   "poster": "https://images.justwatch.com/poster/36388733/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0167260/img",
+   "description": "HBO Max · IMDb 9.0 · 2003"
+  },
+  {
+   "id": "tt5743796",
+   "type": "series",
+   "name": "Warrior",
+   "releaseInfo": "2019–2023",
+   "poster": "https://images.justwatch.com/poster/306190251/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt5743796/img",
+   "description": "HBO Max · IMDb 8.4 · 2019–2023"
+  },
+  {
+   "id": "tt3920596",
+   "type": "series",
+   "name": "Big Little Lies",
+   "releaseInfo": "2017–2026",
+   "poster": "https://images.justwatch.com/poster/129491022/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt3920596/img",
+   "description": "HBO Max · IMDb 8.4 · 2017–2026"
+  },
+  {
+   "id": "tt2887954",
+   "type": "series",
+   "name": "Tokyo Vice",
+   "releaseInfo": "2022–2024",
+   "poster": "https://images.justwatch.com/poster/269214969/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt2887954/img",
+   "description": "HBO Max · IMDb 8.1 · 2022–2024"
+  },
+  {
+   "id": "tt13111040",
+   "type": "series",
+   "name": "The Offer",
+   "releaseInfo": "2022",
+   "poster": "https://images.justwatch.com/poster/269914985/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt13111040/img",
+   "description": "Paramount+ · IMDb 8.6 · 2022"
+  },
+  {
+   "id": "tt2788316",
+   "type": "series",
+   "name": "Shogun",
+   "releaseInfo": "2024–2026",
+   "poster": "https://images.justwatch.com/poster/309349704/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt2788316/img",
+   "description": "Disney+ · IMDb 8.6 · 2024–2026"
+  },
+  {
+   "id": "tt27497448",
+   "type": "series",
+   "name": "A Knight of the Seven Kingdoms",
+   "releaseInfo": "2026–",
+   "poster": "https://images.metahub.space/poster/small/tt27497448/img",
+   "background": "https://images.metahub.space/background/medium/tt27497448/img",
+   "description": "IMDb 8.6 · 2026–"
+  }
+ ],
+ "cacheMaxAge": 300
+}

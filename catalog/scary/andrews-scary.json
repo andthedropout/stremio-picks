@@ -1,0 +1,365 @@
+{
+ "metas": [
+  {
+   "id": "tt10574558",
+   "type": "series",
+   "name": "Midnight Mass",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt10574558/img",
+   "background": "https://images.metahub.space/background/medium/tt10574558/img",
+   "description": "Mike Flanagan; faith and horror on an island parish. Deep, not cheesy."
+  },
+  {
+   "id": "tt0084787",
+   "type": "movie",
+   "name": "The Thing",
+   "releaseInfo": "1982",
+   "poster": "https://images.metahub.space/poster/small/tt0084787/img",
+   "background": "https://images.metahub.space/background/medium/tt0084787/img",
+   "description": "Carpenter's paranoia classic; for the Alien side of you."
+  },
+  {
+   "id": "tt0816556",
+   "type": "movie",
+   "name": "Lake Mungo",
+   "releaseInfo": "2008",
+   "poster": "https://images.metahub.space/poster/small/tt0816556/img",
+   "background": "https://images.metahub.space/background/medium/tt0816556/img",
+   "description": "Grief told as a documentary; the film Backrooms fans whisper about."
+  },
+  {
+   "id": "tt10638522",
+   "type": "movie",
+   "name": "Talk to Me",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt10638522/img",
+   "background": "https://images.metahub.space/background/medium/tt10638522/img",
+   "description": "Teens get high off possession; sharp and nasty."
+  },
+  {
+   "id": "tt15791034",
+   "type": "movie",
+   "name": "Barbarian",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt15791034/img",
+   "background": "https://images.metahub.space/background/medium/tt15791034/img",
+   "description": "A double-booked rental goes very wrong; great twists."
+  },
+  {
+   "id": "tt4263482",
+   "type": "movie",
+   "name": "The Witch",
+   "releaseInfo": "2015",
+   "poster": "https://images.metahub.space/poster/small/tt4263482/img",
+   "background": "https://images.metahub.space/background/medium/tt4263482/img",
+   "description": "Robert Eggers' first (Nosferatu, The Lighthouse); Puritan dread."
+  },
+  {
+   "id": "tt3235888",
+   "type": "movie",
+   "name": "It Follows",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt3235888/img",
+   "background": "https://images.metahub.space/background/medium/tt3235888/img",
+   "description": "A premise you can't shake; Source Code-level hook."
+  },
+  {
+   "id": "tt0435625",
+   "type": "movie",
+   "name": "The Descent",
+   "releaseInfo": "2005",
+   "poster": "https://images.metahub.space/poster/small/tt0435625/img",
+   "background": "https://images.metahub.space/background/medium/tt0435625/img",
+   "description": "Cave-diving claustrophobia; still brutal."
+  },
+  {
+   "id": "tt7557108",
+   "type": "movie",
+   "name": "Saint Maud",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt7557108/img",
+   "background": "https://images.metahub.space/background/medium/tt7557108/img",
+   "description": "A nurse's devotion turns frightening; faith horror with depth."
+  },
+  {
+   "id": "tt5215952",
+   "type": "movie",
+   "name": "The Wailing",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt5215952/img",
+   "background": "https://images.metahub.space/background/medium/tt5215952/img",
+   "description": "Korean village possession epic from the Memories of Murder world."
+  },
+  {
+   "id": "tt5700672",
+   "type": "movie",
+   "name": "Train to Busan",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt5700672/img",
+   "background": "https://images.metahub.space/background/medium/tt5700672/img",
+   "description": "The best zombie movie since 28 Days Later."
+  },
+  {
+   "id": "tt0123948",
+   "type": "movie",
+   "name": "Cure",
+   "releaseInfo": "1997",
+   "poster": "https://images.metahub.space/poster/small/tt0123948/img",
+   "background": "https://images.metahub.space/background/medium/tt0123948/img",
+   "description": "Japanese serial-killer hypnosis; True Detective's creepiest cousin."
+  },
+  {
+   "id": "tt6763664",
+   "type": "series",
+   "name": "The Haunting of Hill House",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt6763664/img",
+   "background": "https://images.metahub.space/background/medium/tt6763664/img",
+   "description": "Flanagan's family ghost story; scary and moving."
+  },
+  {
+   "id": "tt13365348",
+   "type": "series",
+   "name": "Archive 81",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt13365348/img",
+   "background": "https://images.metahub.space/background/medium/tt13365348/img",
+   "description": "Found-footage tapes and a cult; for the Backrooms side."
+  },
+  {
+   "id": "tt9055008",
+   "type": "series",
+   "name": "Evil",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt9055008/img",
+   "background": "https://images.metahub.space/background/medium/tt9055008/img",
+   "description": "A skeptic, a priest-in-training and a psychologist investigate the Church's cases."
+  },
+  {
+   "id": "tt5918982",
+   "type": "movie",
+   "name": "Possessor",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt5918982/img",
+   "background": "https://images.metahub.space/background/medium/tt5918982/img",
+   "description": "Brandon Cronenberg; body-hopping assassin sci-fi horror."
+  },
+  {
+   "id": "tt2321549",
+   "type": "movie",
+   "name": "The Babadook",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2321549/img",
+   "background": "https://images.metahub.space/background/medium/tt2321549/img",
+   "description": "Grief as a monster; real depth."
+  },
+  {
+   "id": "tt10954984",
+   "type": "movie",
+   "name": "Nope",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt10954984/img",
+   "background": "https://images.metahub.space/background/medium/tt10954984/img",
+   "description": "Jordan Peele's UFO western; big, strange premise."
+  },
+  {
+   "id": "tt26581740",
+   "type": "movie",
+   "name": "Weapons",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt26581740/img",
+   "background": "https://images.metahub.space/background/medium/tt26581740/img",
+   "description": "Every kid in a class vanishes at 2:17am; Barbarian's director."
+  },
+  {
+   "id": "tt1226681",
+   "type": "movie",
+   "name": "Pontypool",
+   "releaseInfo": "2008",
+   "poster": "https://images.metahub.space/poster/small/tt1226681/img",
+   "background": "https://images.metahub.space/background/medium/tt1226681/img",
+   "description": "A radio station and a virus spread by words; brilliant premise."
+  },
+  {
+   "id": "tt0052520",
+   "type": "series",
+   "name": "The Twilight Zone",
+   "releaseInfo": "1959–1964",
+   "poster": "https://images.justwatch.com/poster/79970590/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0052520/img",
+   "description": "Paramount+ · IMDb 9.0 · 1959–1964"
+  },
+  {
+   "id": "tt2632424",
+   "type": "series",
+   "name": "The Originals",
+   "releaseInfo": "2013–2018",
+   "poster": "https://images.justwatch.com/poster/177981176/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt2632424/img",
+   "description": "HBO Max / Peacock · IMDb 8.2 · 2013–2018"
+  },
+  {
+   "id": "tt0073195",
+   "type": "movie",
+   "name": "Jaws",
+   "releaseInfo": "1975",
+   "poster": "https://images.justwatch.com/poster/300443705/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0073195/img",
+   "description": "Apple TV+ · IMDb 8.1 · 1975"
+  },
+  {
+   "id": "tt7908628",
+   "type": "series",
+   "name": "What We Do in the Shadows",
+   "releaseInfo": "2019–2024",
+   "poster": "https://images.justwatch.com/poster/273060035/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt7908628/img",
+   "description": "Disney+ · IMDb 8.5 · 2019–2024"
+  },
+  {
+   "id": "tt2243973",
+   "type": "series",
+   "name": "Hannibal",
+   "releaseInfo": "2013–2015",
+   "poster": "https://images.metahub.space/poster/small/tt2243973/img",
+   "background": "https://images.metahub.space/background/medium/tt2243973/img",
+   "description": "IMDb 8.5 · 2013–2015"
+  },
+  {
+   "id": "tt0397150",
+   "type": "series",
+   "name": "Garth Marenghi's Darkplace",
+   "releaseInfo": "2004",
+   "poster": "https://images.metahub.space/poster/small/tt0397150/img",
+   "background": "https://images.metahub.space/background/medium/tt0397150/img",
+   "description": "IMDb 8.5 · 2004"
+  },
+  {
+   "id": "tt0460681",
+   "type": "series",
+   "name": "Supernatural",
+   "releaseInfo": "2005–2020",
+   "poster": "https://images.justwatch.com/poster/243989878/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0460681/img",
+   "description": "Prime Video / Peacock · IMDb 8.4 · 2005–2020"
+  },
+  {
+   "id": "tt4189022",
+   "type": "series",
+   "name": "Ash vs Evil Dead",
+   "releaseInfo": "2015–2018",
+   "poster": "https://images.metahub.space/poster/small/tt4189022/img",
+   "background": "https://images.metahub.space/background/medium/tt4189022/img",
+   "description": "IMDb 8.4 · 2015–2018"
+  },
+  {
+   "id": "tt0184135",
+   "type": "series",
+   "name": "The League of Gentlemen",
+   "releaseInfo": "1999–2017",
+   "poster": "https://images.metahub.space/poster/small/tt0184135/img",
+   "background": "https://images.metahub.space/background/medium/tt0184135/img",
+   "description": "IMDb 8.4 · 1999–2017"
+  },
+  {
+   "id": "tt0071003",
+   "type": "series",
+   "name": "Kolchak: The Night Stalker",
+   "releaseInfo": "1974–1975",
+   "poster": "https://images.metahub.space/poster/small/tt0071003/img",
+   "background": "https://images.metahub.space/background/medium/tt0071003/img",
+   "description": "IMDb 8.4 · 1974–1975"
+  },
+  {
+   "id": "tt6611916",
+   "type": "series",
+   "name": "Kingdom",
+   "releaseInfo": "2019–2020",
+   "poster": "https://images.metahub.space/poster/small/tt6611916/img",
+   "background": "https://images.metahub.space/background/medium/tt6611916/img",
+   "description": "IMDb 8.3 · 2019–2020"
+  },
+  {
+   "id": "tt19244304",
+   "type": "series",
+   "name": "It: Welcome to Derry",
+   "releaseInfo": "2025–",
+   "poster": "https://images.metahub.space/poster/small/tt19244304/img",
+   "background": "https://images.metahub.space/background/medium/tt19244304/img",
+   "description": "IMDb 7.9 · 2025–"
+  },
+  {
+   "id": "tt15567174",
+   "type": "series",
+   "name": "The Fall of the House of Usher",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt15567174/img",
+   "background": "https://images.metahub.space/background/medium/tt15567174/img",
+   "description": "IMDb 7.9 · 2023"
+  },
+  {
+   "id": "tt1405406",
+   "type": "series",
+   "name": "The Vampire Diaries",
+   "releaseInfo": "2009–2017",
+   "poster": "https://images.justwatch.com/poster/181451675/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1405406/img",
+   "description": "HBO Max / Peacock · IMDb 7.7 · 2009–2017"
+  },
+  {
+   "id": "tt2628232",
+   "type": "series",
+   "name": "Penny Dreadful",
+   "releaseInfo": "2014–2016",
+   "poster": "https://images.metahub.space/poster/small/tt2628232/img",
+   "background": "https://images.metahub.space/background/medium/tt2628232/img",
+   "description": "IMDb 8.2 · 2014–2016"
+  },
+  {
+   "id": "tt11540908",
+   "type": "series",
+   "name": "Carrie",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt11540908/img",
+   "description": "Prime Video · IMDb 7.8 · 2026–"
+  },
+  {
+   "id": "tt23148340",
+   "type": "series",
+   "name": "Crystal Lake",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/354826679/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt23148340/img",
+   "description": "Peacock · IMDb 7.8 · 2026–"
+  },
+  {
+   "id": "tt0016847",
+   "type": "movie",
+   "name": "Faust",
+   "releaseInfo": "1926",
+   "poster": "https://images.justwatch.com/poster/280925558/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0016847/img",
+   "description": "Mubi · IMDb 8.1 · 1926"
+  },
+  {
+   "id": "tt1520211",
+   "type": "series",
+   "name": "The Walking Dead",
+   "releaseInfo": "2010–2022",
+   "poster": "https://images.justwatch.com/poster/317780596/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1520211/img",
+   "description": "Disney+ · IMDb 8.1 · 2010–2022"
+  },
+  {
+   "id": "tt10795658",
+   "type": "series",
+   "name": "Alice in Borderland",
+   "releaseInfo": "2020–2025",
+   "poster": "https://images.metahub.space/poster/small/tt10795658/img",
+   "background": "https://images.metahub.space/background/medium/tt10795658/img",
+   "description": "IMDb 7.8 · 2020–2025"
+  }
+ ],
+ "cacheMaxAge": 300
+}
