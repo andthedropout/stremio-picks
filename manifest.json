@@ -1,8 +1,8 @@
 {
  "id": "com.andthedropout.picks",
- "version": "2.0.0",
+ "version": "2.1.0",
  "name": "Picks for Andrew",
- "description": "Hand-picked movies and shows by mood, plus what's new and actually good.",
+ "description": "Hand-picked movies and shows by mood, plus new releases on every platform.",
  "resources": [
   "catalog"
  ],
@@ -10,7 +10,7 @@
   "movie",
   "series",
   "top picks",
-  "all platforms",
+  "New Releases",
   "funny",
   "background",
   "scary"
@@ -25,9 +25,9 @@
    "name": "Picks for Andrew"
   },
   {
-   "type": "all platforms",
+   "type": "New Releases",
    "id": "andrews-new",
-   "name": "New & Good"
+   "name": "All Platforms"
   },
   {
    "type": "funny",

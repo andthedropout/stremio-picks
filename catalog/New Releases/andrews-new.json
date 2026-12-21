@@ -1,0 +1,365 @@
+{
+ "metas": [
+  {
+   "id": "tt21357150",
+   "type": "movie",
+   "name": "Avengers: Doomsday",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt21357150/img",
+   "background": "https://images.metahub.space/background/medium/tt21357150/img",
+   "description": "In theaters Dec 18 · Critics 40% · Audience 83%"
+  },
+  {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt31378509/img",
+   "background": "https://images.metahub.space/background/medium/tt31378509/img",
+   "description": "In theaters Dec 18 · Critics 77% · Audience 89%"
+  },
+  {
+   "id": "tt36107185",
+   "type": "movie",
+   "name": "La Gradiva",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt36107185/img",
+   "background": "https://images.metahub.space/background/medium/tt36107185/img",
+   "description": "In theaters Dec 18 · Critics 96%"
+  },
+  {
+   "id": "tt39368030",
+   "type": "movie",
+   "name": "The Day She Returns",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt39368030/img",
+   "background": "https://images.metahub.space/background/medium/tt39368030/img",
+   "description": "In theaters Dec 18 · Critics 92%"
+  },
+  {
+   "id": "tt39382862",
+   "type": "movie",
+   "name": "Tutu",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt39382862/img",
+   "background": "https://images.metahub.space/background/medium/tt39382862/img",
+   "description": "In theaters Dec 18 · Critics 100%"
+  },
+  {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "description": "Streaming Dec 18 · Critics 91% · Audience 96%"
+  },
+  {
+   "id": "tt39150043",
+   "type": "movie",
+   "name": "To Hold a Mountain",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt39150043/img",
+   "background": "https://images.metahub.space/background/medium/tt39150043/img",
+   "description": "In theaters Dec 16 · Critics 96%"
+  },
+  {
+   "id": "tt17055444",
+   "type": "movie",
+   "name": "Hershey",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt17055444/img",
+   "background": "https://images.metahub.space/background/medium/tt17055444/img",
+   "description": "Streaming Dec 15 · Critics 21% · Audience 93%"
+  },
+  {
+   "id": "tt34374553",
+   "type": "movie",
+   "name": "Victorian Psycho",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt34374553/img",
+   "background": "https://images.metahub.space/background/medium/tt34374553/img",
+   "description": "Streaming Dec 15 · Critics 75% · Audience 63%"
+  },
+  {
+   "id": "tt38807532",
+   "type": "movie",
+   "name": "Batman Knightfall Part 2: Knightquest",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt38807532/img",
+   "background": "https://images.metahub.space/background/medium/tt38807532/img",
+   "description": "Streaming Dec 15 · Audience 93%"
+  },
+  {
+   "id": "tt40564737",
+   "type": "movie",
+   "name": "George Michael: The Faith Tour",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt40564737/img",
+   "background": "https://images.metahub.space/background/medium/tt40564737/img",
+   "description": "In theaters Dec 11 · Critics 100% · Audience 99%"
+  },
+  {
+   "id": "tt35638092",
+   "type": "movie",
+   "name": "Tender Loving Care",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt35638092/img",
+   "background": "https://images.metahub.space/background/medium/tt35638092/img",
+   "description": "In theaters Dec 11 · Critics 100%"
+  },
+  {
+   "id": "tt25399154",
+   "type": "movie",
+   "name": "Rose",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt25399154/img",
+   "background": "https://images.metahub.space/background/medium/tt25399154/img",
+   "description": "In theaters Dec 11 · Critics 93%"
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "Proxies",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt38973703/img",
+   "background": "https://images.metahub.space/background/medium/tt38973703/img",
+   "description": "Streaming Dec 11 · Audience 84%"
+  },
+  {
+   "id": "tt27672817",
+   "type": "movie",
+   "name": "In Waves",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt27672817/img",
+   "background": "https://images.metahub.space/background/medium/tt27672817/img",
+   "description": "Streaming Dec 11 · Critics 91% · Audience 56%"
+  },
+  {
+   "id": "tt35866986",
+   "type": "movie",
+   "name": "How to Rob a Bank",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt35866986/img",
+   "background": "https://images.metahub.space/background/medium/tt35866986/img",
+   "description": "Streaming Dec 8 · Critics 42% · Audience 80%"
+  },
+  {
+   "id": "tt10098420",
+   "type": "movie",
+   "name": "Drummer Boy",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt10098420/img",
+   "background": "https://images.metahub.space/background/medium/tt10098420/img",
+   "description": "Streaming Dec 8 · Critics 71% · Audience 94%"
+  },
+  {
+   "id": "tt36415529",
+   "type": "movie",
+   "name": "Behemoth!",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt36415529/img",
+   "background": "https://images.metahub.space/background/medium/tt36415529/img",
+   "description": "In theaters Dec 4 · Critics 79% · Audience 84%"
+  },
+  {
+   "id": "tt32432428",
+   "type": "movie",
+   "name": "Violent Night 2",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt32432428/img",
+   "background": "https://images.metahub.space/background/medium/tt32432428/img",
+   "description": "In theaters Dec 4 · Critics 42% · Audience 81%"
+  },
+  {
+   "id": "tt37363222",
+   "type": "movie",
+   "name": "Elsinore",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt37363222/img",
+   "background": "https://images.metahub.space/background/medium/tt37363222/img",
+   "description": "In theaters Dec 4 · Critics 85% · Audience 93%"
+  },
+  {
+   "id": "tt35511966",
+   "type": "movie",
+   "name": "La bola negra",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt35511966/img",
+   "background": "https://images.metahub.space/background/medium/tt35511966/img",
+   "description": "Streaming Dec 2 · Critics 87% · Audience 97%"
+  },
+  {
+   "id": "tt34966140",
+   "type": "movie",
+   "name": "Focker In-Law",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt34966140/img",
+   "background": "https://images.metahub.space/background/medium/tt34966140/img",
+   "description": "In theaters Nov 25 · Critics 37% · Audience 86%"
+  },
+  {
+   "id": "tt38077943",
+   "type": "movie",
+   "name": "Hexed",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt38077943/img",
+   "background": "https://images.metahub.space/background/medium/tt38077943/img",
+   "description": "In theaters Nov 25 · Critics 69% · Audience 89%"
+  },
+  {
+   "id": "tt36834996",
+   "type": "movie",
+   "name": "All of a Sudden",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt36834996/img",
+   "background": "https://images.metahub.space/background/medium/tt36834996/img",
+   "description": "In theaters Nov 25 · Critics 93% · Audience 91%"
+  },
+  {
+   "id": "tt28088049",
+   "type": "movie",
+   "name": "Bitter Christmas",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt28088049/img",
+   "background": "https://images.metahub.space/background/medium/tt28088049/img",
+   "description": "In theaters Nov 25 · Critics 77%"
+  },
+  {
+   "id": "tt36413910",
+   "type": "movie",
+   "name": "The Mosquito Bowl",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt36413910/img",
+   "background": "https://images.metahub.space/background/medium/tt36413910/img",
+   "description": "Streaming Nov 25 · Critics 43% · Audience 90%"
+  },
+  {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt45368240/img",
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "description": "Streaming Nov 24 · Critics 97% · Audience 95%"
+  },
+  {
+   "id": "tt29611136",
+   "type": "movie",
+   "name": "Wicker",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt29611136/img",
+   "background": "https://images.metahub.space/background/medium/tt29611136/img",
+   "description": "Streaming Nov 24 · Critics 95% · Audience 91%"
+  },
+  {
+   "id": "tt36843594",
+   "type": "series",
+   "name": "Dig",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt36843594/img",
+   "background": "https://images.metahub.space/background/medium/tt36843594/img",
+   "description": "New series Nov 23 · Critics 79% · Audience 71%"
+  },
+  {
+   "id": "tt32558705",
+   "type": "movie",
+   "name": "The Hunger Games: Sunrise on the Reaping",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt32558705/img",
+   "background": "https://images.metahub.space/background/medium/tt32558705/img",
+   "description": "In theaters Nov 20 · Critics 65% · Audience 94%"
+  },
+  {
+   "id": "tt11995650",
+   "type": "movie",
+   "name": "I Play Rocky",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+   "background": "https://images.metahub.space/background/medium/tt11995650/img",
+   "description": "In theaters Nov 20 · Critics 87% · Audience 98%"
+  },
+  {
+   "id": "tt34385689",
+   "type": "movie",
+   "name": "Paper Tiger",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+   "background": "https://images.metahub.space/background/medium/tt34385689/img",
+   "description": "In theaters Nov 20 · Critics 87% · Audience 69%"
+  },
+  {
+   "id": "tt32321285",
+   "type": "movie",
+   "name": "Josephine",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt32321285/img",
+   "background": "https://images.metahub.space/background/medium/tt32321285/img",
+   "description": "In theaters Nov 20 · Critics 95% · Audience 92%"
+  },
+  {
+   "id": "tt37118301",
+   "type": "movie",
+   "name": "Minotaur",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt37118301/img",
+   "background": "https://images.metahub.space/background/medium/tt37118301/img",
+   "description": "In theaters Nov 20 · Critics 95% · Audience 80%"
+  },
+  {
+   "id": "tt44879019",
+   "type": "movie",
+   "name": "Cameron Winter at Carnegie Hall",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt44879019/img",
+   "background": "https://images.metahub.space/background/medium/tt44879019/img",
+   "description": "In theaters Nov 20 · Critics 100%"
+  },
+  {
+   "id": "tt36786185",
+   "type": "series",
+   "name": "The Altruists",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt36786185/img",
+   "background": "https://images.metahub.space/background/medium/tt36786185/img",
+   "description": "New series Nov 19 · Critics 72% · Audience 48%"
+  },
+  {
+   "id": "tt6611324",
+   "type": "movie",
+   "name": "Guarding Stars",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt6611324/img",
+   "background": "https://images.metahub.space/background/medium/tt6611324/img",
+   "description": "Streaming Nov 18 · Critics 86% · Audience 69%"
+  },
+  {
+   "id": "tt36329495",
+   "type": "series",
+   "name": "Honey",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt36329495/img",
+   "background": "https://images.metahub.space/background/medium/tt36329495/img",
+   "description": "New series Nov 14 · Critics 33% · Audience 89%"
+  },
+  {
+   "id": "tt38773219",
+   "type": "movie",
+   "name": "Ebenezer",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt38773219/img",
+   "background": "https://images.metahub.space/background/medium/tt38773219/img",
+   "description": "In theaters Nov 13 · Critics 55% · Audience 89%"
+  },
+  {
+   "id": "tt38060517",
+   "type": "movie",
+   "name": "God with Us",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt38060517/img",
+   "background": "https://images.metahub.space/background/medium/tt38060517/img",
+   "description": "In theaters Nov 13 · Audience 97%"
+  }
+ ],
+ "cacheMaxAge": 300
+}
