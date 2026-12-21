@@ -13,7 +13,8 @@
   "New Releases",
   "funny",
   "background",
-  "scary"
+  "scary",
+  "A24"
  ],
  "idPrefixes": [
   "tt"
@@ -42,6 +43,11 @@
   {
    "type": "scary",
    "id": "andrews-scary",
+   "name": "Picks for Andrew"
+  },
+  {
+   "type": "A24",
+   "id": "andrews-a24",
    "name": "Picks for Andrew"
   }
  ],

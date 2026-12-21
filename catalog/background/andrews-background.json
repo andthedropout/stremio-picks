@@ -73,15 +73,6 @@
    "description": "Light, silly, easy; short episodes."
   },
   {
-   "id": "tt7888964",
-   "type": "movie",
-   "name": "Nobody",
-   "releaseInfo": "2021",
-   "poster": "https://images.metahub.space/poster/small/tt7888964/img",
-   "background": "https://images.metahub.space/background/medium/tt7888964/img",
-   "description": "Bob Odenkirk's John Wick: dumb action done really well."
-  },
-  {
    "id": "tt2911666",
    "type": "movie",
    "name": "John Wick",
@@ -107,15 +98,6 @@
    "poster": "https://images.metahub.space/poster/small/tt1745960/img",
    "background": "https://images.metahub.space/background/medium/tt1745960/img",
    "description": "Big crowd-pleaser, flawlessly made."
-  },
-  {
-   "id": "tt0172495",
-   "type": "movie",
-   "name": "Gladiator",
-   "releaseInfo": "2000",
-   "poster": "https://images.metahub.space/poster/small/tt0172495/img",
-   "background": "https://images.metahub.space/background/medium/tt0172495/img",
-   "description": "Classic big swing, the Kingdom of Heaven director at his best."
   },
   {
    "id": "tt0311113",
@@ -235,6 +217,15 @@
    "description": "HBO Max / Hulu / Disney+ · IMDb 9.0 · 2010–2017"
   },
   {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Dune: Part Two",
+   "releaseInfo": "2024",
+   "poster": "https://images.justwatch.com/poster/312362420/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt15239678/img",
+   "description": "Netflix / HBO Max · IMDb 8.4 · 2024"
+  },
+  {
    "id": "tt31510819",
    "type": "series",
    "name": "MobLand",
@@ -287,15 +278,6 @@
    "poster": "https://images.justwatch.com/poster/358139513/s332/img",
    "background": "https://images.metahub.space/background/medium/tt13634792/img",
    "description": "Prime Video · IMDb 8.6 · 2021"
-  },
-  {
-   "id": "tt0407887",
-   "type": "movie",
-   "name": "The Departed",
-   "releaseInfo": "2006",
-   "poster": "https://images.justwatch.com/poster/303991201/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt0407887/img",
-   "description": "HBO Max · IMDb 8.5 · 2006"
   },
   {
    "id": "tt0167260",
@@ -352,13 +334,31 @@
    "description": "Disney+ · IMDb 8.6 · 2024–2026"
   },
   {
-   "id": "tt27497448",
+   "id": "tt0120737",
+   "type": "movie",
+   "name": "The Lord of the Rings: The Fellowship of the Ring",
+   "releaseInfo": "2001",
+   "poster": "https://images.justwatch.com/poster/8731868/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0120737/img",
+   "description": "HBO Max · IMDb 8.9 · 2001"
+  },
+  {
+   "id": "tt1345836",
+   "type": "movie",
+   "name": "The Dark Knight Rises",
+   "releaseInfo": "2012",
+   "poster": "https://images.justwatch.com/poster/177382091/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1345836/img",
+   "description": "HBO Max · IMDb 8.4 · 2012"
+  },
+  {
+   "id": "tt0374463",
    "type": "series",
-   "name": "A Knight of the Seven Kingdoms",
-   "releaseInfo": "2026–",
-   "poster": "https://images.metahub.space/poster/small/tt27497448/img",
-   "background": "https://images.metahub.space/background/medium/tt27497448/img",
-   "description": "IMDb 8.6 · 2026–"
+   "name": "The Pacific",
+   "releaseInfo": "2010",
+   "poster": "https://images.justwatch.com/poster/176974986/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt0374463/img",
+   "description": "HBO Max · IMDb 8.3 · 2010"
   }
  ],
  "cacheMaxAge": 300

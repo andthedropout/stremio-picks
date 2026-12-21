@@ -55,6 +55,123 @@
    "description": "Robert Eggers' first (Nosferatu, The Lighthouse); Puritan dread."
   },
   {
+   "id": "tt6611916",
+   "type": "series",
+   "name": "Kingdom",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt6611916/img",
+   "background": "https://images.metahub.space/background/medium/tt6611916/img",
+   "description": "Korean zombie plague in a medieval court; the zombie show that's actually great."
+  },
+  {
+   "id": "tt4547056",
+   "type": "movie",
+   "name": "The Girl with All the Gifts",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt4547056/img",
+   "background": "https://images.metahub.space/background/medium/tt4547056/img",
+   "description": "Zombie story told from a strange, smart angle; much better than Walking Dead."
+  },
+  {
+   "id": "tt1038988",
+   "type": "movie",
+   "name": "REC",
+   "releaseInfo": "2007",
+   "poster": "https://images.metahub.space/poster/small/tt1038988/img",
+   "background": "https://images.metahub.space/background/medium/tt1038988/img",
+   "description": "Spanish found-footage zombie siege in one apartment building; relentless."
+  },
+  {
+   "id": "tt7914416",
+   "type": "movie",
+   "name": "One Cut of the Dead",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt7914416/img",
+   "background": "https://images.metahub.space/background/medium/tt7914416/img",
+   "description": "A zero-budget zombie film that turns into the funniest movie about making movies."
+  },
+  {
+   "id": "tt0363547",
+   "type": "movie",
+   "name": "Dawn of the Dead",
+   "releaseInfo": "2004",
+   "poster": "https://images.metahub.space/poster/small/tt0363547/img",
+   "background": "https://images.metahub.space/background/medium/tt0363547/img",
+   "description": "Zack Snyder's fast-zombie mall siege; pure fun."
+  },
+  {
+   "id": "tt14169960",
+   "type": "series",
+   "name": "All of Us Are Dead",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt14169960/img",
+   "background": "https://images.metahub.space/background/medium/tt14169960/img",
+   "description": "A high school locked down in a zombie outbreak; tense binge."
+  },
+  {
+   "id": "tt8772262",
+   "type": "movie",
+   "name": "Midsommar",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt8772262/img",
+   "background": "https://images.metahub.space/background/medium/tt8772262/img",
+   "description": "A24, Ari Aster; daylight horror in a Swedish cult."
+  },
+  {
+   "id": "tt13560574",
+   "type": "movie",
+   "name": "X",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt13560574/img",
+   "background": "https://images.metahub.space/background/medium/tt13560574/img",
+   "description": "A24, Ti West; a '70s film crew at the wrong farmhouse."
+  },
+  {
+   "id": "tt18925334",
+   "type": "movie",
+   "name": "Pearl",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt18925334/img",
+   "background": "https://images.metahub.space/background/medium/tt18925334/img",
+   "description": "A24; X's prequel, Mia Goth unhinged."
+  },
+  {
+   "id": "tt4695012",
+   "type": "movie",
+   "name": "It Comes at Night",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt4695012/img",
+   "background": "https://images.metahub.space/background/medium/tt4695012/img",
+   "description": "A24; paranoia in a cabin during a plague."
+  },
+  {
+   "id": "tt28015403",
+   "type": "movie",
+   "name": "Heretic",
+   "releaseInfo": "2024",
+   "poster": "https://images.metahub.space/poster/small/tt28015403/img",
+   "background": "https://images.metahub.space/background/medium/tt28015403/img",
+   "description": "A24; Hugh Grant vs two missionaries, a battle over belief."
+  },
+  {
+   "id": "tt32246771",
+   "type": "movie",
+   "name": "Bring Her Back",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt32246771/img",
+   "background": "https://images.metahub.space/background/medium/tt32246771/img",
+   "description": "A24, the Talk to Me directors; deeply upsetting."
+  },
+  {
+   "id": "tt1441395",
+   "type": "movie",
+   "name": "Under the Skin",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt1441395/img",
+   "background": "https://images.metahub.space/background/medium/tt1441395/img",
+   "description": "A24; Scarlett Johansson as something not human. Hypnotic."
+  },
+  {
    "id": "tt3235888",
    "type": "movie",
    "name": "It Follows",
@@ -163,15 +280,6 @@
    "description": "Jordan Peele's UFO western; big, strange premise."
   },
   {
-   "id": "tt26581740",
-   "type": "movie",
-   "name": "Weapons",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/small/tt26581740/img",
-   "background": "https://images.metahub.space/background/medium/tt26581740/img",
-   "description": "Every kid in a class vanishes at 2:17am; Barbarian's director."
-  },
-  {
    "id": "tt1226681",
    "type": "movie",
    "name": "Pontypool",
@@ -179,15 +287,6 @@
    "poster": "https://images.metahub.space/poster/small/tt1226681/img",
    "background": "https://images.metahub.space/background/medium/tt1226681/img",
    "description": "A radio station and a virus spread by words; brilliant premise."
-  },
-  {
-   "id": "tt0052520",
-   "type": "series",
-   "name": "The Twilight Zone",
-   "releaseInfo": "1959–1964",
-   "poster": "https://images.justwatch.com/poster/79970590/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt0052520/img",
-   "description": "Paramount+ · IMDb 9.0 · 1959–1964"
   },
   {
    "id": "tt2632424",
@@ -199,15 +298,6 @@
    "description": "HBO Max / Peacock · IMDb 8.2 · 2013–2018"
   },
   {
-   "id": "tt0073195",
-   "type": "movie",
-   "name": "Jaws",
-   "releaseInfo": "1975",
-   "poster": "https://images.justwatch.com/poster/300443705/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt0073195/img",
-   "description": "Apple TV+ · IMDb 8.1 · 1975"
-  },
-  {
    "id": "tt7908628",
    "type": "series",
    "name": "What We Do in the Shadows",
@@ -215,24 +305,6 @@
    "poster": "https://images.justwatch.com/poster/273060035/s332/img",
    "background": "https://images.metahub.space/background/medium/tt7908628/img",
    "description": "Disney+ · IMDb 8.5 · 2019–2024"
-  },
-  {
-   "id": "tt2243973",
-   "type": "series",
-   "name": "Hannibal",
-   "releaseInfo": "2013–2015",
-   "poster": "https://images.metahub.space/poster/small/tt2243973/img",
-   "background": "https://images.metahub.space/background/medium/tt2243973/img",
-   "description": "IMDb 8.5 · 2013–2015"
-  },
-  {
-   "id": "tt0397150",
-   "type": "series",
-   "name": "Garth Marenghi's Darkplace",
-   "releaseInfo": "2004",
-   "poster": "https://images.metahub.space/poster/small/tt0397150/img",
-   "background": "https://images.metahub.space/background/medium/tt0397150/img",
-   "description": "IMDb 8.5 · 2004"
   },
   {
    "id": "tt0460681",
@@ -244,60 +316,6 @@
    "description": "Prime Video / Peacock · IMDb 8.4 · 2005–2020"
   },
   {
-   "id": "tt4189022",
-   "type": "series",
-   "name": "Ash vs Evil Dead",
-   "releaseInfo": "2015–2018",
-   "poster": "https://images.metahub.space/poster/small/tt4189022/img",
-   "background": "https://images.metahub.space/background/medium/tt4189022/img",
-   "description": "IMDb 8.4 · 2015–2018"
-  },
-  {
-   "id": "tt0184135",
-   "type": "series",
-   "name": "The League of Gentlemen",
-   "releaseInfo": "1999–2017",
-   "poster": "https://images.metahub.space/poster/small/tt0184135/img",
-   "background": "https://images.metahub.space/background/medium/tt0184135/img",
-   "description": "IMDb 8.4 · 1999–2017"
-  },
-  {
-   "id": "tt0071003",
-   "type": "series",
-   "name": "Kolchak: The Night Stalker",
-   "releaseInfo": "1974–1975",
-   "poster": "https://images.metahub.space/poster/small/tt0071003/img",
-   "background": "https://images.metahub.space/background/medium/tt0071003/img",
-   "description": "IMDb 8.4 · 1974–1975"
-  },
-  {
-   "id": "tt6611916",
-   "type": "series",
-   "name": "Kingdom",
-   "releaseInfo": "2019–2020",
-   "poster": "https://images.metahub.space/poster/small/tt6611916/img",
-   "background": "https://images.metahub.space/background/medium/tt6611916/img",
-   "description": "IMDb 8.3 · 2019–2020"
-  },
-  {
-   "id": "tt19244304",
-   "type": "series",
-   "name": "It: Welcome to Derry",
-   "releaseInfo": "2025–",
-   "poster": "https://images.metahub.space/poster/small/tt19244304/img",
-   "background": "https://images.metahub.space/background/medium/tt19244304/img",
-   "description": "IMDb 7.9 · 2025–"
-  },
-  {
-   "id": "tt15567174",
-   "type": "series",
-   "name": "The Fall of the House of Usher",
-   "releaseInfo": "2023",
-   "poster": "https://images.metahub.space/poster/small/tt15567174/img",
-   "background": "https://images.metahub.space/background/medium/tt15567174/img",
-   "description": "IMDb 7.9 · 2023"
-  },
-  {
    "id": "tt1405406",
    "type": "series",
    "name": "The Vampire Diaries",
@@ -305,15 +323,6 @@
    "poster": "https://images.justwatch.com/poster/181451675/s332/img",
    "background": "https://images.metahub.space/background/medium/tt1405406/img",
    "description": "HBO Max / Peacock · IMDb 7.7 · 2009–2017"
-  },
-  {
-   "id": "tt2628232",
-   "type": "series",
-   "name": "Penny Dreadful",
-   "releaseInfo": "2014–2016",
-   "poster": "https://images.metahub.space/poster/small/tt2628232/img",
-   "background": "https://images.metahub.space/background/medium/tt2628232/img",
-   "description": "IMDb 8.2 · 2014–2016"
   },
   {
    "id": "tt11540908",
@@ -334,31 +343,22 @@
    "description": "Peacock · IMDb 7.8 · 2026–"
   },
   {
-   "id": "tt0016847",
-   "type": "movie",
-   "name": "Faust",
-   "releaseInfo": "1926",
-   "poster": "https://images.justwatch.com/poster/280925558/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt0016847/img",
-   "description": "Mubi · IMDb 8.1 · 1926"
+   "id": "tt2243973",
+   "type": "series",
+   "name": "Hannibal",
+   "releaseInfo": "2013–2015",
+   "poster": "https://images.metahub.space/poster/small/tt2243973/img",
+   "background": "https://images.metahub.space/background/medium/tt2243973/img",
+   "description": "IMDb 8.5 · 2013–2015"
   },
   {
-   "id": "tt1520211",
+   "id": "tt0397150",
    "type": "series",
-   "name": "The Walking Dead",
-   "releaseInfo": "2010–2022",
-   "poster": "https://images.justwatch.com/poster/317780596/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt1520211/img",
-   "description": "Disney+ · IMDb 8.1 · 2010–2022"
-  },
-  {
-   "id": "tt10795658",
-   "type": "series",
-   "name": "Alice in Borderland",
-   "releaseInfo": "2020–2025",
-   "poster": "https://images.metahub.space/poster/small/tt10795658/img",
-   "background": "https://images.metahub.space/background/medium/tt10795658/img",
-   "description": "IMDb 7.8 · 2020–2025"
+   "name": "Garth Marenghi's Darkplace",
+   "releaseInfo": "2004",
+   "poster": "https://images.metahub.space/poster/small/tt0397150/img",
+   "background": "https://images.metahub.space/background/medium/tt0397150/img",
+   "description": "IMDb 8.5 · 2004"
   }
  ],
  "cacheMaxAge": 300

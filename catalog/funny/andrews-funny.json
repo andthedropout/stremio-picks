@@ -289,6 +289,15 @@
    "description": "HBO Max · IMDb 8.3 · 2022–2024"
   },
   {
+   "id": "tt1586680",
+   "type": "series",
+   "name": "Shameless",
+   "releaseInfo": "2011–2021",
+   "poster": "https://images.justwatch.com/poster/178032707/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt1586680/img",
+   "description": "Netflix / HBO Max · IMDb 8.5 · 2011–2021"
+  },
+  {
    "id": "tt15469618",
    "type": "series",
    "name": "Bad Sisters",
@@ -323,15 +332,6 @@
    "poster": "https://images.justwatch.com/poster/80817319/s332/img",
    "background": "https://images.metahub.space/background/medium/tt0863046/img",
    "description": "HBO Max · IMDb 8.5 · 2007–2009"
-  },
-  {
-   "id": "tt10590066",
-   "type": "series",
-   "name": "All Creatures Great & Small",
-   "releaseInfo": "2020–",
-   "poster": "https://images.metahub.space/poster/small/tt10590066/img",
-   "background": "https://images.metahub.space/background/medium/tt10590066/img",
-   "description": "IMDb 8.6 · 2020–"
   },
   {
    "id": "tt10366460",

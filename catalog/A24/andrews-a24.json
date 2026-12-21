@@ -1,0 +1,365 @@
+{
+ "metas": [
+  {
+   "id": "tt38058097",
+   "type": "movie",
+   "name": "Club Kid",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt38058097/img",
+   "background": "https://images.metahub.space/background/medium/tt38058097/img",
+   "description": "A24 · IMDb 8.1 · 2026"
+  },
+  {
+   "id": "tt3170832",
+   "type": "movie",
+   "name": "Room",
+   "releaseInfo": "2015",
+   "poster": "https://images.metahub.space/poster/small/tt3170832/img",
+   "background": "https://images.metahub.space/background/medium/tt3170832/img",
+   "description": "A24 · IMDb 8.1 · 2015"
+  },
+  {
+   "id": "tt34956443",
+   "type": "movie",
+   "name": "Ne Zha 2",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt34956443/img",
+   "background": "https://images.metahub.space/background/medium/tt34956443/img",
+   "description": "A24 · IMDb 7.9 · 2025"
+  },
+  {
+   "id": "tt34718200",
+   "type": "movie",
+   "name": "The Debut",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt34718200/img",
+   "background": "https://images.metahub.space/background/medium/tt34718200/img",
+   "description": "A24 · IMDb 7.8 · 2026"
+  },
+  {
+   "id": "tt5213534",
+   "type": "movie",
+   "name": "Oasis: Supersonic",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt5213534/img",
+   "background": "https://images.metahub.space/background/medium/tt5213534/img",
+   "description": "A24 · IMDb 7.8 · 2016"
+  },
+  {
+   "id": "tt2870648",
+   "type": "movie",
+   "name": "Amy",
+   "releaseInfo": "2015",
+   "poster": "https://images.metahub.space/poster/small/tt2870648/img",
+   "background": "https://images.metahub.space/background/medium/tt2870648/img",
+   "description": "A24 · IMDb 7.8 · 2015"
+  },
+  {
+   "id": "tt9660502",
+   "type": "movie",
+   "name": "Close",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt9660502/img",
+   "background": "https://images.metahub.space/background/medium/tt9660502/img",
+   "description": "A24 · IMDb 7.8 · 2022"
+  },
+  {
+   "id": "tt13238346",
+   "type": "movie",
+   "name": "Past Lives",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt13238346/img",
+   "background": "https://images.metahub.space/background/medium/tt13238346/img",
+   "description": "A24 · IMDb 7.8 · 2023"
+  },
+  {
+   "id": "tt24132732",
+   "type": "movie",
+   "name": "The Deepest Breath",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt24132732/img",
+   "background": "https://images.metahub.space/background/medium/tt24132732/img",
+   "description": "A24 · IMDb 7.7 · 2023"
+  },
+  {
+   "id": "tt13833688",
+   "type": "movie",
+   "name": "The Whale",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt13833688/img",
+   "background": "https://images.metahub.space/background/medium/tt13833688/img",
+   "description": "A24 · IMDb 7.6 · 2022"
+  },
+  {
+   "id": "tt5649144",
+   "type": "movie",
+   "name": "The Florida Project",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt5649144/img",
+   "background": "https://images.metahub.space/background/medium/tt5649144/img",
+   "description": "A24 · IMDb 7.6 · 2017"
+  },
+  {
+   "id": "tt14731254",
+   "type": "movie",
+   "name": "Val",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt14731254/img",
+   "background": "https://images.metahub.space/background/medium/tt14731254/img",
+   "description": "A24 · IMDb 7.6 · 2021"
+  },
+  {
+   "id": "tt11095742",
+   "type": "movie",
+   "name": "Boys State",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt11095742/img",
+   "background": "https://images.metahub.space/background/medium/tt11095742/img",
+   "description": "A24 · IMDb 7.6 · 2020"
+  },
+  {
+   "id": "tt8637428",
+   "type": "movie",
+   "name": "The Farewell",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt8637428/img",
+   "background": "https://images.metahub.space/background/medium/tt8637428/img",
+   "description": "A24 · IMDb 7.5 · 2019"
+  },
+  {
+   "id": "tt21064584",
+   "type": "movie",
+   "name": "The Iron Claw",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt21064584/img",
+   "background": "https://images.metahub.space/background/medium/tt21064584/img",
+   "description": "A24 · IMDb 7.5 · 2023"
+  },
+  {
+   "id": "tt8652728",
+   "type": "movie",
+   "name": "Waves",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt8652728/img",
+   "background": "https://images.metahub.space/background/medium/tt8652728/img",
+   "description": "A24 · IMDb 7.5 · 2019"
+  },
+  {
+   "id": "tt4925292",
+   "type": "movie",
+   "name": "Lady Bird",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt4925292/img",
+   "background": "https://images.metahub.space/background/medium/tt4925292/img",
+   "description": "A24 · IMDb 7.4 · 2017"
+  },
+  {
+   "id": "tt5613484",
+   "type": "movie",
+   "name": "Mid90s",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt5613484/img",
+   "background": "https://images.metahub.space/background/medium/tt5613484/img",
+   "description": "A24 · IMDb 7.4 · 2018"
+  },
+  {
+   "id": "tt5727208",
+   "type": "movie",
+   "name": "Uncut Gems",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt5727208/img",
+   "background": "https://images.metahub.space/background/medium/tt5727208/img",
+   "description": "A24 · IMDb 7.4 · 2019"
+  },
+  {
+   "id": "tt4975722",
+   "type": "movie",
+   "name": "Moonlight",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt4975722/img",
+   "background": "https://images.metahub.space/background/medium/tt4975722/img",
+   "description": "A24 · IMDb 7.4 · 2016"
+  },
+  {
+   "id": "tt4385888",
+   "type": "movie",
+   "name": "20th Century Women",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt4385888/img",
+   "background": "https://images.metahub.space/background/medium/tt4385888/img",
+   "description": "A24 · IMDb 7.3 · 2016"
+  },
+  {
+   "id": "tt4846232",
+   "type": "movie",
+   "name": "Good Time",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt4846232/img",
+   "background": "https://images.metahub.space/background/medium/tt4846232/img",
+   "description": "A24 · IMDb 7.3 · 2017"
+  },
+  {
+   "id": "tt7014006",
+   "type": "movie",
+   "name": "Eighth Grade",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt7014006/img",
+   "background": "https://images.metahub.space/background/medium/tt7014006/img",
+   "description": "A24 · IMDb 7.3 · 2018"
+  },
+  {
+   "id": "tt10986222",
+   "type": "movie",
+   "name": "C'mon C'mon",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt10986222/img",
+   "background": "https://images.metahub.space/background/medium/tt10986222/img",
+   "description": "A24 · IMDb 7.3 · 2021"
+  },
+  {
+   "id": "tt15210256",
+   "type": "movie",
+   "name": "Stephen Curry: Underrated",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt15210256/img",
+   "background": "https://images.metahub.space/background/medium/tt15210256/img",
+   "description": "A24 · IMDb 7.3 · 2023"
+  },
+  {
+   "id": "tt3521126",
+   "type": "movie",
+   "name": "The Disaster Artist",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt3521126/img",
+   "background": "https://images.metahub.space/background/medium/tt3521126/img",
+   "description": "A24 · IMDb 7.3 · 2017"
+  },
+  {
+   "id": "tt7160372",
+   "type": "movie",
+   "name": "The Zone of Interest",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt7160372/img",
+   "background": "https://images.metahub.space/background/medium/tt7160372/img",
+   "description": "A24 · IMDb 7.3 · 2023"
+  },
+  {
+   "id": "tt4353250",
+   "type": "movie",
+   "name": "The Last Black Man in San Francisco",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt4353250/img",
+   "background": "https://images.metahub.space/background/medium/tt4353250/img",
+   "description": "A24 · IMDb 7.2 · 2019"
+  },
+  {
+   "id": "tt23950956",
+   "type": "movie",
+   "name": "This Place Rules",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt23950956/img",
+   "background": "https://images.metahub.space/background/medium/tt23950956/img",
+   "description": "A24 · IMDb 7.2 · 2022"
+  },
+  {
+   "id": "tt3416744",
+   "type": "movie",
+   "name": "The End of the Tour",
+   "releaseInfo": "2015",
+   "poster": "https://images.metahub.space/poster/small/tt3416744/img",
+   "background": "https://images.metahub.space/background/medium/tt3416744/img",
+   "description": "A24 · IMDb 7.2 · 2015"
+  },
+  {
+   "id": "tt33071426",
+   "type": "movie",
+   "name": "The Drama",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt33071426/img",
+   "background": "https://images.metahub.space/background/medium/tt33071426/img",
+   "description": "A24 · IMDb 7.1 · 2026"
+  },
+  {
+   "id": "tt10095582",
+   "type": "movie",
+   "name": "The Tragedy of Macbeth",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt10095582/img",
+   "background": "https://images.metahub.space/background/medium/tt10095582/img",
+   "description": "A24 · IMDb 7.1 · 2021"
+  },
+  {
+   "id": "tt13453006",
+   "type": "movie",
+   "name": "Red Rocket",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt13453006/img",
+   "background": "https://images.metahub.space/background/medium/tt13453006/img",
+   "description": "A24 · IMDb 7.1 · 2021"
+  },
+  {
+   "id": "tt32843349",
+   "type": "movie",
+   "name": "Sorry, Baby",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt32843349/img",
+   "background": "https://images.metahub.space/background/medium/tt32843349/img",
+   "description": "A24 · IMDb 7.1 · 2025"
+  },
+  {
+   "id": "tt1714206",
+   "type": "movie",
+   "name": "The Spectacular Now",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt1714206/img",
+   "background": "https://images.metahub.space/background/medium/tt1714206/img",
+   "description": "A24 · IMDb 7.0 · 2013"
+  },
+  {
+   "id": "tt14093994",
+   "type": "movie",
+   "name": "The Last of the Sea Women",
+   "releaseInfo": "2024",
+   "poster": "https://images.metahub.space/poster/small/tt14093994/img",
+   "background": "https://images.metahub.space/background/medium/tt14093994/img",
+   "description": "A24 · IMDb 7.0 · 2024"
+  },
+  {
+   "id": "tt3721936",
+   "type": "movie",
+   "name": "American Honey",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt3721936/img",
+   "background": "https://images.metahub.space/background/medium/tt3721936/img",
+   "description": "A24 · IMDb 7.0 · 2016"
+  },
+  {
+   "id": "tt27131358",
+   "type": "movie",
+   "name": "We Live in Time",
+   "releaseInfo": "2024",
+   "poster": "https://images.metahub.space/poster/small/tt27131358/img",
+   "background": "https://images.metahub.space/background/medium/tt27131358/img",
+   "description": "A24 · IMDb 7.0 · 2024"
+  },
+  {
+   "id": "tt39150922",
+   "type": "movie",
+   "name": "Nuisance Bear",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt39150922/img",
+   "background": "https://images.metahub.space/background/medium/tt39150922/img",
+   "description": "A24 · IMDb 7.0 · 2026"
+  },
+  {
+   "id": "tt5715874",
+   "type": "movie",
+   "name": "The Killing of a Sacred Deer",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt5715874/img",
+   "background": "https://images.metahub.space/background/medium/tt5715874/img",
+   "description": "A24 · IMDb 7.0 · 2017"
+  }
+ ],
+ "cacheMaxAge": 300
+}
