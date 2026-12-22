@@ -7,7 +7,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt21357150/img",
    "background": "https://images.metahub.space/background/medium/tt21357150/img",
-   "description": "In theaters Dec 18 · Critics 40% · Audience 83%"
+   "description": "In theaters Dec 18 · Critics 39% · Audience 82%"
   },
   {
    "id": "tt31378509",
@@ -25,7 +25,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt18270542/img",
    "background": "https://images.metahub.space/background/medium/tt18270542/img",
-   "description": "Streaming Dec 18 · Netflix · Critics 91% · Audience 96%"
+   "description": "Streaming Dec 18 · Netflix · Critics 90% · Audience 96%"
   },
   {
    "id": "tt36634761",
@@ -43,7 +43,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt34374553/img",
    "background": "https://images.metahub.space/background/medium/tt34374553/img",
-   "description": "Streaming Dec 15 · Critics 75% · Audience 63%"
+   "description": "Streaming Dec 15 · Critics 75% · Audience 64%"
   },
   {
    "id": "tt34491649",
@@ -53,6 +53,15 @@
    "poster": "https://images.metahub.space/poster/small/tt34491649/img",
    "background": "https://images.metahub.space/background/medium/tt34491649/img",
    "description": "In theaters Dec 11 · Critics 43% · Audience 70%"
+  },
+  {
+   "id": "tt27672817",
+   "type": "movie",
+   "name": "In Waves",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt27672817/img",
+   "background": "https://images.metahub.space/background/medium/tt27672817/img",
+   "description": "Streaming Dec 11 · Netflix · Critics 91% · Audience 66%"
   },
   {
    "id": "tt37593192",
@@ -133,7 +142,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36834996/img",
    "background": "https://images.metahub.space/background/medium/tt36834996/img",
-   "description": "In theaters Nov 25 · Critics 93% · Audience 92%"
+   "description": "In theaters Nov 25 · Critics 94% · Audience 92%"
   },
   {
    "id": "tt36843594",
@@ -244,15 +253,6 @@
    "description": "In theaters Nov 6 · Critics 91% · Audience 95%"
   },
   {
-   "id": "tt15799564",
-   "type": "movie",
-   "name": "Wild Horse Nine",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt15799564/img",
-   "background": "https://images.metahub.space/background/medium/tt15799564/img",
-   "description": "In theaters Nov 6 · Critics 93% · Audience 92%"
-  },
-  {
    "id": "tt13652154",
    "type": "movie",
    "name": "Mouse",
@@ -260,6 +260,15 @@
    "poster": "https://images.metahub.space/poster/small/tt13652154/img",
    "background": "https://images.metahub.space/background/medium/tt13652154/img",
    "description": "In theaters Nov 6 · Critics 99% · Audience 88%"
+  },
+  {
+   "id": "tt15799564",
+   "type": "movie",
+   "name": "Wild Horse Nine",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt15799564/img",
+   "background": "https://images.metahub.space/background/medium/tt15799564/img",
+   "description": "In theaters Nov 6 · Critics 93% · Audience 92%"
   },
   {
    "id": "tt37803364",
@@ -304,7 +313,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt9213874/img",
    "background": "https://images.metahub.space/background/medium/tt9213874/img",
-   "description": "In theaters Oct 28 · Critics 90% · Audience 69%"
+   "description": "In theaters Oct 28 · Critics 90% · Audience 70%"
   },
   {
    "id": "tt34890576",
@@ -349,7 +358,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt21952924/img",
    "background": "https://images.metahub.space/background/medium/tt21952924/img",
-   "description": "New series Oct 20 · Hulu / Disney+ · Critics 95% · Audience 79%"
+   "description": "New series Oct 20 · Hulu / Disney+ · Critics 95% · Audience 80%"
   },
   {
    "id": "tt6262770",
@@ -430,7 +439,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt21097264/img",
    "background": "https://images.metahub.space/background/medium/tt21097264/img",
-   "description": "New series Oct 1 · Netflix · Critics 86% · Audience 85%"
+   "description": "New series Oct 1 · Netflix · Critics 86% · Audience 86%"
   },
   {
    "id": "tt37972251",
