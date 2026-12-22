@@ -1,6 +1,51 @@
 {
  "metas": [
   {
+   "id": "tt14759574",
+   "type": "series",
+   "name": "Mrs. Davis",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt14759574/img",
+   "background": "https://images.metahub.space/background/medium/tt14759574/img",
+   "description": "A nun goes to war with an all-powerful AI. Co-created by Damon Lindelof (Watchmen, The Leftovers); absurd on top, serious about faith underneath."
+  },
+  {
+   "id": "tt0407362",
+   "type": "series",
+   "name": "Battlestar Galactica",
+   "releaseInfo": "2004–2009",
+   "poster": "https://images.metahub.space/poster/small/tt0407362/img",
+   "background": "https://images.metahub.space/background/medium/tt0407362/img",
+   "description": "Machines that believe in one God hunt the humans who made them. AI, identity, the soul and faith over a full arc."
+  },
+  {
+   "id": "tt9170108",
+   "type": "series",
+   "name": "Raised by Wolves",
+   "releaseInfo": "2020–2022",
+   "poster": "https://images.metahub.space/poster/small/tt9170108/img",
+   "background": "https://images.metahub.space/background/medium/tt9170108/img",
+   "description": "Androids raise human children while believers and atheists fight over a new world. Ridley Scott produced it and directed the opening."
+  },
+  {
+   "id": "tt0113568",
+   "type": "movie",
+   "name": "Ghost in the Shell",
+   "releaseInfo": "1995",
+   "poster": "https://images.metahub.space/poster/small/tt0113568/img",
+   "background": "https://images.metahub.space/background/medium/tt0113568/img",
+   "description": "If your mind can be copied, what are you? Quotes First Corinthians. The exceptional kind of anime."
+  },
+  {
+   "id": "tt0095497",
+   "type": "movie",
+   "name": "The Last Temptation of Christ",
+   "releaseInfo": "1988",
+   "poster": "https://images.metahub.space/poster/small/tt0095497/img",
+   "background": "https://images.metahub.space/background/medium/tt0095497/img",
+   "description": "Scorsese before Silence: Jesus torn between being human and being God."
+  },
+  {
    "id": "tt2699128",
    "type": "series",
    "name": "The Leftovers",
