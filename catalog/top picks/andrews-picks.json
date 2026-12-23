@@ -1,76 +1,13 @@
 {
  "metas": [
   {
-   "id": "tt14759574",
+   "id": "tt5753856",
    "type": "series",
-   "name": "Mrs. Davis",
-   "releaseInfo": "2023",
-   "poster": "https://images.metahub.space/poster/small/tt14759574/img",
-   "background": "https://images.metahub.space/background/medium/tt14759574/img",
-   "description": "A nun goes to war with an all-powerful AI. Co-created by Damon Lindelof (Watchmen, The Leftovers); absurd on top, serious about faith underneath."
-  },
-  {
-   "id": "tt0407362",
-   "type": "series",
-   "name": "Battlestar Galactica",
-   "releaseInfo": "2004–2009",
-   "poster": "https://images.metahub.space/poster/small/tt0407362/img",
-   "background": "https://images.metahub.space/background/medium/tt0407362/img",
-   "description": "Machines that believe in one God hunt the humans who made them. AI, identity, the soul and faith over a full arc."
-  },
-  {
-   "id": "tt9170108",
-   "type": "series",
-   "name": "Raised by Wolves",
-   "releaseInfo": "2020–2022",
-   "poster": "https://images.metahub.space/poster/small/tt9170108/img",
-   "background": "https://images.metahub.space/background/medium/tt9170108/img",
-   "description": "Androids raise human children while believers and atheists fight over a new world. Ridley Scott produced it and directed the opening."
-  },
-  {
-   "id": "tt0113568",
-   "type": "movie",
-   "name": "Ghost in the Shell",
-   "releaseInfo": "1995",
-   "poster": "https://images.metahub.space/poster/small/tt0113568/img",
-   "background": "https://images.metahub.space/background/medium/tt0113568/img",
-   "description": "If your mind can be copied, what are you? Quotes First Corinthians. The exceptional kind of anime."
-  },
-  {
-   "id": "tt0095497",
-   "type": "movie",
-   "name": "The Last Temptation of Christ",
-   "releaseInfo": "1988",
-   "poster": "https://images.metahub.space/poster/small/tt0095497/img",
-   "background": "https://images.metahub.space/background/medium/tt0095497/img",
-   "description": "Scorsese before Silence: Jesus torn between being human and being God."
-  },
-  {
-   "id": "tt2699128",
-   "type": "series",
-   "name": "The Leftovers",
-   "releaseInfo": "2014",
-   "poster": "https://images.metahub.space/poster/small/tt2699128/img",
-   "background": "https://images.metahub.space/background/medium/tt2699128/img",
-   "description": "Two percent of the world vanishes and nobody gets an answer. Faith, grief and meaning, explored rather than explained."
-  },
-  {
-   "id": "tt6053438",
-   "type": "movie",
-   "name": "First Reformed",
+   "name": "Dark",
    "releaseInfo": "2017",
-   "poster": "https://images.metahub.space/poster/small/tt6053438/img",
-   "background": "https://images.metahub.space/background/medium/tt6053438/img",
-   "description": "A pastor's faith comes apart. By Paul Schrader, who wrote Taxi Driver; the closest modern film to Silence."
-  },
-  {
-   "id": "tt0478304",
-   "type": "movie",
-   "name": "The Tree of Life",
-   "releaseInfo": "2011",
-   "poster": "https://images.metahub.space/poster/small/tt0478304/img",
-   "background": "https://images.metahub.space/background/medium/tt0478304/img",
-   "description": "A family's grief set against the creation of the universe. Asks God the question Silence asks."
+   "poster": "https://images.metahub.space/poster/small/tt5753856/img",
+   "background": "https://images.metahub.space/background/medium/tt5753856/img",
+   "description": "German time-travel mystery; the best puzzle show ever made, Dark Matter fans' top pick."
   },
   {
    "id": "tt0098936",
@@ -82,13 +19,13 @@
    "description": "Your buddy's right: a murder that opens onto something symbolic and dark. True Detective's ancestor."
   },
   {
-   "id": "tt0079944",
+   "id": "tt2543164",
    "type": "movie",
-   "name": "Stalker",
-   "releaseInfo": "1979",
-   "poster": "https://images.metahub.space/poster/small/tt0079944/img",
-   "background": "https://images.metahub.space/background/medium/tt0079944/img",
-   "description": "Three men walk into a zone said to grant your deepest wish. Slow, and all faith and doubt. Annihilation's ancestor."
+   "name": "Arrival",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt2543164/img",
+   "background": "https://images.metahub.space/background/medium/tt2543164/img",
+   "description": "Villeneuve; first contact solved through language, like Hail Mary."
   },
   {
    "id": "tt0390384",
@@ -100,6 +37,33 @@
    "description": "Engineers build a time machine by accident and talk like real engineers. No hand-holding."
   },
   {
+   "id": "tt2699128",
+   "type": "series",
+   "name": "The Leftovers",
+   "releaseInfo": "2014",
+   "poster": "https://images.metahub.space/poster/small/tt2699128/img",
+   "background": "https://images.metahub.space/background/medium/tt2699128/img",
+   "description": "Two percent of the world vanishes and nobody gets an answer. Faith, grief and meaning, explored rather than explained."
+  },
+  {
+   "id": "tt4643084",
+   "type": "series",
+   "name": "Counterpart",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt4643084/img",
+   "background": "https://images.metahub.space/background/medium/tt4643084/img",
+   "description": "Closest thing to Dark Matter: a man meets his harder self from a parallel world."
+  },
+  {
+   "id": "tt0113568",
+   "type": "movie",
+   "name": "Ghost in the Shell",
+   "releaseInfo": "1995",
+   "poster": "https://images.metahub.space/poster/small/tt0113568/img",
+   "background": "https://images.metahub.space/background/medium/tt0113568/img",
+   "description": "If your mind can be copied, what are you? Quotes First Corinthians. The exceptional kind of anime."
+  },
+  {
    "id": "tt0383028",
    "type": "movie",
    "name": "Synecdoche, New York",
@@ -109,13 +73,40 @@
    "description": "From the writer of Eternal Sunshine: a man builds a replica of his life until he's lost in it."
   },
   {
-   "id": "tt0050976",
+   "id": "tt0407362",
+   "type": "series",
+   "name": "Battlestar Galactica",
+   "releaseInfo": "2004–2009",
+   "poster": "https://images.metahub.space/poster/small/tt0407362/img",
+   "background": "https://images.metahub.space/background/medium/tt0407362/img",
+   "description": "Machines that believe in one God hunt the humans who made them. AI, identity, the soul and faith over a full arc."
+  },
+  {
+   "id": "tt0079944",
    "type": "movie",
-   "name": "The Seventh Seal",
-   "releaseInfo": "1957",
-   "poster": "https://images.metahub.space/poster/small/tt0050976/img",
-   "background": "https://images.metahub.space/background/medium/tt0050976/img",
-   "description": "A knight plays chess with Death and begs God to break his silence."
+   "name": "Stalker",
+   "releaseInfo": "1979",
+   "poster": "https://images.metahub.space/poster/small/tt0079944/img",
+   "background": "https://images.metahub.space/background/medium/tt0079944/img",
+   "description": "Three men walk into a zone said to grant your deepest wish. Slow, and all faith and doubt. Annihilation's ancestor."
+  },
+  {
+   "id": "tt2866360",
+   "type": "movie",
+   "name": "Coherence",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt2866360/img",
+   "background": "https://images.metahub.space/background/medium/tt2866360/img",
+   "description": "A dinner party splits into realities; a Dark Matter premise for almost no money."
+  },
+  {
+   "id": "tt2316411",
+   "type": "movie",
+   "name": "Enemy",
+   "releaseInfo": "2013",
+   "poster": "https://images.metahub.space/poster/small/tt2316411/img",
+   "background": "https://images.metahub.space/background/medium/tt2316411/img",
+   "description": "Villeneuve and Gyllenhaal again: a man finds his double. Shutter Island-grade puzzle."
   },
   {
    "id": "tt2183404",
@@ -127,58 +118,31 @@
    "description": "A man comes home after 19 years on death row. The closest thing to True Detective S1's Southern weight, with quiet faith running through it."
   },
   {
-   "id": "tt5827916",
-   "type": "movie",
-   "name": "A Hidden Life",
-   "releaseInfo": "2019",
-   "poster": "https://images.metahub.space/poster/small/tt5827916/img",
-   "background": "https://images.metahub.space/background/medium/tt5827916/img",
-   "description": "Malick; a farmer who refuses to swear to Hitler on faith. Beautiful and wrenching."
-  },
-  {
-   "id": "tt3655448",
+   "id": "tt14759574",
    "type": "series",
-   "name": "The Young Pope",
-   "releaseInfo": "2016",
-   "poster": "https://images.metahub.space/poster/small/tt3655448/img",
-   "background": "https://images.metahub.space/background/medium/tt3655448/img",
-   "description": "Jude Law as a pope who may not believe. HBO, stunning to look at, and serious about God without being cheesy."
+   "name": "Mrs. Davis",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt14759574/img",
+   "background": "https://images.metahub.space/background/medium/tt14759574/img",
+   "description": "A nun goes to war with an all-powerful AI. Co-created by Damon Lindelof (Watchmen, The Leftovers); absurd on top, serious about faith underneath."
   },
   {
-   "id": "tt0091530",
-   "type": "movie",
-   "name": "The Mission",
-   "releaseInfo": "1986",
-   "poster": "https://images.metahub.space/poster/small/tt0091530/img",
-   "background": "https://images.metahub.space/background/medium/tt0091530/img",
-   "description": "Jesuits in the South American jungle, faith against empire. The nearest sibling to Silence."
-  },
-  {
-   "id": "tt5753856",
+   "id": "tt5290382",
    "type": "series",
-   "name": "Dark",
+   "name": "Mindhunter",
    "releaseInfo": "2017",
-   "poster": "https://images.metahub.space/poster/small/tt5753856/img",
-   "background": "https://images.metahub.space/background/medium/tt5753856/img",
-   "description": "German time-travel mystery; the best puzzle show ever made, Dark Matter fans' top pick."
+   "poster": "https://images.metahub.space/poster/small/tt5290382/img",
+   "background": "https://images.metahub.space/background/medium/tt5290382/img",
+   "description": "Fincher's FBI serial-killer interviews; Gone Girl and Se7en craft, much better writing."
   },
   {
-   "id": "tt2543164",
-   "type": "movie",
-   "name": "Arrival",
-   "releaseInfo": "2016",
-   "poster": "https://images.metahub.space/poster/small/tt2543164/img",
-   "background": "https://images.metahub.space/background/medium/tt2543164/img",
-   "description": "Villeneuve; first contact solved through language, like Hail Mary."
-  },
-  {
-   "id": "tt2234003",
-   "type": "movie",
-   "name": "Calvary",
-   "releaseInfo": "2014",
-   "poster": "https://images.metahub.space/poster/small/tt2234003/img",
-   "background": "https://images.metahub.space/background/medium/tt2234003/img",
-   "description": "Faith with real depth, like Silence: a priest given a week to live by a parishioner."
+   "id": "tt4687882",
+   "type": "series",
+   "name": "Patriot",
+   "releaseInfo": "2015",
+   "poster": "https://images.metahub.space/poster/small/tt4687882/img",
+   "background": "https://images.metahub.space/background/medium/tt4687882/img",
+   "description": "A depressed spy who sings his classified missions as folk songs. Deadpan, sad and beautifully shot."
   },
   {
    "id": "tt0443680",
@@ -199,15 +163,6 @@
    "description": "The British original. A comic book hides a real conspiracy; gorgeous, brutal and funny, like Watchmen crossed with Black Mirror."
   },
   {
-   "id": "tt4687882",
-   "type": "series",
-   "name": "Patriot",
-   "releaseInfo": "2015",
-   "poster": "https://images.metahub.space/poster/small/tt4687882/img",
-   "background": "https://images.metahub.space/background/medium/tt4687882/img",
-   "description": "A depressed spy who sings his classified missions as folk songs. Deadpan, sad and beautifully shot."
-  },
-  {
    "id": "tt8332438",
    "type": "series",
    "name": "ZeroZeroZero",
@@ -215,15 +170,6 @@
    "poster": "https://images.metahub.space/poster/small/tt8332438/img",
    "background": "https://images.metahub.space/background/medium/tt8332438/img",
    "description": "One cocaine shipment, three continents. Sicario stretched over eight episodes."
-  },
-  {
-   "id": "tt1998372",
-   "type": "series",
-   "name": "Under the Banner of Heaven",
-   "releaseInfo": "2022",
-   "poster": "https://images.metahub.space/poster/small/tt1998372/img",
-   "background": "https://images.metahub.space/background/medium/tt1998372/img",
-   "description": "A Mormon detective's faith cracks as he works a murder. True Detective meets Silence."
   },
   {
    "id": "tt12477480",
@@ -280,6 +226,15 @@
    "description": "Apple TV+, 2026's most-loved show in discussions: small-island horror mystery with True Detective and From energy."
   },
   {
+   "id": "tt6053438",
+   "type": "movie",
+   "name": "First Reformed",
+   "releaseInfo": "2017",
+   "poster": "https://images.metahub.space/poster/small/tt6053438/img",
+   "background": "https://images.metahub.space/background/medium/tt6053438/img",
+   "description": "A pastor's faith comes apart. By Paul Schrader, who wrote Taxi Driver; the closest modern film to Silence."
+  },
+  {
    "id": "tt31289994",
    "type": "series",
    "name": "The Lowdown",
@@ -305,15 +260,6 @@
    "poster": "https://images.metahub.space/poster/small/tt7671070/img",
    "background": "https://images.metahub.space/background/medium/tt7671070/img",
    "description": "HBO; young bankers eating each other alive. Wolf of Wall Street energy with real writing; people's #1 of 2026."
-  },
-  {
-   "id": "tt5290382",
-   "type": "series",
-   "name": "Mindhunter",
-   "releaseInfo": "2017",
-   "poster": "https://images.metahub.space/poster/small/tt5290382/img",
-   "background": "https://images.metahub.space/background/medium/tt5290382/img",
-   "description": "Fincher's FBI serial-killer interviews; Gone Girl and Se7en craft, much better writing."
   },
   {
    "id": "tt1392214",
@@ -343,15 +289,6 @@
    "description": "Pattinson and Guy Pearce in a bleak Australian collapse; gorgeous and tense (A24)."
   },
   {
-   "id": "tt4643084",
-   "type": "series",
-   "name": "Counterpart",
-   "releaseInfo": "2017",
-   "poster": "https://images.metahub.space/poster/small/tt4643084/img",
-   "background": "https://images.metahub.space/background/medium/tt4643084/img",
-   "description": "Closest thing to Dark Matter: a man meets his harder self from a parallel world."
-  },
-  {
    "id": "tt4301160",
    "type": "series",
    "name": "Black Bird",
@@ -377,6 +314,15 @@
    "poster": "https://images.metahub.space/poster/small/tt34966562/img",
    "background": "https://images.metahub.space/background/medium/tt34966562/img",
    "description": "Soderbergh (you've seen four of his) in his London phase; a con-artist family drama."
+  },
+  {
+   "id": "tt9170108",
+   "type": "series",
+   "name": "Raised by Wolves",
+   "releaseInfo": "2020–2022",
+   "poster": "https://images.metahub.space/poster/small/tt9170108/img",
+   "background": "https://images.metahub.space/background/medium/tt9170108/img",
+   "description": "Androids raise human children while believers and atheists fight over a new world. Ridley Scott produced it and directed the opening."
   },
   {
    "id": "tt30988739",
@@ -449,24 +395,6 @@
    "poster": "https://images.metahub.space/poster/small/tt7772588/img",
    "background": "https://images.metahub.space/background/medium/tt7772588/img",
    "description": "Apple TV+ alternate history: the USSR reaches the moon first. Premise-driven and it gets better every season."
-  },
-  {
-   "id": "tt2316411",
-   "type": "movie",
-   "name": "Enemy",
-   "releaseInfo": "2013",
-   "poster": "https://images.metahub.space/poster/small/tt2316411/img",
-   "background": "https://images.metahub.space/background/medium/tt2316411/img",
-   "description": "Villeneuve and Gyllenhaal again: a man finds his double. Shutter Island-grade puzzle."
-  },
-  {
-   "id": "tt27196021",
-   "type": "movie",
-   "name": "Small Things Like These",
-   "releaseInfo": "2024",
-   "poster": "https://images.metahub.space/poster/small/tt27196021/img",
-   "background": "https://images.metahub.space/background/medium/tt27196021/img",
-   "description": "Cillian Murphy; a quiet, devastating film about conscience and the Church."
   },
   {
    "id": "tt2802850",
@@ -575,24 +503,6 @@
    "poster": "https://images.metahub.space/poster/small/tt0185906/img",
    "background": "https://images.metahub.space/background/medium/tt0185906/img",
    "description": "The Saving Private Ryan team's HBO war series; the gold standard."
-  },
-  {
-   "id": "tt1588337",
-   "type": "movie",
-   "name": "Of Gods and Men",
-   "releaseInfo": "2010",
-   "poster": "https://images.metahub.space/poster/small/tt1588337/img",
-   "background": "https://images.metahub.space/background/medium/tt1588337/img",
-   "description": "Monks in Algeria facing violence; faith with real weight, like Silence."
-  },
-  {
-   "id": "tt2866360",
-   "type": "movie",
-   "name": "Coherence",
-   "releaseInfo": "2013",
-   "poster": "https://images.metahub.space/poster/small/tt2866360/img",
-   "background": "https://images.metahub.space/background/medium/tt2866360/img",
-   "description": "A dinner party splits into realities; a Dark Matter premise for almost no money."
   },
   {
    "id": "tt0452623",
