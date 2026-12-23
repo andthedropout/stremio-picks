@@ -1,6 +1,15 @@
 {
  "metas": [
   {
+   "id": "tt36408401",
+   "type": "movie",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt36408401/img",
+   "background": "https://images.metahub.space/background/medium/tt36408401/img",
+   "description": "Streaming Dec 23 · Critics 77% · Audience 90%"
+  },
+  {
    "id": "tt38058097",
    "type": "movie",
    "name": "Club Kid",
@@ -25,7 +34,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt21357150/img",
    "background": "https://images.metahub.space/background/medium/tt21357150/img",
-   "description": "In theaters Dec 18 · Critics 39% · Audience 82%"
+   "description": "In theaters Dec 18 · Critics 39% · Audience 81%"
   },
   {
    "id": "tt31378509",
@@ -79,7 +88,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt34491649/img",
    "background": "https://images.metahub.space/background/medium/tt34491649/img",
-   "description": "In theaters Dec 11 · Critics 42% · Audience 71%"
+   "description": "In theaters Dec 11 · Critics 42% · Audience 70%"
   },
   {
    "id": "tt38973703",
@@ -298,15 +307,6 @@
    "description": "Streaming Nov 6 · Netflix · IMDb 7.7"
   },
   {
-   "id": "tt39325975",
-   "type": "series",
-   "name": "The Remarried Empress",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt39325975/img",
-   "background": "https://images.metahub.space/background/medium/tt39325975/img",
-   "description": "New series Nov 3 · Critics 100% · Audience 83%"
-  },
-  {
    "id": "tt36482679",
    "type": "movie",
    "name": "The Only Living Pickpocket in New York",
@@ -466,7 +466,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt37972251/img",
    "background": "https://images.metahub.space/background/medium/tt37972251/img",
-   "description": "New series Oct 1 · Critics 85% · Audience 63%"
+   "description": "New series Oct 1 · Critics 85% · Audience 64%"
   },
   {
    "id": "tt33539520",
