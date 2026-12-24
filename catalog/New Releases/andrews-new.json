@@ -7,7 +7,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36408401/img",
    "background": "https://images.metahub.space/background/medium/tt36408401/img",
-   "description": "Streaming Dec 23 · Critics 77% · Audience 90%"
+   "description": "Streaming Dec 23 · Critics 78% · Audience 90%"
   },
   {
    "id": "tt38058097",
@@ -64,6 +64,15 @@
    "description": "New series Dec 17 · Netflix · Critics 70%"
   },
   {
+   "id": "tt38884617",
+   "type": "movie",
+   "name": "Give Me Some Sugah",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt38884617/img",
+   "background": "https://images.metahub.space/background/medium/tt38884617/img",
+   "description": "Streaming Dec 16 · Netflix · Critics 90% · Audience 77%"
+  },
+  {
    "id": "tt34374553",
    "type": "movie",
    "name": "Victorian Psycho",
@@ -88,7 +97,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt34491649/img",
    "background": "https://images.metahub.space/background/medium/tt34491649/img",
-   "description": "In theaters Dec 11 · Critics 42% · Audience 70%"
+   "description": "In theaters Dec 11 · Critics 42% · Audience 71%"
   },
   {
    "id": "tt38973703",
@@ -97,7 +106,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt38973703/img",
    "background": "https://images.metahub.space/background/medium/tt38973703/img",
-   "description": "Streaming Dec 11 · Netflix · Critics 80% · Audience 85%"
+   "description": "Streaming Dec 11 · Netflix · Critics 80% · Audience 86%"
   },
   {
    "id": "tt44082819",
@@ -124,7 +133,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt37363222/img",
    "background": "https://images.metahub.space/background/medium/tt37363222/img",
-   "description": "In theaters Dec 4 · Critics 85% · Audience 93%"
+   "description": "In theaters Dec 4 · Critics 85% · Audience 94%"
   },
   {
    "id": "tt35511966",
@@ -181,15 +190,6 @@
    "description": "New series Nov 23 · Peacock · Critics 79% · Audience 71%"
   },
   {
-   "id": "tt32558705",
-   "type": "movie",
-   "name": "The Hunger Games: Sunrise on the Reaping",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt32558705/img",
-   "background": "https://images.metahub.space/background/medium/tt32558705/img",
-   "description": "In theaters Nov 20 · Critics 66% · Audience 94%"
-  },
-  {
    "id": "tt11995650",
    "type": "movie",
    "name": "I Play Rocky",
@@ -197,6 +197,15 @@
    "poster": "https://images.metahub.space/poster/small/tt11995650/img",
    "background": "https://images.metahub.space/background/medium/tt11995650/img",
    "description": "In theaters Nov 20 · Critics 87% · Audience 98%"
+  },
+  {
+   "id": "tt32558705",
+   "type": "movie",
+   "name": "The Hunger Games: Sunrise on the Reaping",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt32558705/img",
+   "background": "https://images.metahub.space/background/medium/tt32558705/img",
+   "description": "In theaters Nov 20 · Critics 66% · Audience 93%"
   },
   {
    "id": "tt34385689",
@@ -313,7 +322,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36482679/img",
    "background": "https://images.metahub.space/background/medium/tt36482679/img",
-   "description": "In theaters Oct 30 · Critics 97% · Audience 90%"
+   "description": "In theaters Oct 30 · Critics 97% · Audience 89%"
   },
   {
    "id": "tt26598805",
