@@ -97,7 +97,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt38884617/img",
    "background": "https://images.metahub.space/background/medium/tt38884617/img",
-   "description": "Streaming Dec 16 · Netflix · Critics 91% · Audience 77%"
+   "description": "Streaming Dec 16 · Netflix · Critics 91% · Audience 78%"
   },
   {
    "id": "tt34374553",
@@ -124,7 +124,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt38973703/img",
    "background": "https://images.metahub.space/background/medium/tt38973703/img",
-   "description": "Streaming Dec 11 · Netflix · Critics 80% · Audience 85%"
+   "description": "Streaming Dec 11 · Netflix · Critics 80% · Audience 86%"
   },
   {
    "id": "tt44082819",
@@ -241,7 +241,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt37118301/img",
    "background": "https://images.metahub.space/background/medium/tt37118301/img",
-   "description": "In theaters Nov 20 · Critics 95% · Audience 80%"
+   "description": "In theaters Nov 20 · Critics 95% · Audience 81%"
   },
   {
    "id": "tt32321285",
@@ -323,6 +323,15 @@
    "poster": "https://images.metahub.space/poster/small/tt34384661/img",
    "background": "https://images.metahub.space/background/medium/tt34384661/img",
    "description": "In theaters Nov 6 · Critics 91% · Audience 95%"
+  },
+  {
+   "id": "tt39325975",
+   "type": "series",
+   "name": "The Remarried Empress",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt39325975/img",
+   "background": "https://images.metahub.space/background/medium/tt39325975/img",
+   "description": "New series Nov 3 · Critics 100% · Audience 82%"
   },
   {
    "id": "tt36482679",
@@ -430,7 +439,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt33270224/img",
    "background": "https://images.metahub.space/background/medium/tt33270224/img",
-   "description": "New series Oct 9 · Paramount+ · Critics 100% · Audience 78%"
+   "description": "New series Oct 9 · Paramount+ · Critics 100% · Audience 79%"
   },
   {
    "id": "tt35854736",
@@ -481,10 +490,10 @@
    "id": "tt6037988",
    "type": "series",
    "name": "Last Seen",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt6037988/img",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/348320106/s332/img",
    "background": "https://images.metahub.space/background/medium/tt6037988/img",
-   "description": "New series Sep 9 · Apple TV+ · Critics 89% · Audience 62%"
+   "description": "New series Sep 9 · Apple TV+"
   },
   {
    "id": "tt38128417",
