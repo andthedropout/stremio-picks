@@ -1,6 +1,15 @@
 {
  "metas": [
   {
+   "id": "tt8101850",
+   "type": "series",
+   "name": "Undone",
+   "releaseInfo": "2019–2022",
+   "poster": "https://images.metahub.space/poster/small/tt8101850/img",
+   "background": "https://images.metahub.space/background/medium/tt8101850/img",
+   "description": "After a car crash a woman starts slipping through time, and nobody can say if it is a gift or mental illness. Sharp, funny, human writing from the BoJack Horseman team."
+  },
+  {
    "id": "tt0098936",
    "type": "series",
    "name": "Twin Peaks",
@@ -35,6 +44,15 @@
    "poster": "https://images.metahub.space/poster/small/tt2699128/img",
    "background": "https://images.metahub.space/background/medium/tt2699128/img",
    "description": "Two percent of the world vanishes and nobody gets an answer. Faith, grief and meaning, explored rather than explained."
+  },
+  {
+   "id": "tt2788316",
+   "type": "series",
+   "name": "Shōgun",
+   "releaseInfo": "2024",
+   "poster": "https://images.metahub.space/poster/small/tt2788316/img",
+   "background": "https://images.metahub.space/background/medium/tt2788316/img",
+   "description": "Warlords, a stranded English sailor and a translator who chooses every word. Tension built almost entirely out of dialogue."
   },
   {
    "id": "tt8912384",
