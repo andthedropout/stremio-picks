@@ -154,15 +154,6 @@
    "description": "A nun goes to war with an all-powerful AI. Co-created by Damon Lindelof (Watchmen, The Leftovers); absurd on top, serious about faith underneath."
   },
   {
-   "id": "tt5290382",
-   "type": "series",
-   "name": "Mindhunter",
-   "releaseInfo": "2017",
-   "poster": "https://images.metahub.space/poster/small/tt5290382/img",
-   "background": "https://images.metahub.space/background/medium/tt5290382/img",
-   "description": "Fincher's FBI serial-killer interviews; Gone Girl and Se7en craft, much better writing."
-  },
-  {
    "id": "tt0443680",
    "type": "movie",
    "name": "The Assassination of Jesse James by the Coward Robert Ford",
@@ -199,15 +190,6 @@
    "description": "The one anime here: a psychological thriller about losing your grip on what's real. Good because it's a great film."
   },
   {
-   "id": "tt2401256",
-   "type": "series",
-   "name": "The Night Of",
-   "releaseInfo": "2016",
-   "poster": "https://images.metahub.space/poster/small/tt2401256/img",
-   "background": "https://images.metahub.space/background/medium/tt2401256/img",
-   "description": "HBO miniseries; the closest thing to True Detective S1's weight and writing."
-  },
-  {
    "id": "tt33332385",
    "type": "series",
    "name": "Widow's Bay",
@@ -233,15 +215,6 @@
    "poster": "https://images.metahub.space/poster/small/tt31289994/img",
    "background": "https://images.metahub.space/background/medium/tt31289994/img",
    "description": "Ethan Hawke as a Tulsa truth-seeker in a noir conspiracy; Sterlin Harjo (Reservation Dogs). Constantly on 2026 top lists."
-  },
-  {
-   "id": "tt28013708",
-   "type": "series",
-   "name": "Task",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/small/tt28013708/img",
-   "background": "https://images.metahub.space/background/medium/tt28013708/img",
-   "description": "HBO; Mark Ruffalo hunting a crew of robbers, from the Mare of Easttown creator."
   },
   {
    "id": "tt7671070",
@@ -278,15 +251,6 @@
    "poster": "https://images.metahub.space/poster/small/tt2345737/img",
    "background": "https://images.metahub.space/background/medium/tt2345737/img",
    "description": "Pattinson and Guy Pearce in a bleak Australian collapse; gorgeous and tense (A24)."
-  },
-  {
-   "id": "tt4301160",
-   "type": "series",
-   "name": "Black Bird",
-   "releaseInfo": "2022",
-   "poster": "https://images.metahub.space/poster/small/tt4301160/img",
-   "background": "https://images.metahub.space/background/medium/tt4301160/img",
-   "description": "Apple TV+: Taron Egerton and a chilling Paul Walter Hauser; prison-cell True Detective."
   },
   {
    "id": "tt3647998",
@@ -361,15 +325,6 @@
    "description": "A diver swallowed by a whale; wild premise people say is surprisingly gripping."
   },
   {
-   "id": "tt0353969",
-   "type": "movie",
-   "name": "Memories of Murder",
-   "releaseInfo": "2003",
-   "poster": "https://images.metahub.space/poster/small/tt0353969/img",
-   "background": "https://images.metahub.space/background/medium/tt0353969/img",
-   "description": "Bong Joon-ho before Parasite: a manhunt that is funny, then devastating."
-  },
-  {
    "id": "tt4016934",
    "type": "movie",
    "name": "The Handmaiden",
@@ -397,15 +352,6 @@
    "description": "Season 1 is No Country for Old Men as TV."
   },
   {
-   "id": "tt0443706",
-   "type": "movie",
-   "name": "Zodiac",
-   "releaseInfo": "2007",
-   "poster": "https://images.metahub.space/poster/small/tt0443706/img",
-   "background": "https://images.metahub.space/background/medium/tt0443706/img",
-   "description": "Fincher and Gyllenhaal; obsession with an unsolved case."
-  },
-  {
    "id": "tt1631867",
    "type": "movie",
    "name": "Edge of Tomorrow",
@@ -413,15 +359,6 @@
    "poster": "https://images.metahub.space/poster/small/tt1631867/img",
    "background": "https://images.metahub.space/background/medium/tt1631867/img",
    "description": "Source Code's premise turned into a war movie; Tom Cruise relives one battle until he gets it right."
-  },
-  {
-   "id": "tt2649356",
-   "type": "series",
-   "name": "Sharp Objects",
-   "releaseInfo": "2018",
-   "poster": "https://images.metahub.space/poster/small/tt2649356/img",
-   "background": "https://images.metahub.space/background/medium/tt2649356/img",
-   "description": "HBO Southern-gothic murder mystery; True Detective-grade atmosphere."
   },
   {
    "id": "tt0364569",
@@ -460,24 +397,6 @@
    "description": "Bong Joon-ho sci-fi; the train class war before Mickey 17."
   },
   {
-   "id": "tt2582782",
-   "type": "movie",
-   "name": "Hell or High Water",
-   "releaseInfo": "2016",
-   "poster": "https://images.metahub.space/poster/small/tt2582782/img",
-   "background": "https://images.metahub.space/background/medium/tt2582782/img",
-   "description": "Written by Sicario's writer; No Country territory, Texas bank robbers."
-  },
-  {
-   "id": "tt10155688",
-   "type": "series",
-   "name": "Mare of Easttown",
-   "releaseInfo": "2021",
-   "poster": "https://images.metahub.space/poster/small/tt10155688/img",
-   "background": "https://images.metahub.space/background/medium/tt10155688/img",
-   "description": "HBO; small-town murder case, Kate Winslet's best."
-  },
-  {
    "id": "tt10574236",
    "type": "series",
    "name": "Station Eleven",
@@ -494,6 +413,78 @@
    "poster": "https://images.metahub.space/poster/small/tt0185906/img",
    "background": "https://images.metahub.space/background/medium/tt0185906/img",
    "description": "The Saving Private Ryan team's HBO war series; the gold standard."
+  },
+  {
+   "id": "tt2401256",
+   "type": "series",
+   "name": "The Night Of",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt2401256/img",
+   "background": "https://images.metahub.space/background/medium/tt2401256/img",
+   "description": "HBO miniseries; the closest thing to True Detective S1's weight and writing."
+  },
+  {
+   "id": "tt28013708",
+   "type": "series",
+   "name": "Task",
+   "releaseInfo": "2025",
+   "poster": "https://images.metahub.space/poster/small/tt28013708/img",
+   "background": "https://images.metahub.space/background/medium/tt28013708/img",
+   "description": "HBO; Mark Ruffalo hunting a crew of robbers, from the Mare of Easttown creator."
+  },
+  {
+   "id": "tt4301160",
+   "type": "series",
+   "name": "Black Bird",
+   "releaseInfo": "2022",
+   "poster": "https://images.metahub.space/poster/small/tt4301160/img",
+   "background": "https://images.metahub.space/background/medium/tt4301160/img",
+   "description": "Apple TV+: Taron Egerton and a chilling Paul Walter Hauser; prison-cell True Detective."
+  },
+  {
+   "id": "tt0353969",
+   "type": "movie",
+   "name": "Memories of Murder",
+   "releaseInfo": "2003",
+   "poster": "https://images.metahub.space/poster/small/tt0353969/img",
+   "background": "https://images.metahub.space/background/medium/tt0353969/img",
+   "description": "Bong Joon-ho before Parasite: a manhunt that is funny, then devastating."
+  },
+  {
+   "id": "tt0443706",
+   "type": "movie",
+   "name": "Zodiac",
+   "releaseInfo": "2007",
+   "poster": "https://images.metahub.space/poster/small/tt0443706/img",
+   "background": "https://images.metahub.space/background/medium/tt0443706/img",
+   "description": "Fincher and Gyllenhaal; obsession with an unsolved case."
+  },
+  {
+   "id": "tt2649356",
+   "type": "series",
+   "name": "Sharp Objects",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt2649356/img",
+   "background": "https://images.metahub.space/background/medium/tt2649356/img",
+   "description": "HBO Southern-gothic murder mystery; True Detective-grade atmosphere."
+  },
+  {
+   "id": "tt2582782",
+   "type": "movie",
+   "name": "Hell or High Water",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/small/tt2582782/img",
+   "background": "https://images.metahub.space/background/medium/tt2582782/img",
+   "description": "Written by Sicario's writer; No Country territory, Texas bank robbers."
+  },
+  {
+   "id": "tt10155688",
+   "type": "series",
+   "name": "Mare of Easttown",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt10155688/img",
+   "background": "https://images.metahub.space/background/medium/tt10155688/img",
+   "description": "HBO; small-town murder case, Kate Winslet's best."
   },
   {
    "id": "tt0452623",
