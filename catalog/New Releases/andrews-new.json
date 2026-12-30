@@ -370,6 +370,15 @@
    "description": "In theaters Nov 6 · Critics 99% · Audience 88%"
   },
   {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "releaseInfo": "2026",
+   "poster": "https://images.justwatch.com/poster/347600686/s332/img",
+   "background": "https://images.metahub.space/background/medium/tt37803364/img",
+   "description": "Streaming Nov 6 · Netflix · IMDb 7.7"
+  },
+  {
    "id": "tt36482679",
    "type": "movie",
    "name": "The Only Living Pickpocket in New York",
@@ -439,7 +448,7 @@
    "releaseInfo": "2026–",
    "poster": "https://images.justwatch.com/poster/354826679/s332/img",
    "background": "https://images.metahub.space/background/medium/tt23148340/img",
-   "description": "New series Oct 15 · Peacock · IMDb 7.8"
+   "description": "New series Oct 15 · Peacock · IMDb 7.5"
   },
   {
    "id": "tt23112594",
@@ -448,7 +457,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt23112594/img",
    "background": "https://images.metahub.space/background/medium/tt23112594/img",
-   "description": "New series Oct 13 · Critics 86% · Audience 84%"
+   "description": "New series Oct 13 · Disney+ · Critics 86% · Audience 84%"
   },
   {
    "id": "tt33270224",
@@ -493,7 +502,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt21097264/img",
    "background": "https://images.metahub.space/background/medium/tt21097264/img",
-   "description": "New series Oct 1 · Netflix · Critics 86% · Audience 85%"
+   "description": "New series Oct 1 · Netflix · Critics 86% · Audience 86%"
   },
   {
    "id": "tt37972251",
