@@ -106,7 +106,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36634761/img",
    "background": "https://images.metahub.space/background/medium/tt36634761/img",
-   "description": "New series Dec 17 · Critics 73% · Audience 65%"
+   "description": "New series Dec 17 · Critics 73% · Audience 67%"
   },
   {
    "id": "tt38884617",
@@ -115,7 +115,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt38884617/img",
    "background": "https://images.metahub.space/background/medium/tt38884617/img",
-   "description": "Streaming Dec 16 · Netflix · Critics 91% · Audience 82%"
+   "description": "Streaming Dec 16 · Netflix · Critics 91% · Audience 83%"
   },
   {
    "id": "tt34374553",
@@ -241,7 +241,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36834996/img",
    "background": "https://images.metahub.space/background/medium/tt36834996/img",
-   "description": "In theaters Nov 25 · Critics 94% · Audience 91%"
+   "description": "In theaters Nov 25 · Critics 94% · Audience 90%"
   },
   {
    "id": "tt32213169",
@@ -295,7 +295,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt37118301/img",
    "background": "https://images.metahub.space/background/medium/tt37118301/img",
-   "description": "In theaters Nov 20 · Critics 95% · Audience 79%"
+   "description": "In theaters Nov 20 · Critics 95% · Audience 80%"
   },
   {
    "id": "tt32321285",
@@ -370,6 +370,15 @@
    "description": "In theaters Nov 6 · Critics 99% · Audience 88%"
   },
   {
+   "id": "tt2321555",
+   "type": "movie",
+   "name": "The Cat in the Hat",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt2321555/img",
+   "background": "https://images.metahub.space/background/medium/tt2321555/img",
+   "description": "In theaters Nov 6 · Critics 50% · Audience 87%"
+  },
+  {
    "id": "tt37803364",
    "type": "movie",
    "name": "Possible Love",
@@ -421,7 +430,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt21952924/img",
    "background": "https://images.metahub.space/background/medium/tt21952924/img",
-   "description": "New series Oct 20 · Hulu / Disney+ · Critics 95% · Audience 78%"
+   "description": "New series Oct 20 · Hulu / Disney+ · Critics 96% · Audience 78%"
   },
   {
    "id": "tt6262770",
