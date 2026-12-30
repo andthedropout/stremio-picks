@@ -7,7 +7,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt35514120/img",
    "background": "https://images.metahub.space/background/medium/tt35514120/img",
-   "description": "In theaters Dec 25 · Critics 78% · Audience 76%"
+   "description": "In theaters Dec 25 · Critics 78% · Audience 75%"
   },
   {
    "id": "tt26735127",
@@ -16,7 +16,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt26735127/img",
    "background": "https://images.metahub.space/background/medium/tt26735127/img",
-   "description": "In theaters Dec 25 · Critics 42% · Audience 77%"
+   "description": "In theaters Dec 25 · Critics 42% · Audience 78%"
   },
   {
    "id": "tt30093348",
@@ -25,7 +25,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt30093348/img",
    "background": "https://images.metahub.space/background/medium/tt30093348/img",
-   "description": "In theaters Dec 25 · Critics 91% · Audience 97%"
+   "description": "In theaters Dec 25 · Critics 91% · Audience 96%"
   },
   {
    "id": "tt37171180",
@@ -43,7 +43,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt28228084/img",
    "background": "https://images.metahub.space/background/medium/tt28228084/img",
-   "description": "In theaters Dec 24 · Critics 27% · Audience 62%"
+   "description": "In theaters Dec 24 · Critics 27% · Audience 61%"
   },
   {
    "id": "tt36408401",
@@ -106,7 +106,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36634761/img",
    "background": "https://images.metahub.space/background/medium/tt36634761/img",
-   "description": "New series Dec 17 · Critics 73% · Audience 60%"
+   "description": "New series Dec 17 · Critics 73% · Audience 65%"
   },
   {
    "id": "tt38884617",
@@ -116,15 +116,6 @@
    "poster": "https://images.metahub.space/poster/small/tt38884617/img",
    "background": "https://images.metahub.space/background/medium/tt38884617/img",
    "description": "Streaming Dec 16 · Netflix · Critics 91% · Audience 82%"
-  },
-  {
-   "id": "tt13652154",
-   "type": "movie",
-   "name": "Mouse",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt13652154/img",
-   "background": "https://images.metahub.space/background/medium/tt13652154/img",
-   "description": "Streaming Dec 15 · Critics 99% · Audience 88%"
   },
   {
    "id": "tt34374553",
@@ -142,7 +133,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt38807532/img",
    "background": "https://images.metahub.space/background/medium/tt38807532/img",
-   "description": "Streaming Dec 15 · Critics 80% · Audience 92%"
+   "description": "Streaming Dec 15 · Critics 80% · Audience 91%"
   },
   {
    "id": "tt51000136",
@@ -250,7 +241,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36834996/img",
    "background": "https://images.metahub.space/background/medium/tt36834996/img",
-   "description": "In theaters Nov 25 · Critics 94% · Audience 90%"
+   "description": "In theaters Nov 25 · Critics 94% · Audience 91%"
   },
   {
    "id": "tt32213169",
@@ -260,24 +251,6 @@
    "poster": "https://images.justwatch.com/poster/356296095/s332/img",
    "background": "https://images.metahub.space/background/medium/tt32213169/img",
    "description": "Streaming Nov 25 · Apple TV+"
-  },
-  {
-   "id": "tt9213874",
-   "type": "movie",
-   "name": "Breeder",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt9213874/img",
-   "background": "https://images.metahub.space/background/medium/tt9213874/img",
-   "description": "Streaming Nov 24 · Critics 90% · Audience 70%"
-  },
-  {
-   "id": "tt29611136",
-   "type": "movie",
-   "name": "Wicker",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt29611136/img",
-   "background": "https://images.metahub.space/background/medium/tt29611136/img",
-   "description": "Streaming Nov 24 · Critics 95% · Audience 91%"
   },
   {
    "id": "tt36843594",
@@ -322,7 +295,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt37118301/img",
    "background": "https://images.metahub.space/background/medium/tt37118301/img",
-   "description": "In theaters Nov 20 · Critics 95% · Audience 80%"
+   "description": "In theaters Nov 20 · Critics 95% · Audience 79%"
   },
   {
    "id": "tt32321285",
@@ -332,15 +305,6 @@
    "poster": "https://images.metahub.space/poster/small/tt32321285/img",
    "background": "https://images.metahub.space/background/medium/tt32321285/img",
    "description": "In theaters Nov 20 · Critics 95% · Audience 91%"
-  },
-  {
-   "id": "tt6611324",
-   "type": "movie",
-   "name": "Guarding Stars",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt6611324/img",
-   "background": "https://images.metahub.space/background/medium/tt6611324/img",
-   "description": "Streaming Nov 18 · Critics 86% · Audience 69%"
   },
   {
    "id": "tt38773219",
@@ -388,15 +352,6 @@
    "description": "New series Nov 11 · Netflix · Critics 88% · Audience 92%"
   },
   {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "Heart of the Beast",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt7526136/img",
-   "background": "https://images.metahub.space/background/medium/tt7526136/img",
-   "description": "Streaming Nov 10 · Paramount+ · Critics 84% · Audience 94%"
-  },
-  {
    "id": "tt15799564",
    "type": "movie",
    "name": "Wild Horse Nine",
@@ -406,40 +361,13 @@
    "description": "In theaters Nov 6 · Critics 93% · Audience 92%"
   },
   {
-   "id": "tt37803364",
+   "id": "tt13652154",
    "type": "movie",
-   "name": "Possible Love",
+   "name": "Mouse",
    "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt37803364/img",
-   "background": "https://images.metahub.space/background/medium/tt37803364/img",
-   "description": "Streaming Nov 6 · Critics 95% · Audience 80%"
-  },
-  {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt35538033/img",
-   "background": "https://images.metahub.space/background/medium/tt35538033/img",
-   "description": "Streaming Nov 3 · Critics 96% · Audience 90%"
-  },
-  {
-   "id": "tt34206385",
-   "type": "movie",
-   "name": "Primetime",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt34206385/img",
-   "background": "https://images.metahub.space/background/medium/tt34206385/img",
-   "description": "Streaming Nov 3 · Critics 87% · Audience 78%"
-  },
-  {
-   "id": "tt35856037",
-   "type": "movie",
-   "name": "Your Mother Your Mother Your Mother",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt35856037/img",
-   "background": "https://images.metahub.space/background/medium/tt35856037/img",
-   "description": "Streaming Nov 3 · Critics 95% · Audience 91%"
+   "poster": "https://images.metahub.space/poster/small/tt13652154/img",
+   "background": "https://images.metahub.space/background/medium/tt13652154/img",
+   "description": "In theaters Nov 6 · Critics 99% · Audience 88%"
   },
   {
    "id": "tt36482679",
@@ -460,6 +388,15 @@
    "description": "New series Oct 30 · Apple TV+"
   },
   {
+   "id": "tt9213874",
+   "type": "movie",
+   "name": "Breeder",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt9213874/img",
+   "background": "https://images.metahub.space/background/medium/tt9213874/img",
+   "description": "In theaters Oct 28 · Critics 90% · Audience 70%"
+  },
+  {
    "id": "tt37304295",
    "type": "movie",
    "name": "Fatherland",
@@ -467,15 +404,6 @@
    "poster": "https://images.metahub.space/poster/small/tt37304295/img",
    "background": "https://images.metahub.space/background/medium/tt37304295/img",
    "description": "In theaters Oct 23 · Mubi · Critics 93% · Audience 77%"
-  },
-  {
-   "id": "tt32358390",
-   "type": "movie",
-   "name": "The Cycle",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt32358390/img",
-   "background": "https://images.metahub.space/background/medium/tt32358390/img",
-   "description": "Streaming Oct 23 · Critics 96% · Audience 69%"
   },
   {
    "id": "tt21952924",
