@@ -16,7 +16,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt26735127/img",
    "background": "https://images.metahub.space/background/medium/tt26735127/img",
-   "description": "In theaters Dec 25 · Critics 41% · Audience 77%"
+   "description": "In theaters Dec 25 · Critics 41% · Audience 78%"
   },
   {
    "id": "tt30093348",
@@ -25,7 +25,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt30093348/img",
    "background": "https://images.metahub.space/background/medium/tt30093348/img",
-   "description": "In theaters Dec 25 · Critics 89% · Audience 97%"
+   "description": "In theaters Dec 25 · Critics 89% · Audience 96%"
   },
   {
    "id": "tt37171180",
@@ -34,7 +34,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt37171180/img",
    "background": "https://images.metahub.space/background/medium/tt37171180/img",
-   "description": "In theaters Dec 25 · Critics 90%"
+   "description": "In theaters Dec 25 · Critics 90% · Audience 82%"
   },
   {
    "id": "tt28228084",
@@ -295,7 +295,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt37118301/img",
    "background": "https://images.metahub.space/background/medium/tt37118301/img",
-   "description": "In theaters Nov 20 · Critics 95% · Audience 80%"
+   "description": "In theaters Nov 20 · Critics 95% · Audience 79%"
   },
   {
    "id": "tt32321285",
@@ -431,24 +431,6 @@
    "poster": "https://images.metahub.space/poster/small/tt21952924/img",
    "background": "https://images.metahub.space/background/medium/tt21952924/img",
    "description": "New series Oct 20 · Hulu / Disney+ · Critics 96% · Audience 79%"
-  },
-  {
-   "id": "tt6262770",
-   "type": "movie",
-   "name": "Tenzing",
-   "releaseInfo": "2026",
-   "poster": "https://images.justwatch.com/poster/354677231/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt6262770/img",
-   "description": "Streaming Oct 16 · Apple TV+ · IMDb 7.7"
-  },
-  {
-   "id": "tt13609648",
-   "type": "movie",
-   "name": "Sense and Sensibility",
-   "releaseInfo": "2026",
-   "poster": "https://images.justwatch.com/poster/345831179/s332/img",
-   "background": "https://images.metahub.space/background/medium/tt13609648/img",
-   "description": "Streaming Oct 16 · Peacock · IMDb 7.2"
   },
   {
    "id": "tt23148340",
