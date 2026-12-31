@@ -16,7 +16,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt26735127/img",
    "background": "https://images.metahub.space/background/medium/tt26735127/img",
-   "description": "In theaters Dec 25 · Critics 42% · Audience 78%"
+   "description": "In theaters Dec 25 · Critics 41% · Audience 77%"
   },
   {
    "id": "tt30093348",
@@ -25,7 +25,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt30093348/img",
    "background": "https://images.metahub.space/background/medium/tt30093348/img",
-   "description": "In theaters Dec 25 · Critics 91% · Audience 96%"
+   "description": "In theaters Dec 25 · Critics 89% · Audience 97%"
   },
   {
    "id": "tt37171180",
@@ -43,7 +43,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt28228084/img",
    "background": "https://images.metahub.space/background/medium/tt28228084/img",
-   "description": "In theaters Dec 24 · Critics 27% · Audience 61%"
+   "description": "In theaters Dec 24 · Critics 27% · Audience 62%"
   },
   {
    "id": "tt36408401",
@@ -106,7 +106,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36634761/img",
    "background": "https://images.metahub.space/background/medium/tt36634761/img",
-   "description": "New series Dec 17 · Critics 73% · Audience 67%"
+   "description": "New series Dec 17 · Critics 73% · Audience 64%"
   },
   {
    "id": "tt38884617",
@@ -133,7 +133,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt38807532/img",
    "background": "https://images.metahub.space/background/medium/tt38807532/img",
-   "description": "Streaming Dec 15 · Critics 80% · Audience 91%"
+   "description": "Streaming Dec 15 · Critics 80% · Audience 92%"
   },
   {
    "id": "tt51000136",
@@ -169,7 +169,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt34890576/img",
    "background": "https://images.metahub.space/background/medium/tt34890576/img",
-   "description": "Streaming Dec 8 · Critics 77% · Audience 94%"
+   "description": "Streaming Dec 8 · Critics 77% · Audience 93%"
   },
   {
    "id": "tt2056785",
@@ -241,7 +241,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36834996/img",
    "background": "https://images.metahub.space/background/medium/tt36834996/img",
-   "description": "In theaters Nov 25 · Critics 94% · Audience 90%"
+   "description": "In theaters Nov 25 · Critics 94% · Audience 89%"
   },
   {
    "id": "tt32213169",
@@ -271,15 +271,6 @@
    "description": "In theaters Nov 20 · Critics 87% · Audience 70%"
   },
   {
-   "id": "tt11995650",
-   "type": "movie",
-   "name": "I Play Rocky",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt11995650/img",
-   "background": "https://images.metahub.space/background/medium/tt11995650/img",
-   "description": "In theaters Nov 20 · Critics 87% · Audience 98%"
-  },
-  {
    "id": "tt32558705",
    "type": "movie",
    "name": "The Hunger Games: Sunrise on the Reaping",
@@ -287,6 +278,15 @@
    "poster": "https://images.metahub.space/poster/small/tt32558705/img",
    "background": "https://images.metahub.space/background/medium/tt32558705/img",
    "description": "In theaters Nov 20 · Critics 66% · Audience 93%"
+  },
+  {
+   "id": "tt11995650",
+   "type": "movie",
+   "name": "I Play Rocky",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+   "background": "https://images.metahub.space/background/medium/tt11995650/img",
+   "description": "In theaters Nov 20 · Critics 87% · Audience 98%"
   },
   {
    "id": "tt37118301",
@@ -430,7 +430,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt21952924/img",
    "background": "https://images.metahub.space/background/medium/tt21952924/img",
-   "description": "New series Oct 20 · Hulu / Disney+ · Critics 96% · Audience 78%"
+   "description": "New series Oct 20 · Hulu / Disney+ · Critics 96% · Audience 79%"
   },
   {
    "id": "tt6262770",
@@ -538,7 +538,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt38128417/img",
    "background": "https://images.metahub.space/background/medium/tt38128417/img",
-   "description": "New series Sep 6 · Critics 80% · Audience 62%"
+   "description": "New series Sep 6 · Critics 80% · Audience 63%"
   }
  ],
  "cacheMaxAge": 300
