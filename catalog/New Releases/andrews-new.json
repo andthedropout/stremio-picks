@@ -100,22 +100,13 @@
    "description": "Streaming Dec 18 · Netflix · Critics 89% · Audience 96%"
   },
   {
-   "id": "tt36634761",
-   "type": "series",
-   "name": "Unaccustomed Earth",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt36634761/img",
-   "background": "https://images.metahub.space/background/medium/tt36634761/img",
-   "description": "New series Dec 17 · Critics 73% · Audience 64%"
-  },
-  {
    "id": "tt38884617",
    "type": "movie",
    "name": "Give Me Some Sugah",
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt38884617/img",
    "background": "https://images.metahub.space/background/medium/tt38884617/img",
-   "description": "Streaming Dec 16 · Netflix · Critics 91% · Audience 83%"
+   "description": "Streaming Dec 16 · Netflix · Critics 91% · Audience 82%"
   },
   {
    "id": "tt34374553",
@@ -152,15 +143,6 @@
    "poster": "https://images.metahub.space/poster/small/tt38973703/img",
    "background": "https://images.metahub.space/background/medium/tt38973703/img",
    "description": "Streaming Dec 11 · Netflix · Critics 80% · Audience 86%"
-  },
-  {
-   "id": "tt44082819",
-   "type": "series",
-   "name": "Who the Hell Is Hamish?",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt44082819/img",
-   "background": "https://images.metahub.space/background/medium/tt44082819/img",
-   "description": "New series Dec 10 · Paramount+ · Critics 100%"
   },
   {
    "id": "tt34890576",
@@ -217,15 +199,6 @@
    "description": "Streaming Dec 1 · Critics 75% · Audience 80%"
   },
   {
-   "id": "tt43613803",
-   "type": "series",
-   "name": "Fool Night",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt43613803/img",
-   "background": "https://images.metahub.space/background/medium/tt43613803/img",
-   "description": "New series Nov 26 · Critics 100% · Audience 96%"
-  },
-  {
    "id": "tt38077943",
    "type": "movie",
    "name": "Hexed",
@@ -256,10 +229,10 @@
    "id": "tt36843594",
    "type": "series",
    "name": "Dig",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt36843594/img",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/354463094/s332/img",
    "background": "https://images.metahub.space/background/medium/tt36843594/img",
-   "description": "New series Nov 23 · Peacock · Critics 79% · Audience 71%"
+   "description": "New series Nov 23 · Peacock"
   },
   {
    "id": "tt34385689",
@@ -295,7 +268,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt37118301/img",
    "background": "https://images.metahub.space/background/medium/tt37118301/img",
-   "description": "In theaters Nov 20 · Critics 95% · Audience 79%"
+   "description": "In theaters Nov 20 · Critics 95% · Audience 80%"
   },
   {
    "id": "tt32321285",
@@ -316,15 +289,6 @@
    "description": "In theaters Nov 13 · Critics 55% · Audience 89%"
   },
   {
-   "id": "tt38961437",
-   "type": "series",
-   "name": "Silent Night",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt38961437/img",
-   "background": "https://images.metahub.space/background/medium/tt38961437/img",
-   "description": "New series Nov 13 · Audience 100%"
-  },
-  {
    "id": "tt32375763",
    "type": "series",
    "name": "12 12 12",
@@ -334,22 +298,13 @@
    "description": "New series Nov 13 · Apple TV+"
   },
   {
-   "id": "tt31842126",
-   "type": "series",
-   "name": "The Good Daughter",
+   "id": "tt7526136",
+   "type": "movie",
+   "name": "Heart of the Beast",
    "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt31842126/img",
-   "background": "https://images.metahub.space/background/medium/tt31842126/img",
-   "description": "New series Nov 12 · Peacock · Critics 77% · Audience 86%"
-  },
-  {
-   "id": "tt8014982",
-   "type": "series",
-   "name": "The Body",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt8014982/img",
-   "background": "https://images.metahub.space/background/medium/tt8014982/img",
-   "description": "New series Nov 11 · Netflix · Critics 88% · Audience 92%"
+   "poster": "https://images.metahub.space/poster/small/tt7526136/img",
+   "background": "https://images.metahub.space/background/medium/tt7526136/img",
+   "description": "Streaming Nov 10 · Paramount+ · Critics 84% · Audience 94%"
   },
   {
    "id": "tt15799564",
@@ -376,7 +331,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt2321555/img",
    "background": "https://images.metahub.space/background/medium/tt2321555/img",
-   "description": "In theaters Nov 6 · Critics 50% · Audience 87%"
+   "description": "In theaters Nov 6 · Critics 51% · Audience 87%"
   },
   {
    "id": "tt37803364",
@@ -386,6 +341,24 @@
    "poster": "https://images.justwatch.com/poster/347600686/s332/img",
    "background": "https://images.metahub.space/background/medium/tt37803364/img",
    "description": "Streaming Nov 6 · Netflix · IMDb 7.7"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt35538033/img",
+   "background": "https://images.metahub.space/background/medium/tt35538033/img",
+   "description": "Streaming Nov 3 · Critics 96% · Audience 90%"
+  },
+  {
+   "id": "tt34206385",
+   "type": "movie",
+   "name": "Primetime",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt34206385/img",
+   "background": "https://images.metahub.space/background/medium/tt34206385/img",
+   "description": "Streaming Nov 3 · Critics 87% · Audience 77%"
   },
   {
    "id": "tt36482679",
@@ -424,15 +397,6 @@
    "description": "In theaters Oct 23 · Mubi · Critics 93% · Audience 77%"
   },
   {
-   "id": "tt21952924",
-   "type": "series",
-   "name": "Phony",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt21952924/img",
-   "background": "https://images.metahub.space/background/medium/tt21952924/img",
-   "description": "New series Oct 20 · Hulu / Disney+ · Critics 96% · Audience 79%"
-  },
-  {
    "id": "tt23148340",
    "type": "series",
    "name": "Crystal Lake",
@@ -446,81 +410,36 @@
    "type": "series",
    "name": "VisionQuest",
    "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt23112594/img",
+   "poster": "https://images.justwatch.com/poster/348281318/s332/img",
    "background": "https://images.metahub.space/background/medium/tt23112594/img",
-   "description": "New series Oct 13 · Disney+ · Critics 86% · Audience 84%"
-  },
-  {
-   "id": "tt33270224",
-   "type": "series",
-   "name": "Cupertino",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt33270224/img",
-   "background": "https://images.metahub.space/background/medium/tt33270224/img",
-   "description": "New series Oct 9 · Paramount+ · Critics 100% · Audience 79%"
-  },
-  {
-   "id": "tt35854736",
-   "type": "series",
-   "name": "Avatar: Seven Havens",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt35854736/img",
-   "background": "https://images.metahub.space/background/medium/tt35854736/img",
-   "description": "New series Oct 9 · Paramount+ · Critics 100% · Audience 81%"
+   "description": "New series Oct 13 · Disney+ · IMDb 7.8"
   },
   {
    "id": "tt11540908",
    "type": "series",
    "name": "Carrie",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt11540908/img",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/350899399/s332/img",
    "background": "https://images.metahub.space/background/medium/tt11540908/img",
-   "description": "New series Oct 7 · Prime Video · Critics 85% · Audience 82%"
-  },
-  {
-   "id": "tt38504111",
-   "type": "series",
-   "name": "Small Prophets",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt38504111/img",
-   "background": "https://images.metahub.space/background/medium/tt38504111/img",
-   "description": "New series Oct 7 · Critics 100% · Audience 94%"
+   "description": "New series Oct 7 · Prime Video · IMDb 7.8"
   },
   {
    "id": "tt21097264",
    "type": "series",
    "name": "East of Eden",
    "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt21097264/img",
+   "poster": "https://images.justwatch.com/poster/345990721/s332/img",
    "background": "https://images.metahub.space/background/medium/tt21097264/img",
-   "description": "New series Oct 1 · Netflix · Critics 86% · Audience 86%"
-  },
-  {
-   "id": "tt37972251",
-   "type": "series",
-   "name": "War",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt37972251/img",
-   "background": "https://images.metahub.space/background/medium/tt37972251/img",
-   "description": "New series Oct 1 · Critics 85% · Audience 64%"
+   "description": "New series Oct 1 · Netflix · IMDb 8.1"
   },
   {
    "id": "tt6037988",
    "type": "series",
    "name": "Last Seen",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt6037988/img",
+   "releaseInfo": "2026–",
+   "poster": "https://images.justwatch.com/poster/348320106/s332/img",
    "background": "https://images.metahub.space/background/medium/tt6037988/img",
-   "description": "New series Sep 9 · Apple TV+ · Critics 89% · Audience 62%"
-  },
-  {
-   "id": "tt38128417",
-   "type": "series",
-   "name": "A Tale of Two Cities",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt38128417/img",
-   "background": "https://images.metahub.space/background/medium/tt38128417/img",
-   "description": "New series Sep 6 · Critics 80% · Audience 63%"
+   "description": "New series Sep 9 · Apple TV+"
   }
  ],
  "cacheMaxAge": 300
