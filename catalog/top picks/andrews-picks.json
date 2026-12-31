@@ -1,40 +1,40 @@
 {
  "metas": [
   {
-   "id": "tt8101850",
+   "id": "tt11639414",
    "type": "series",
-   "name": "Undone",
-   "releaseInfo": "2019–2022",
-   "poster": "https://images.metahub.space/poster/small/tt8101850/img",
-   "background": "https://images.metahub.space/background/medium/tt8101850/img",
-   "description": "After a car crash a woman starts slipping through time, and nobody can say if it is a gift or mental illness. Sharp, funny, human writing from the BoJack Horseman team."
+   "name": "The Midnight Gospel",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt11639414/img",
+   "background": "https://images.metahub.space/background/medium/tt11639414/img",
+   "description": "From the creator of Adventure Time: real conversations about death, God and consciousness, played over animated apocalypses."
   },
   {
-   "id": "tt0098936",
+   "id": "tt6128254",
    "type": "series",
-   "name": "Twin Peaks",
-   "releaseInfo": "1990",
-   "poster": "https://images.metahub.space/poster/small/tt0098936/img",
-   "background": "https://images.metahub.space/background/medium/tt0098936/img",
-   "description": "Your buddy's right: a murder that opens onto something symbolic and dark. True Detective's ancestor."
+   "name": "Lodge 49",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt6128254/img",
+   "background": "https://images.metahub.space/background/medium/tt6128254/img",
+   "description": "A broke ex-surfer joins a fading secret lodge and goes looking for meaning. Deadpan, warm, a little mystical. For the Patriot side of you."
   },
   {
-   "id": "tt2543164",
+   "id": "tt1019452",
    "type": "movie",
-   "name": "Arrival",
-   "releaseInfo": "2016",
-   "poster": "https://images.metahub.space/poster/small/tt2543164/img",
-   "background": "https://images.metahub.space/background/medium/tt2543164/img",
-   "description": "Villeneuve; first contact solved through language, like Hail Mary."
+   "name": "A Serious Man",
+   "releaseInfo": "2009",
+   "poster": "https://images.metahub.space/poster/small/tt1019452/img",
+   "background": "https://images.metahub.space/background/medium/tt1019452/img",
+   "description": "The Coens retell Job: a decent man's life collapses and nobody can tell him why. Very funny, very bleak."
   },
   {
-   "id": "tt0390384",
-   "type": "movie",
-   "name": "Primer",
-   "releaseInfo": "2004",
-   "poster": "https://images.metahub.space/poster/small/tt0390384/img",
-   "background": "https://images.metahub.space/background/medium/tt0390384/img",
-   "description": "Engineers build a time machine by accident and talk like real engineers. No hand-holding."
+   "id": "tt5580146",
+   "type": "series",
+   "name": "Maniac",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/small/tt5580146/img",
+   "background": "https://images.metahub.space/background/medium/tt5580146/img",
+   "description": "Two strangers in a drug trial keep landing in the same dreams. Every episode directed by Cary Fukunaga, who directed True Detective S1."
   },
   {
    "id": "tt2699128",
@@ -46,22 +46,13 @@
    "description": "Two percent of the world vanishes and nobody gets an answer. Faith, grief and meaning, explored rather than explained."
   },
   {
-   "id": "tt2788316",
-   "type": "series",
-   "name": "Shōgun",
-   "releaseInfo": "2024",
-   "poster": "https://images.metahub.space/poster/small/tt2788316/img",
-   "background": "https://images.metahub.space/background/medium/tt2788316/img",
-   "description": "Warlords, a stranded English sailor and a translator who chooses every word. Tension built almost entirely out of dialogue."
-  },
-  {
-   "id": "tt17009710",
+   "id": "tt0243017",
    "type": "movie",
-   "name": "Anatomy of a Fall",
-   "releaseInfo": "2023",
-   "poster": "https://images.metahub.space/poster/small/tt17009710/img",
-   "background": "https://images.metahub.space/background/medium/tt17009710/img",
-   "description": "A writer is on trial for her husband's death. Sharp courtroom writing about whether anyone can know the truth of someone else's marriage."
+   "name": "Waking Life",
+   "releaseInfo": "2001",
+   "poster": "https://images.metahub.space/poster/small/tt0243017/img",
+   "background": "https://images.metahub.space/background/medium/tt0243017/img",
+   "description": "Linklater, who made Boyhood: a man drifts through a dream where everyone he meets is talking philosophy."
   },
   {
    "id": "tt8912384",
@@ -73,58 +64,31 @@
    "description": "From Patriot's creator, Steven Conrad: a con on an old couple goes badly wrong. Same deadpan, sad, beautifully shot style."
   },
   {
-   "id": "tt7472896",
-   "type": "series",
-   "name": "Mr Inbetween",
-   "releaseInfo": "2018–2021",
-   "poster": "https://images.metahub.space/poster/small/tt7472896/img",
-   "background": "https://images.metahub.space/background/medium/tt7472896/img",
-   "description": "A hitman who is also a decent dad. Dry, short episodes, and quietly about what violence does to a person."
+   "id": "tt0268126",
+   "type": "movie",
+   "name": "Adaptation.",
+   "releaseInfo": "2002",
+   "poster": "https://images.metahub.space/poster/small/tt0268126/img",
+   "background": "https://images.metahub.space/background/medium/tt0268126/img",
+   "description": "The writer of Eternal Sunshine writes himself into his own movie because he can't finish it. Nicolas Cage plays both brothers."
   },
   {
-   "id": "tt4643084",
+   "id": "tt5114356",
    "type": "series",
-   "name": "Counterpart",
+   "name": "Legion",
    "releaseInfo": "2017",
-   "poster": "https://images.metahub.space/poster/small/tt4643084/img",
-   "background": "https://images.metahub.space/background/medium/tt4643084/img",
-   "description": "Closest thing to Dark Matter: a man meets his harder self from a parallel world."
+   "poster": "https://images.metahub.space/poster/small/tt5114356/img",
+   "background": "https://images.metahub.space/background/medium/tt5114356/img",
+   "description": "A man told he's schizophrenic may have powers instead. A Marvel show that plays like a puzzle about what's real."
   },
   {
-   "id": "tt0113568",
+   "id": "tt0756683",
    "type": "movie",
-   "name": "Ghost in the Shell",
-   "releaseInfo": "1995",
-   "poster": "https://images.metahub.space/poster/small/tt0113568/img",
-   "background": "https://images.metahub.space/background/medium/tt0113568/img",
-   "description": "If your mind can be copied, what are you? Quotes First Corinthians. The exceptional kind of anime."
-  },
-  {
-   "id": "tt0383028",
-   "type": "movie",
-   "name": "Synecdoche, New York",
-   "releaseInfo": "2008",
-   "poster": "https://images.metahub.space/poster/small/tt0383028/img",
-   "background": "https://images.metahub.space/background/medium/tt0383028/img",
-   "description": "From the writer of Eternal Sunshine: a man builds a replica of his life until he's lost in it."
-  },
-  {
-   "id": "tt0407362",
-   "type": "series",
-   "name": "Battlestar Galactica",
-   "releaseInfo": "2004–2009",
-   "poster": "https://images.metahub.space/poster/small/tt0407362/img",
-   "background": "https://images.metahub.space/background/medium/tt0407362/img",
-   "description": "Machines that believe in one God hunt the humans who made them. AI, identity, the soul and faith over a full arc."
-  },
-  {
-   "id": "tt0079944",
-   "type": "movie",
-   "name": "Stalker",
-   "releaseInfo": "1979",
-   "poster": "https://images.metahub.space/poster/small/tt0079944/img",
-   "background": "https://images.metahub.space/background/medium/tt0079944/img",
-   "description": "Three men walk into a zone said to grant your deepest wish. Slow, and all faith and doubt. Annihilation's ancestor."
+   "name": "The Man from Earth",
+   "releaseInfo": "2007",
+   "poster": "https://images.metahub.space/poster/small/tt0756683/img",
+   "background": "https://images.metahub.space/background/medium/tt0756683/img",
+   "description": "A professor tells his friends he's 14,000 years old. One room, no effects, all ideas."
   },
   {
    "id": "tt2866360",
@@ -136,364 +100,31 @@
    "description": "A dinner party splits into realities; a Dark Matter premise for almost no money."
   },
   {
-   "id": "tt2316411",
+   "id": "tt17009710",
    "type": "movie",
-   "name": "Enemy",
-   "releaseInfo": "2013",
-   "poster": "https://images.metahub.space/poster/small/tt2316411/img",
-   "background": "https://images.metahub.space/background/medium/tt2316411/img",
-   "description": "Villeneuve and Gyllenhaal again: a man finds his double. Shutter Island-grade puzzle."
-  },
-  {
-   "id": "tt2183404",
-   "type": "series",
-   "name": "Rectify",
-   "releaseInfo": "2013",
-   "poster": "https://images.metahub.space/poster/small/tt2183404/img",
-   "background": "https://images.metahub.space/background/medium/tt2183404/img",
-   "description": "A man comes home after 19 years on death row. The closest thing to True Detective S1's Southern weight, with quiet faith running through it."
-  },
-  {
-   "id": "tt14759574",
-   "type": "series",
-   "name": "Mrs. Davis",
+   "name": "Anatomy of a Fall",
    "releaseInfo": "2023",
-   "poster": "https://images.metahub.space/poster/small/tt14759574/img",
-   "background": "https://images.metahub.space/background/medium/tt14759574/img",
-   "description": "A nun goes to war with an all-powerful AI. Co-created by Damon Lindelof (Watchmen, The Leftovers); absurd on top, serious about faith underneath."
+   "poster": "https://images.metahub.space/poster/small/tt17009710/img",
+   "background": "https://images.metahub.space/background/medium/tt17009710/img",
+   "description": "A writer is on trial for her husband's death. Sharp courtroom writing about whether anyone can know the truth of someone else's marriage."
   },
   {
-   "id": "tt0443680",
-   "type": "movie",
-   "name": "The Assassination of Jesse James by the Coward Robert Ford",
-   "releaseInfo": "2007",
-   "poster": "https://images.metahub.space/poster/small/tt0443680/img",
-   "background": "https://images.metahub.space/background/medium/tt0443680/img",
-   "description": "For There Will Be Blood and The Revenant: a slow, haunted Western shot by Roger Deakins, who shot Blade Runner 2049."
-  },
-  {
-   "id": "tt12477480",
-   "type": "movie",
-   "name": "Decision to Leave",
-   "releaseInfo": "2022",
-   "poster": "https://images.metahub.space/poster/small/tt12477480/img",
-   "background": "https://images.metahub.space/background/medium/tt12477480/img",
-   "description": "A detective falls for his suspect. From the director of Oldboy, and some of the best camerawork in years."
-  },
-  {
-   "id": "tt5363618",
-   "type": "movie",
-   "name": "Sound of Metal",
-   "releaseInfo": "2019",
-   "poster": "https://images.metahub.space/poster/small/tt5363618/img",
-   "background": "https://images.metahub.space/background/medium/tt5363618/img",
-   "description": "A drummer loses his hearing. Whiplash's intensity, then something much quieter."
-  },
-  {
-   "id": "tt0156887",
-   "type": "movie",
-   "name": "Perfect Blue",
-   "releaseInfo": "1998",
-   "poster": "https://images.metahub.space/poster/small/tt0156887/img",
-   "background": "https://images.metahub.space/background/medium/tt0156887/img",
-   "description": "The one anime here: a psychological thriller about losing your grip on what's real. Good because it's a great film."
-  },
-  {
-   "id": "tt33332385",
+   "id": "tt2788316",
    "type": "series",
-   "name": "Widow's Bay",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt33332385/img",
-   "background": "https://images.metahub.space/background/medium/tt33332385/img",
-   "description": "Apple TV+, 2026's most-loved show in discussions: small-island horror mystery with True Detective and From energy."
+   "name": "Shōgun",
+   "releaseInfo": "2024",
+   "poster": "https://images.metahub.space/poster/small/tt2788316/img",
+   "background": "https://images.metahub.space/background/medium/tt2788316/img",
+   "description": "Warlords, a stranded English sailor and a translator who chooses every word. Tension built almost entirely out of dialogue."
   },
   {
-   "id": "tt6053438",
+   "id": "tt0074958",
    "type": "movie",
-   "name": "First Reformed",
-   "releaseInfo": "2017",
-   "poster": "https://images.metahub.space/poster/small/tt6053438/img",
-   "background": "https://images.metahub.space/background/medium/tt6053438/img",
-   "description": "A pastor's faith comes apart. By Paul Schrader, who wrote Taxi Driver; the closest modern film to Silence."
-  },
-  {
-   "id": "tt31289994",
-   "type": "series",
-   "name": "The Lowdown",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/small/tt31289994/img",
-   "background": "https://images.metahub.space/background/medium/tt31289994/img",
-   "description": "Ethan Hawke as a Tulsa truth-seeker in a noir conspiracy; Sterlin Harjo (Reservation Dogs). Constantly on 2026 top lists."
-  },
-  {
-   "id": "tt28013708",
-   "type": "series",
-   "name": "Task",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/small/tt28013708/img",
-   "background": "https://images.metahub.space/background/medium/tt28013708/img",
-   "description": "HBO; Mark Ruffalo hunting a crew of robbers, from the Mare of Easttown creator."
-  },
-  {
-   "id": "tt7671070",
-   "type": "series",
-   "name": "Industry",
-   "releaseInfo": "2020",
-   "poster": "https://images.metahub.space/poster/small/tt7671070/img",
-   "background": "https://images.metahub.space/background/medium/tt7671070/img",
-   "description": "HBO; young bankers eating each other alive. Wolf of Wall Street energy with real writing; people's #1 of 2026."
-  },
-  {
-   "id": "tt1392214",
-   "type": "movie",
-   "name": "Prisoners",
-   "releaseInfo": "2013",
-   "poster": "https://images.metahub.space/poster/small/tt1392214/img",
-   "background": "https://images.metahub.space/background/medium/tt1392214/img",
-   "description": "Villeneuve and Gyllenhaal; Sicario's director doing a Gone Girl-grade abduction thriller."
-  },
-  {
-   "id": "tt4846232",
-   "type": "movie",
-   "name": "Good Time",
-   "releaseInfo": "2017",
-   "poster": "https://images.metahub.space/poster/small/tt4846232/img",
-   "background": "https://images.metahub.space/background/medium/tt4846232/img",
-   "description": "Robert Pattinson's best performance; a frantic one-night heist gone wrong (Safdie brothers, A24)."
-  },
-  {
-   "id": "tt2345737",
-   "type": "movie",
-   "name": "The Rover",
-   "releaseInfo": "2014",
-   "poster": "https://images.metahub.space/poster/small/tt2345737/img",
-   "background": "https://images.metahub.space/background/medium/tt2345737/img",
-   "description": "Pattinson and Guy Pearce in a bleak Australian collapse; gorgeous and tense (A24)."
-  },
-  {
-   "id": "tt4301160",
-   "type": "series",
-   "name": "Black Bird",
-   "releaseInfo": "2022",
-   "poster": "https://images.metahub.space/poster/small/tt4301160/img",
-   "background": "https://images.metahub.space/background/medium/tt4301160/img",
-   "description": "Apple TV+: Taron Egerton and a chilling Paul Walter Hauser; prison-cell True Detective."
-  },
-  {
-   "id": "tt3647998",
-   "type": "series",
-   "name": "Taboo",
-   "releaseInfo": "2017",
-   "poster": "https://images.metahub.space/poster/small/tt3647998/img",
-   "background": "https://images.metahub.space/background/medium/tt3647998/img",
-   "description": "Tom Hardy's own dark period piece: a man back from the dead taking on the East India Company."
-  },
-  {
-   "id": "tt34966562",
-   "type": "movie",
-   "name": "The Christophers",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt34966562/img",
-   "background": "https://images.metahub.space/background/medium/tt34966562/img",
-   "description": "Soderbergh (you've seen four of his) in his London phase; a con-artist family drama."
-  },
-  {
-   "id": "tt9170108",
-   "type": "series",
-   "name": "Raised by Wolves",
-   "releaseInfo": "2020–2022",
-   "poster": "https://images.metahub.space/poster/small/tt9170108/img",
-   "background": "https://images.metahub.space/background/medium/tt9170108/img",
-   "description": "Androids raise human children while believers and atheists fight over a new world. Ridley Scott produced it and directed the opening."
-  },
-  {
-   "id": "tt30988739",
-   "type": "movie",
-   "name": "Black Bag",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/small/tt30988739/img",
-   "background": "https://images.metahub.space/background/medium/tt30988739/img",
-   "description": "Soderbergh spy thriller; Fassbender and Blanchett, sharp as glass."
-  },
-  {
-   "id": "tt27369017",
-   "type": "movie",
-   "name": "Hope",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt27369017/img",
-   "background": "https://images.metahub.space/background/medium/tt27369017/img",
-   "description": "From The Wailing's director: a big, wild Korean sci-fi ride, best seen huge."
-  },
-  {
-   "id": "tt33071426",
-   "type": "movie",
-   "name": "The Drama",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt33071426/img",
-   "background": "https://images.metahub.space/background/medium/tt33071426/img",
-   "description": "Robert Pattinson and Zendaya; a wedding week that unravels after one confession (A24)."
-  },
-  {
-   "id": "tt31938062",
-   "type": "series",
-   "name": "The Pitt",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/small/tt31938062/img",
-   "background": "https://images.metahub.space/background/medium/tt31938062/img",
-   "description": "HBO; one ER shift per season in real time. Unbearably tense, everyone's favourite drama of 2025."
-  },
-  {
-   "id": "tt28535715",
-   "type": "movie",
-   "name": "Whalefall",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
-   "background": "https://images.metahub.space/background/medium/tt28535715/img",
-   "description": "A diver swallowed by a whale; wild premise people say is surprisingly gripping."
-  },
-  {
-   "id": "tt0353969",
-   "type": "movie",
-   "name": "Memories of Murder",
-   "releaseInfo": "2003",
-   "poster": "https://images.metahub.space/poster/small/tt0353969/img",
-   "background": "https://images.metahub.space/background/medium/tt0353969/img",
-   "description": "Bong Joon-ho before Parasite: a manhunt that is funny, then devastating."
-  },
-  {
-   "id": "tt4016934",
-   "type": "movie",
-   "name": "The Handmaiden",
-   "releaseInfo": "2016",
-   "poster": "https://images.metahub.space/poster/small/tt4016934/img",
-   "background": "https://images.metahub.space/background/medium/tt4016934/img",
-   "description": "Park Chan-wook con-artist thriller with Gone Girl-level twists; gorgeous."
-  },
-  {
-   "id": "tt7772588",
-   "type": "series",
-   "name": "For All Mankind",
-   "releaseInfo": "2019",
-   "poster": "https://images.metahub.space/poster/small/tt7772588/img",
-   "background": "https://images.metahub.space/background/medium/tt7772588/img",
-   "description": "Apple TV+ alternate history: the USSR reaches the moon first. Premise-driven and it gets better every season."
-  },
-  {
-   "id": "tt2802850",
-   "type": "series",
-   "name": "Fargo",
-   "releaseInfo": "2014",
-   "poster": "https://images.metahub.space/poster/small/tt2802850/img",
-   "background": "https://images.metahub.space/background/medium/tt2802850/img",
-   "description": "Season 1 is No Country for Old Men as TV."
-  },
-  {
-   "id": "tt0443706",
-   "type": "movie",
-   "name": "Zodiac",
-   "releaseInfo": "2007",
-   "poster": "https://images.metahub.space/poster/small/tt0443706/img",
-   "background": "https://images.metahub.space/background/medium/tt0443706/img",
-   "description": "Fincher and Gyllenhaal; obsession with an unsolved case."
-  },
-  {
-   "id": "tt1631867",
-   "type": "movie",
-   "name": "Edge of Tomorrow",
-   "releaseInfo": "2014",
-   "poster": "https://images.metahub.space/poster/small/tt1631867/img",
-   "background": "https://images.metahub.space/background/medium/tt1631867/img",
-   "description": "Source Code's premise turned into a war movie; Tom Cruise relives one battle until he gets it right."
-  },
-  {
-   "id": "tt2649356",
-   "type": "series",
-   "name": "Sharp Objects",
-   "releaseInfo": "2018",
-   "poster": "https://images.metahub.space/poster/small/tt2649356/img",
-   "background": "https://images.metahub.space/background/medium/tt2649356/img",
-   "description": "HBO Southern-gothic murder mystery; True Detective-grade atmosphere."
-  },
-  {
-   "id": "tt0364569",
-   "type": "movie",
-   "name": "Oldboy",
-   "releaseInfo": "2003",
-   "poster": "https://images.metahub.space/poster/small/tt0364569/img",
-   "background": "https://images.metahub.space/background/medium/tt0364569/img",
-   "description": "Park Chan-wook's revenge mystery; a twist on Shutter Island's level."
-  },
-  {
-   "id": "tt1255953",
-   "type": "movie",
-   "name": "Incendies",
-   "releaseInfo": "2010",
-   "poster": "https://images.metahub.space/poster/small/tt1255953/img",
-   "background": "https://images.metahub.space/background/medium/tt1255953/img",
-   "description": "Villeneuve before Sicario; a family mystery with a gut-punch ending."
-  },
-  {
-   "id": "tt2692904",
-   "type": "movie",
-   "name": "Locke",
-   "releaseInfo": "2013",
-   "poster": "https://images.metahub.space/poster/small/tt2692904/img",
-   "background": "https://images.metahub.space/background/medium/tt2692904/img",
-   "description": "Tom Hardy alone in a car for 85 minutes, and it's gripping."
-  },
-  {
-   "id": "tt1706620",
-   "type": "movie",
-   "name": "Snowpiercer",
-   "releaseInfo": "2013",
-   "poster": "https://images.metahub.space/poster/small/tt1706620/img",
-   "background": "https://images.metahub.space/background/medium/tt1706620/img",
-   "description": "Bong Joon-ho sci-fi; the train class war before Mickey 17."
-  },
-  {
-   "id": "tt2582782",
-   "type": "movie",
-   "name": "Hell or High Water",
-   "releaseInfo": "2016",
-   "poster": "https://images.metahub.space/poster/small/tt2582782/img",
-   "background": "https://images.metahub.space/background/medium/tt2582782/img",
-   "description": "Written by Sicario's writer; No Country territory, Texas bank robbers."
-  },
-  {
-   "id": "tt10155688",
-   "type": "series",
-   "name": "Mare of Easttown",
-   "releaseInfo": "2021",
-   "poster": "https://images.metahub.space/poster/small/tt10155688/img",
-   "background": "https://images.metahub.space/background/medium/tt10155688/img",
-   "description": "HBO; small-town murder case, Kate Winslet's best."
-  },
-  {
-   "id": "tt10574236",
-   "type": "series",
-   "name": "Station Eleven",
-   "releaseInfo": "2021",
-   "poster": "https://images.metahub.space/poster/small/tt10574236/img",
-   "background": "https://images.metahub.space/background/medium/tt10574236/img",
-   "description": "HBO; after a pandemic, actors keep Shakespeare alive. Emotional like Everything Everywhere."
-  },
-  {
-   "id": "tt0185906",
-   "type": "series",
-   "name": "Band of Brothers",
-   "releaseInfo": "2001",
-   "poster": "https://images.metahub.space/poster/small/tt0185906/img",
-   "background": "https://images.metahub.space/background/medium/tt0185906/img",
-   "description": "The Saving Private Ryan team's HBO war series; the gold standard."
-  },
-  {
-   "id": "tt0452623",
-   "type": "movie",
-   "name": "Gone Baby Gone",
-   "releaseInfo": "2007",
-   "poster": "https://images.metahub.space/poster/small/tt0452623/img",
-   "background": "https://images.metahub.space/background/medium/tt0452623/img",
-   "description": "Ben Affleck's Boston abduction mystery; Gone Girl-grade moral twist."
+   "name": "Network",
+   "releaseInfo": "1976",
+   "poster": "https://images.metahub.space/poster/small/tt0074958/img",
+   "background": "https://images.metahub.space/background/medium/tt0074958/img",
+   "description": "A news anchor cracks up on air and the network turns it into a hit. Ferocious writing."
   }
  ],
  "cacheMaxAge": 300
