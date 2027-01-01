@@ -25,7 +25,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt30093348/img",
    "background": "https://images.metahub.space/background/medium/tt30093348/img",
-   "description": "In theaters Dec 25 · Critics 89% · Audience 97%"
+   "description": "In theaters Dec 25 · Critics 88% · Audience 97%"
   },
   {
    "id": "tt37171180",
@@ -34,7 +34,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt37171180/img",
    "background": "https://images.metahub.space/background/medium/tt37171180/img",
-   "description": "In theaters Dec 25 · Critics 90% · Audience 81%"
+   "description": "In theaters Dec 25 · Critics 90% · Audience 79%"
   },
   {
    "id": "tt28228084",
@@ -43,7 +43,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt28228084/img",
    "background": "https://images.metahub.space/background/medium/tt28228084/img",
-   "description": "In theaters Dec 24 · Critics 27% · Audience 62%"
+   "description": "In theaters Dec 24 · Critics 27% · Audience 63%"
   },
   {
    "id": "tt36408401",
@@ -106,7 +106,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36634761/img",
    "background": "https://images.metahub.space/background/medium/tt36634761/img",
-   "description": "New series Dec 17 · Critics 73% · Audience 64%"
+   "description": "New series Dec 17 · Critics 74% · Audience 64%"
   },
   {
    "id": "tt38884617",
@@ -232,7 +232,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36834996/img",
    "background": "https://images.metahub.space/background/medium/tt36834996/img",
-   "description": "In theaters Nov 25 · Critics 94% · Audience 89%"
+   "description": "In theaters Nov 25 · Critics 93% · Audience 88%"
   },
   {
    "id": "tt32213169",
@@ -250,16 +250,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36843594/img",
    "background": "https://images.metahub.space/background/medium/tt36843594/img",
-   "description": "New series Nov 23 · Peacock · Critics 79% · Audience 71%"
-  },
-  {
-   "id": "tt34385689",
-   "type": "movie",
-   "name": "Paper Tiger",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt34385689/img",
-   "background": "https://images.metahub.space/background/medium/tt34385689/img",
-   "description": "In theaters Nov 20 · Critics 87% · Audience 70%"
+   "description": "New series Nov 23 · Peacock · Critics 80% · Audience 70%"
   },
   {
    "id": "tt32558705",
@@ -269,6 +260,15 @@
    "poster": "https://images.metahub.space/poster/small/tt32558705/img",
    "background": "https://images.metahub.space/background/medium/tt32558705/img",
    "description": "In theaters Nov 20 · Critics 66% · Audience 93%"
+  },
+  {
+   "id": "tt34385689",
+   "type": "movie",
+   "name": "Paper Tiger",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+   "background": "https://images.metahub.space/background/medium/tt34385689/img",
+   "description": "In theaters Nov 20 · Critics 87% · Audience 70%"
   },
   {
    "id": "tt11995650",
@@ -385,7 +385,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt36482679/img",
    "background": "https://images.metahub.space/background/medium/tt36482679/img",
-   "description": "In theaters Oct 30 · Critics 97% · Audience 90%"
+   "description": "In theaters Oct 30 · Critics 96% · Audience 90%"
   },
   {
    "id": "tt26598805",
@@ -412,7 +412,7 @@
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt37304295/img",
    "background": "https://images.metahub.space/background/medium/tt37304295/img",
-   "description": "In theaters Oct 23 · Mubi · Critics 93% · Audience 77%"
+   "description": "In theaters Oct 23 · Mubi · Critics 93% · Audience 78%"
   },
   {
    "id": "tt21952924",
@@ -503,15 +503,6 @@
    "poster": "https://images.metahub.space/poster/small/tt6037988/img",
    "background": "https://images.metahub.space/background/medium/tt6037988/img",
    "description": "New series Sep 9 · Apple TV+ · Critics 89% · Audience 62%"
-  },
-  {
-   "id": "tt38128417",
-   "type": "series",
-   "name": "A Tale of Two Cities",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt38128417/img",
-   "background": "https://images.metahub.space/background/medium/tt38128417/img",
-   "description": "New series Sep 6 · Critics 80% · Audience 64%"
   }
  ],
  "cacheMaxAge": 300
