@@ -1,15 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt11639414",
-   "type": "series",
-   "name": "The Midnight Gospel",
-   "releaseInfo": "2020",
-   "poster": "https://images.metahub.space/poster/small/tt11639414/img",
-   "background": "https://images.metahub.space/background/medium/tt11639414/img",
-   "description": "From the creator of Adventure Time: real conversations about death, God and consciousness, played over animated apocalypses."
-  },
-  {
    "id": "tt6128254",
    "type": "series",
    "name": "Lodge 49",
@@ -17,6 +8,15 @@
    "poster": "https://images.metahub.space/poster/small/tt6128254/img",
    "background": "https://images.metahub.space/background/medium/tt6128254/img",
    "description": "A broke ex-surfer joins a fading secret lodge and goes looking for meaning. Deadpan, warm, a little mystical. For the Patriot side of you."
+  },
+  {
+   "id": "tt29629770",
+   "type": "series",
+   "name": "Carol & the End of the World",
+   "releaseInfo": "2023",
+   "poster": "https://images.metahub.space/poster/small/tt29629770/img",
+   "background": "https://images.metahub.space/background/medium/tt29629770/img",
+   "description": "A planet is about to hit Earth and everyone is chasing their dreams, except Carol, who just wants a routine. Deadpan, existential, quietly moving."
   },
   {
    "id": "tt1019452",
