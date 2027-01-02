@@ -50,27 +50,9 @@
    "type": "movie",
    "name": "The Further Mis-Adventures of Cliff Booth",
    "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt36408401/img",
+   "poster": "https://images.justwatch.com/poster/356577653/s332/img",
    "background": "https://images.metahub.space/background/medium/tt36408401/img",
-   "description": "Streaming Dec 23 · Netflix · Critics 78% · Audience 90%"
-  },
-  {
-   "id": "tt38058097",
-   "type": "movie",
-   "name": "Club Kid",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt38058097/img",
-   "background": "https://images.metahub.space/background/medium/tt38058097/img",
-   "description": "Streaming Dec 22 · Critics 98% · Audience 96%"
-  },
-  {
-   "id": "tt31179962",
-   "type": "movie",
-   "name": "Jimmy",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt31179962/img",
-   "background": "https://images.metahub.space/background/medium/tt31179962/img",
-   "description": "Streaming Dec 22 · Critics 52% · Audience 95%"
+   "description": "Streaming Dec 23 · Netflix · IMDb 7.7"
   },
   {
    "id": "tt21357150",
@@ -95,9 +77,9 @@
    "type": "movie",
    "name": "Ray Gunn",
    "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+   "poster": "https://images.justwatch.com/poster/345465159/s332/img",
    "background": "https://images.metahub.space/background/medium/tt18270542/img",
-   "description": "Streaming Dec 18 · Netflix · Critics 89% · Audience 96%"
+   "description": "Streaming Dec 18 · Netflix · IMDb 7.5"
   },
   {
    "id": "tt36634761",
@@ -109,42 +91,6 @@
    "description": "New series Dec 17 · Critics 74% · Audience 62%"
   },
   {
-   "id": "tt38884617",
-   "type": "movie",
-   "name": "Give Me Some Sugah",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt38884617/img",
-   "background": "https://images.metahub.space/background/medium/tt38884617/img",
-   "description": "Streaming Dec 16 · Netflix · Critics 92% · Audience 82%"
-  },
-  {
-   "id": "tt34374553",
-   "type": "movie",
-   "name": "Victorian Psycho",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt34374553/img",
-   "background": "https://images.metahub.space/background/medium/tt34374553/img",
-   "description": "Streaming Dec 15 · Critics 75% · Audience 64%"
-  },
-  {
-   "id": "tt38807532",
-   "type": "movie",
-   "name": "Batman Knightfall Part 2: Knightquest",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt38807532/img",
-   "background": "https://images.metahub.space/background/medium/tt38807532/img",
-   "description": "Streaming Dec 15 · Critics 80% · Audience 91%"
-  },
-  {
-   "id": "tt38973703",
-   "type": "movie",
-   "name": "Proxies",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt38973703/img",
-   "background": "https://images.metahub.space/background/medium/tt38973703/img",
-   "description": "Streaming Dec 11 · Netflix · Critics 80% · Audience 86%"
-  },
-  {
    "id": "tt44082819",
    "type": "series",
    "name": "Who the Hell Is Hamish?",
@@ -152,33 +98,6 @@
    "poster": "https://images.metahub.space/poster/small/tt44082819/img",
    "background": "https://images.metahub.space/background/medium/tt44082819/img",
    "description": "New series Dec 10 · Paramount+ · Critics 100% · Audience 77%"
-  },
-  {
-   "id": "tt34890576",
-   "type": "movie",
-   "name": "Clayface",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt34890576/img",
-   "background": "https://images.metahub.space/background/medium/tt34890576/img",
-   "description": "Streaming Dec 8 · Critics 77% · Audience 93%"
-  },
-  {
-   "id": "tt2056785",
-   "type": "movie",
-   "name": "Wildwood",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt2056785/img",
-   "background": "https://images.metahub.space/background/medium/tt2056785/img",
-   "description": "Streaming Dec 8 · Critics 97% · Audience 96%"
-  },
-  {
-   "id": "tt10098420",
-   "type": "movie",
-   "name": "Drummer Boy",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt10098420/img",
-   "background": "https://images.metahub.space/background/medium/tt10098420/img",
-   "description": "Streaming Dec 8 · Critics 71% · Audience 94%"
   },
   {
    "id": "tt37363222",
@@ -197,24 +116,6 @@
    "poster": "https://images.justwatch.com/poster/357265023/s332/img",
    "background": "https://images.metahub.space/background/medium/tt36475261/img",
    "description": "New series Dec 3 · Netflix"
-  },
-  {
-   "id": "tt35511966",
-   "type": "movie",
-   "name": "La bola negra",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt35511966/img",
-   "background": "https://images.metahub.space/background/medium/tt35511966/img",
-   "description": "Streaming Dec 2 · Critics 87% · Audience 97%"
-  },
-  {
-   "id": "tt28535715",
-   "type": "movie",
-   "name": "Whalefall",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
-   "background": "https://images.metahub.space/background/medium/tt28535715/img",
-   "description": "Streaming Dec 1 · Critics 75% · Audience 80%"
   },
   {
    "id": "tt43613803",
